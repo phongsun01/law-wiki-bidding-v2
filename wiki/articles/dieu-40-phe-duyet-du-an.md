@@ -49,6 +49,12 @@ Chủ đầu tư tổ chức lập và phê duyệt kế hoạch lựa chọn nh
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt#mau-02b|Mẫu số 02B (Thông tư 79/2025/TT-BTC)]] - Mẫu Quyết định phê duyệt kế hoạch lựa chọn nhà thầu
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **22 tình huống thực tế** được giải đáp liên quan đến Điều 40.

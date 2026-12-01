@@ -46,7 +46,7 @@ tags: [thông-tư, tt-79-2025, chương-2, đăng-tải-thông-tin, hệ-thống
 
 3. Dự toán được duyệt sau khi phê duyệt kế hoạch → đăng tải tối thiểu 05 ngày trước thời điểm đóng thầu (hoặc 03 ngày đối với hàng hóa có biến động giá liên tục).
 
-4. Tài liệu đính kèm: quyết định phê duyệt kế hoạch tổng thể, kế hoạch lựa chọn nhà thầu.
+4. Tài liệu đính kèm: quyết định phê duyệt kế hoạch tổng thể ([[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the|Mẫu số 01A & 01B]]), kế hoạch lựa chọn nhà thầu ([[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B]]).
 
 **Điều 14. Thông báo mời quan tâm, thông báo mời sơ tuyển, E-TBMQT, E-TBMST**
 

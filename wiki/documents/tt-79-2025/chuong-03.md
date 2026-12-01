@@ -97,3 +97,12 @@ Tổ thẩm định thực hiện thẩm định kết quả lựa chọn nhà t
 3. Trừ trường hợp đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến theo quy trình thông thường, tài liệu hợp đồng điện tử có thể chỉ bao gồm một hoặc một số tài liệu quy định tại khoản 2.
 
 4. Văn bản hợp đồng được lập theo Mẫu hợp đồng điện tử trong E-HSMT quy định tại Thông tư này hoặc quy định pháp luật có liên quan. Chủ đầu tư được chỉnh sửa, bổ sung các nội dung trong các mẫu hợp đồng điện tử để phù hợp với quy mô, tính chất của gói thầu.
+
+---
+
+## Biểu mẫu E-HSMT chi tiết áp dụng theo Chương III
+
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap|Mẫu số 3A — E-HSMT Xây lắp (1 giai đoạn 1 túi hồ sơ)]]
+- [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A — E-HSMT Mua sắm hàng hóa & Mua sắm tập trung (1 giai đoạn 1 túi hồ sơ)]]
+- [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A — E-HSMT Dịch vụ phi tư vấn (1 giai đoạn 1 túi hồ sơ)]]
+- [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A — E-HSMT Dịch vụ tư vấn (1 giai đoạn 2 túi hồ sơ)]]

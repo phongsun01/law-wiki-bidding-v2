@@ -80,3 +80,4 @@ Ngoài các tài liệu quy định tại khoản 1 Điều này, tùy theo quy 
 ## Văn bản hướng dẫn
 
 - [[documents/tt-79-2025/chuong-03]]
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap/phan-2-3-ky-thuat-va-hop-dong#chuong-6-e-dkc|Phần Hợp đồng Mẫu 3A]], [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa/phan-2-3-4-ky-thuat-va-hop-dong#chuong-6-e-dkc|Mẫu 4A]], [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van/phan-2-3-4-ky-thuat-va-hop-dong#chuong-6-e-dkc|Mẫu 5A]], [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van/phan-2-3-tor-va-hop-dong#chuong-6-e-dkc|Mẫu 6A]] - Điều kiện chung (E-ĐKC), Điều kiện cụ thể (E-ĐKCT) và Biểu mẫu hợp đồng điện tử

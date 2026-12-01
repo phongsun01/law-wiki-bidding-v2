@@ -1,3 +1,22 @@
+## 2026-12-01 - Ingest Bộ Mẫu Hồ sơ & E-HSMT Thông tư 79/2025/TT-BTC (COMPLETE)
+
+**Date:** 2026-12-01  
+**Source:** `raw/tt79-mau-01a-02c.md`, `raw/tt79-mau-3a.md`, `raw/tt79-mau-4a.md`, `raw/tt79-mau-5a-ptv.md`, `raw/tt79-mau-6a-tv.md` (~1,58 MB, 10.173 dòng)  
+**Script:** `scripts/ingest_tt79_templates.py`, `scripts/patch_tt79_templates_links.py`  
+**Output:**
+- Tạo **22 trang biểu mẫu chuẩn hóa** tại `wiki/documents/tt-79-2025/mau-ho-so/`:
+  - Kế hoạch LCNT: `mau-01a-01b-ke-hoach-tong-the.md` (Mẫu 01A, 01B) và `mau-02a-02b-ke-hoach-lcnt.md` (Mẫu 02A, 02B).
+  - 4 bộ E-HSMT qua mạng (mỗi bộ gồm 1 trang Hub + 4 mô-đun theo Phần nghiệp vụ: E-CDNT & E-BDL, Tiêu chuẩn đánh giá, Biểu mẫu dự thầu, Kỹ thuật/TOR & Hợp đồng): `mau-3a-xay-lap` (Xây lắp 1GĐ1T), `mau-4a-hang-hoa` (Hàng hóa & Mua sắm tập trung 1GĐ1T), `mau-5a-phi-tu-van` (Phi tư vấn 1GĐ1T), `mau-6a-tu-van` (Tư vấn 1GĐ2T).
+- **Hợp nhất pháp lý theo Thông tư 134/2026/TT-BTC & Nghị định 349/2026/NĐ-CP:**
+  - Nâng ngưỡng mua sắm nhỏ từ 50 triệu đồng lên **100 triệu đồng** tại Ghi chú Bảng số 1 và Bảng số 2 Mẫu 02A (điểm c khoản 3 Điều 6 TT 134/2026).
+  - Thay thế toàn văn **Mẫu số 04A & Mẫu số 04B** (Bảo lãnh dự thầu / Chứng nhận bảo hiểm bảo lãnh) bản mới tại Chương IV của Mẫu 3A, 4A, 5A (điểm a, b khoản 3 Điều 6 TT 134/2026).
+  - Bổ sung ghi chú đối chiếu Nghị định 349/2026/NĐ-CP về quản lý nhà thầu phụ, khôi phục hiệu lực E-HSDT/bảo đảm dự thầu, xử lý tình huống và các trường hợp miễn lập KHLCNT.
+- **Chuẩn hóa kỹ thuật:** Bóc tách bảng bố cục 2 cột (E-CDNT, E-BDL, E-ĐKC, E-ĐKCT) sang heading chuẩn có gắn anchor; khôi phục số thứ tự Mục 1–60 E-ĐKC Mẫu 3A; chuyển 60 tham chiếu footnote sang `<sup>[n]</sup>` tránh xung đột wikilink; sửa công thức KaTeX và gỡ bỏ link rác ngoài.
+- Khôi phục toàn văn 18 khoản **Điều 4** tại `wiki/documents/tt-79-2025/chuong-01.md`; chuyển `tt-79-2025.md` sang `status: amended`; đấu nối hai chiều với 13 Điều luật, 7 Concepts, 6 Syntheses, `INDEX.md`, `SCHEMA.md`, `README.md` và kỹ năng `tra-cuu-luat-dau-thau`.
+- **Chi phí token chuyển đổi văn bản:** 0 tokens (100% Python deterministic pipeline).
+
+---
+
 ## 2026-09-14 - Ingest Thông tư 134/2026/TT-BTC thay thế Thông tư 80/2025/TT-BTC (COMPLETE)
 
 **Date:** 2026-09-14  

@@ -133,6 +133,10 @@ Hồ sơ dự thầu phi tư vấn được đánh giá theo:
 - Phương thức: Chào hàng cạnh tranh
 - Tiêu chí: Kỹ thuật đạt → Giá thấp nhất
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A (Thông tư 79/2025/TT-BTC)]] - Bộ E-HSMT dịch vụ phi tư vấn qua mạng 01 giai đoạn 01 túi hồ sơ
+
 ## Tham khảo
 
 - [[dieu-4-giai-thich-tu-ngu#khoan-5]] - Định nghĩa

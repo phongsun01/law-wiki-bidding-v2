@@ -134,6 +134,10 @@ Hồ sơ dự thầu là tài liệu nhà thầu dùng để cạnh tranh, có v
 - Không đáp ứng yêu cầu kỹ thuật
 - Mâu thuẫn giữa các phần
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap/phan-1c-bieu-mau-du-thau|Biểu mẫu dự thầu Xây lắp (Mẫu 3A)]], [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa/phan-1c-bieu-mau-du-thau|Hàng hóa (Mẫu 4A)]], [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van/phan-1c-bieu-mau-du-thau|Phi tư vấn (Mẫu 5A)]], [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van/phan-1c-bieu-mau-du-thau|Tư vấn (Mẫu 6A)]]
+
 ## Tham khảo
 
 - [[dieu-4-giai-thich-tu-ngu#khoan-23]] - Định nghĩa gốc

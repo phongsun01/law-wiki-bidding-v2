@@ -64,6 +64,7 @@ Chính phủ quy định chi tiết Điều này.
 
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-02]] - Quy trình lựa chọn nhà thầu và đánh giá hồ sơ trong đấu thầu rộng rãi, hạn chế
+- [[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the|Mẫu số 01A & 01B (Thông tư 79/2025/TT-BTC)]] - Mẫu Tờ trình và Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu
 
 ---
 

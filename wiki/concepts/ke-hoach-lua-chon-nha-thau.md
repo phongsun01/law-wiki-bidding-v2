@@ -100,6 +100,11 @@ Theo [[dieu-39-noi-dung-ke-hoach]], kế hoạch phải bao gồm:
 - [[dieu-40-phe-duyet-du-an]] - Thẩm quyền phê duyệt
 - [[dieu-64-loai-hop-dong]] - Loại hợp đồng
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the|Mẫu số 01A & 01B (TT 79)]] - Tờ trình và Quyết định phê duyệt kế hoạch tổng thể LCNT
+- [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B (TT 79, sửa đổi bởi TT 134/2026)]] - Tờ trình và Quyết định phê duyệt kế hoạch LCNT
+
 ## Tham khảo
 
 - [[dieu-37-nguyen-tac-lap-ke-hoach]] - Định nghĩa và nguyên tắc

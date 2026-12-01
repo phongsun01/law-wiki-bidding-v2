@@ -91,6 +91,7 @@ Thời gian thực hiện gói thầu được tính từ ngày hợp đồng c�
 
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-02]] - Quy trình lựa chọn nhà thầu và đánh giá hồ sơ trong đấu thầu rộng rãi, hạn chế
+- [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt#mau-02a|Mẫu số 02A (Thông tư 79/2025/TT-BTC)]] - Bảng tổng hợp và giải trình nội dung kế hoạch lựa chọn nhà thầu
 
 ---
 

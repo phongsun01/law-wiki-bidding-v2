@@ -72,6 +72,12 @@ a)<sup>111</sup>(#footnote-111) Phương pháp kết hợp giữa kỹ thuật v
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap/phan-1b-tieu-chuan-danh-gia|Chương III Mẫu 3A (Xây lắp)]], [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa/phan-1b-tieu-chuan-danh-gia|Mẫu 4A (Hàng hóa)]], [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van/phan-1b-tieu-chuan-danh-gia|Mẫu 5A (Phi tư vấn)]] - Tiêu chuẩn và phương pháp đánh giá E-HSDT
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **15 tình huống thực tế** được giải đáp liên quan đến Điều 58.

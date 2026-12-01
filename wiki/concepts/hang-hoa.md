@@ -88,6 +88,10 @@ Hàng hóa là một trong ba loại đối tượng chính của đấu thầu 
 - Mua sắm phần mềm quản lý văn bản
 - Mua sắm xăng dầu cho đơn vị
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A (Thông tư 79/2025/TT-BTC)]] - Bộ E-HSMT mua sắm hàng hóa & mua sắm tập trung qua mạng 01 giai đoạn 01 túi hồ sơ
+
 ## Tham khảo
 
 - [[dieu-4-giai-thich-tu-ngu#khoan-17]] - Định nghĩa gốc

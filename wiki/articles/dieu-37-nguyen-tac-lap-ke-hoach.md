@@ -58,6 +58,12 @@ Kế hoạch lựa chọn nhà thầu được lập sau khi có dự toán mua 
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B (TT 79, sửa đổi bởi TT 134/2026)]] - Mẫu Tờ trình và Quyết định phê duyệt kế hoạch lựa chọn nhà thầu
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **35 tình huống thực tế** được giải đáp liên quan đến Điều 37.

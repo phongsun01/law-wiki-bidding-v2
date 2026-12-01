@@ -97,6 +97,10 @@ Xây lắp là một trong ba loại đối tượng chính của đấu thầu 
 - Xây dựng trường học
 - Lắp đặt hệ thống điện chiếu sáng đường phố
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap|Mẫu số 3A (Thông tư 79/2025/TT-BTC)]] - Bộ E-HSMT xây lắp qua mạng 01 giai đoạn 01 túi hồ sơ
+
 ## Tham khảo
 
 - [[dieu-4-giai-thich-tu-ngu#khoan-33]] - Định nghĩa gốc

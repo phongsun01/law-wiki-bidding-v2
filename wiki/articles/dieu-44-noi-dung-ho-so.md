@@ -54,6 +54,10 @@ Chính phủ quy định chi tiết Điều này.
 
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-04]] - Quy trình đấu thầu đối với gói thầu dịch vụ tư vấn
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap|Mẫu số 3A (TT 79)]] - E-HSMT Xây lắp 1 giai đoạn 1 túi hồ sơ
+- [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A (TT 79)]] - E-HSMT Mua sắm hàng hóa 1 giai đoạn 1 túi hồ sơ
+- [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A (TT 79)]] - E-HSMT Dịch vụ phi tư vấn 1 giai đoạn 1 túi hồ sơ
+- [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A (TT 79)]] - E-HSMT Dịch vụ tư vấn 1 giai đoạn 2 túi hồ sơ
 
 ---
 

@@ -17,6 +17,7 @@ tags: [tong-hop, thuc-tien, thuc-tien-hop-dong-va-thanh-toan]
 - **Điều luật chi phối:** [[dieu-64-loai-hop-dong|Điều 64]], [[dieu-65-ho-so-hop-dong|Điều 65]], [[dieu-66-dieu-kien-ky-ket-hop-dong|Điều 66]], [[dieu-67-ky-ket-hop-dong-nha-thau|Điều 67]], [[dieu-68-bao-dam-thuc-hien-hop-dong|Điều 68]], [[dieu-69-nguyen-tac-thuc-hien-hop-dong|Điều 69]], [[dieu-70-sua-doi-hop-dong|Điều 70]]
 - **Khái niệm trọng tâm:** [[hop-dong]], [[thuc-hien-hop-dong]], [[chu-dau-tu]], [[nha-thau]]
 - **Văn bản hướng dẫn:** [[nd-24-2024]], [[nd-214-2025]], [[tt-79-2025]], [[documents/tt-134-2026|Thông tư 134/2026/TT-BTC]] (thay thế [[documents/tt-80-2025|TT 80/2025]])
+- **Điều kiện chung & cụ thể hợp đồng (E-ĐKC, E-ĐKCT):** [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap/phan-2-3-ky-thuat-va-hop-dong#chuong-6-e-dkc|Hợp đồng Xây lắp (Mẫu 3A)]], [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa/phan-2-3-4-ky-thuat-va-hop-dong#chuong-6-e-dkc|Hàng hóa (Mẫu 4A)]], [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van/phan-2-3-4-ky-thuat-va-hop-dong#chuong-6-e-dkc|Phi tư vấn (Mẫu 5A)]], [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van/phan-2-3-tor-va-hop-dong#chuong-6-e-dkc|Tư vấn (Mẫu 6A)]]
 
 ---
 

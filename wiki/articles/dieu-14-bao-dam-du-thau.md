@@ -144,6 +144,12 @@ Bảo đảm dự thầu không được hoàn trả trong các trường hợp 
 
 ~~c) Trường hợp bên mời thầu là đơn vị tư vấn đấu thầu do chủ đầu tư lựa chọn thì khoản thu này phải nộp lại cho chủ đầu tư~~ (Đã bỏ bởi Luật 57/2024)
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap/phan-1c-bieu-mau-du-thau#mau-04a|Mẫu số 04A & 04B (TT 79, sửa đổi bởi TT 134/2026)]] - Mẫu Bảo lãnh dự thầu / Chứng nhận bảo hiểm bảo lãnh cho nhà thầu độc lập và liên danh
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **42 tình huống thực tế** được giải đáp liên quan đến Điều 14.

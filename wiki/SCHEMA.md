@@ -13,8 +13,8 @@ Kho tri thức hệ thống hóa toàn diện hệ thống pháp luật về đ�
   - [[documents/nd-349-2026|Nghị định 349/2026/NĐ-CP]] (Sửa đổi, bổ sung NĐ 214/2025/NĐ-CP, nâng hạn mức chỉ định thầu).
   - [[documents/nd-24-2024|Nghị định 24/2024/NĐ-CP]] (*Status: superseded* - lưu vết lịch sử phục vụ đối chiếu các tình huống cũ).
 - **Thông tư hướng dẫn:**
-  - [[documents/tt-79-2025|Thông tư 79/2025/TT-BTC]] (Quy định chi tiết về cung cấp, đăng tải thông tin và lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia).
-  - [[documents/tt-134-2026|Thông tư 134/2026/TT-BTC]] (Quy định mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát - thay thế Thông tư 80/2025/TT-BTC).
+  - [[documents/tt-79-2025|Thông tư 79/2025/TT-BTC]] (Quy định chi tiết về cung cấp, đăng tải thông tin, 4 chương điều khoản và 22 trang biểu mẫu KHLCNT & E-HSMT cốt lõi Mẫu 01A–02B, 3A, 4A, 5A, 6A trên Hệ thống mạng đấu thầu quốc gia; đã hợp nhất sửa đổi từ TT 134/2026).
+  - [[documents/tt-134-2026|Thông tư 134/2026/TT-BTC]] (Quy định mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát - thay thế Thông tư 80/2025/TT-BTC và sửa đổi TT 79/2025/TT-BTC).
   - [[documents/tt-80-2025|Thông tư 80/2025/TT-BTC]] (*Status: superseded* - đã hết hiệu lực từ ngày 09/09/2026).
 - **Thực tiễn áp dụng:**
   - 1.570 câu hỏi và giải đáp nghiệp vụ chính thức từ Cổng Thông tin điện tử Chính phủ (`wiki/qa/`).
@@ -161,7 +161,7 @@ tags:
    - Nếu văn bản hết hiệu lực: chuyển `status: superseded`, ghi rõ văn bản thay thế và giữ lại để làm đối sánh lịch sử, không xóa file làm gãy link.
 2. **Ngưỡng kích thước trang (Page Size Policy):**
    - **Trang tổng hợp (Concepts, Syntheses):** Khuyến nghị ≤ 200 dòng để bảo đảm tính súc tích, tránh làm tràn ngữ cảnh của AI.
-   - **Ngoại lệ bắt buộc (Exemptions):** Các văn bản quy phạm pháp luật gốc (`wiki/laws/` và `wiki/documents/`) như NĐ 214 Chương 1, Chương 2, NĐ 349... được **miễn trừ** quy định 200 dòng nhằm giữ nguyên tính toàn vẹn, nguyên văn và liền mạch của điều khoản luật. Không được chia cắt cơ học văn bản quy phạm pháp luật gốc làm sai lệch cấu trúc chương/mục.
+   - **Ngoại lệ bắt buộc (Exemptions):** Các văn bản quy phạm pháp luật gốc và bộ biểu mẫu pháp quy (`wiki/laws/`, `wiki/documents/`, `wiki/documents/tt-79-2025/mau-ho-so/`) như NĐ 214 Chương 1, Chương 2, NĐ 349, các bộ E-HSMT Mẫu 3A–6A... được **miễn trừ** quy định 200 dòng nhằm giữ nguyên tính toàn vẹn, nguyên văn và liền mạch của điều khoản luật/biểu mẫu (riêng các bộ E-HSMT lớn 200–500 KB được tách mô-đun theo Phần nghiệp vụ: E-CDNT & E-BDL, Tiêu chuẩn đánh giá, Biểu mẫu dự thầu, Kỹ thuật & Hợp đồng để tối ưu context cho AI Agent). Không được chia cắt cơ học làm sai lệch cấu trúc chương/mục.
 
 ---
 

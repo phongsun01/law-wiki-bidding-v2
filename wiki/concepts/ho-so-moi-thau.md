@@ -130,6 +130,10 @@ Hồ sơ mời thầu là tài liệu quan trọng nhất trong đấu thầu, c
 - Có thể sửa đổi, làm rõ hồ sơ mời thầu trước khi đóng thầu
 - Nhà thầu có quyền yêu cầu làm rõ hồ sơ mời thầu
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap|Mẫu số 3A]] (Xây lắp 1GĐ1T), [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A]] (Hàng hóa 1GĐ1T), [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A]] (Phi tư vấn 1GĐ1T), [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A]] (Tư vấn 1GĐ2T)
+
 ## Tham khảo
 
 - [[dieu-4-giai-thich-tu-ngu#khoan-21]] - Định nghĩa gốc

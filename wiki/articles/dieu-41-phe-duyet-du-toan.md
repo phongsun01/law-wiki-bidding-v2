@@ -47,6 +47,12 @@ c)<sup>90</sup>(#footnote-90) Phần công việc thuộc kế hoạch lựa ch�
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B (TT 79, sửa đổi bởi TT 134/2026)]] - Mẫu lập, phê duyệt kế hoạch lựa chọn nhà thầu đối với dự toán mua sắm
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **4 tình huống thực tế** được giải đáp liên quan đến Điều 41.

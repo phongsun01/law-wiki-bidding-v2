@@ -82,9 +82,78 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 
 13. *Khóa tài khoản* là việc tài khoản của nhà thầu bị khóa chức năng tham dự thầu trên Hệ thống.
 
-**Điều 4. Áp dụng các Mẫu hồ sơ và Phụ lục**
+**Điều 4. Áp dụng các Mẫu hồ sơ và Phụ lục** {#dieu-4}
 
-*(Nội dung chi tiết 18 khoản quy định về các mẫu hồ sơ: Mẫu 01A-13, Phụ lục 1A-9)*
+1. Mẫu lập, phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (xem chi tiết tại [[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the|Mẫu số 01A & 01B]]) gồm:
+   - a) **[[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the#mau-01a|Mẫu số 01A]]** được sử dụng để lập Tờ trình kế hoạch tổng thể lựa chọn nhà thầu;
+   - b) **[[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the#mau-01b|Mẫu số 01B]]** được sử dụng để lập Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu.
+   - Trường hợp cần điều chỉnh một số nội dung thuộc kế hoạch tổng thể lựa chọn nhà thầu đã được phê duyệt thì chỉ lập, trình, phê duyệt đối với các nội dung có sự thay đổi, điều chỉnh.
+
+2. Mẫu lập, phê duyệt kế hoạch lựa chọn nhà thầu (xem chi tiết tại [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B]]) gồm:
+   - a) **[[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt#mau-02a|Mẫu số 02A]]** được sử dụng để lập Tờ trình kế hoạch lựa chọn nhà thầu *(đã nâng ngưỡng mua sắm nhỏ lên 100 triệu đồng theo [[documents/tt-134-2026|TT 134/2026/TT-BTC]])*;
+   - b) **[[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt#mau-02b|Mẫu số 02B]]** được sử dụng để lập Quyết định phê duyệt kế hoạch lựa chọn nhà thầu.
+   - Trường hợp cần điều chỉnh một số nội dung thuộc kế hoạch lựa chọn nhà thầu đã được phê duyệt thì chỉ lập, trình, phê duyệt đối với các nội dung có sự thay đổi, điều chỉnh. Đối với phần công việc chưa đủ điều kiện lập kế hoạch lựa chọn nhà thầu, khi đủ điều kiện để lập kế hoạch lựa chọn nhà thầu thì chỉ lập, trình, phê duyệt cho phần công việc này mà không phải lập, trình, phê duyệt lại cho phần công việc đã được phê duyệt trước đó. Trường hợp trong quá trình thực hiện hợp đồng có thay đổi về thời gian thực hiện gói thầu so với kế hoạch lựa chọn nhà thầu đã được phê duyệt thì không phải điều chỉnh kế hoạch lựa chọn nhà thầu.
+
+3. Đối với gói thầu xây lắp:
+   - a) **[[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap|Mẫu số 3A]]** được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ;
+   - b) Mẫu số 3B được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
+   - c) Mẫu số 3C được sử dụng để lập E-HSMST.
+
+4. Đối với gói thầu mua sắm hàng hóa (bao gồm cả trường hợp mua sắm tập trung):
+   - a) **[[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A]]** được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ;
+   - b) Mẫu số 4B được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
+   - c) Mẫu số 4C được sử dụng để lập E-HSMST.
+
+5. Đối với gói thầu dịch vụ phi tư vấn:
+   - a) **[[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A]]** được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ;
+   - b) Mẫu số 5B được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
+   - c) Mẫu số 5C được sử dụng để lập E-HSMST.
+
+6. Đối với gói thầu dịch vụ tư vấn:
+   - a) **[[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A]]** được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
+   - b) Mẫu số 6B được sử dụng để lập E-HSMQT;
+   - c) Mẫu số 6C được sử dụng để lập các biểu mẫu dành cho tư vấn cá nhân.
+
+7. Đối với gói thầu EP: Mẫu số 7A (1GĐ1T), Mẫu số 7B (1GĐ2T), Mẫu số 7C (E-HSMST).
+
+8. Đối với gói thầu EC: Mẫu số 8A (1GĐ1T), Mẫu số 8B (1GĐ2T), Mẫu số 8C (E-HSMST).
+
+9. Đối với gói thầu PC: Mẫu số 9A (1GĐ1T — ĐTRR, ĐTHC, CHCT), Mẫu số 9B (1GĐ2T), Mẫu số 9C (E-HSMST).
+
+10. Đối với gói thầu EPC: Mẫu số 10A (1GĐ1T), Mẫu số 10B (1GĐ2T), Mẫu số 10C (E-HSMST).
+
+11. Đối với gói thầu máy đặt, máy mượn:
+    - a) Mẫu số 11A (1GĐ1T — ĐTRR, ĐTHC, CHCT);
+    - b) Mẫu số 11B (1GĐ2T — ĐTRR, ĐTHC).
+    - Nhiều cơ sở khám bệnh, chữa bệnh có nhu cầu cùng loại dịch vụ kỹ thuật có thể gộp thành một gói thầu để một cơ sở mua sắm (ký hợp đồng trực tiếp hoặc ký thỏa thuận khung) hoặc giao đơn vị mua sắm tập trung thực hiện.
+
+12. Đối với chào giá trực tuyến:
+    - a) Mẫu số 12A (Hàng hóa qua mạng 1GĐ1T quy trình thông thường);
+    - b) Mẫu số 12B (Phi tư vấn qua mạng 1GĐ1T quy trình thông thường);
+    - c) Mẫu số 12C (Hàng hóa quy trình rút gọn);
+    - d) Mẫu số 12D (Phi tư vấn quy trình rút gọn);
+    - đ) Mẫu số 12E (Xây lắp quy trình rút gọn);
+    - e) Mẫu số 12G (Chào giá trực tuyến rút gọn xử lý tình huống theo Điều 140 NĐ 214/2025/NĐ-CP).
+
+13. Mẫu số 13 được sử dụng để mua sắm trực tuyến.
+
+14. Đối với Mẫu báo cáo đánh giá E-HSDT qua mạng:
+    - a) Mẫu số 14A: Báo cáo đánh giá theo quy trình 01 (điểm a khoản 1 Điều 30) cho gói thầu phi tư vấn, hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn, chào giá trực tuyến thông thường (1GĐ1T);
+    - b) Mẫu số 14B: Báo cáo đánh giá theo quy trình 02 (điểm b khoản 1 Điều 30) cho gói thầu phi tư vấn, hàng hóa, máy đặt, máy mượn (1GĐ1T);
+    - c) Mẫu số 14C: Báo cáo đánh giá cho gói thầu phi tư vấn, hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn (1GĐ2T);
+    - d) Mẫu số 14D: Báo cáo đánh giá cho gói thầu dịch vụ tư vấn (1GĐ2T).
+
+15. Phụ lục:
+    - Phụ lục 1A (Tờ trình phê duyệt E-HSMT/HSMT), Phụ lục 1B (Quyết định phê duyệt E-HSMT/HSMT);
+    - Phụ lục 2 (QĐ phê duyệt danh sách ngắn); Phụ lục 3 (QĐ phê duyệt danh sách nhà thầu đáp ứng kỹ thuật 1GĐ2T);
+    - Phụ lục 4A (Biên bản đối chiếu tài liệu), Phụ lục 4B (Biên bản thương thảo HĐ hàng hóa/xây lắp/phi tư vấn/hỗn hợp), Phụ lục 4C (Biên bản thương thảo HĐ tư vấn);
+    - Phụ lục 5 (QĐ phê duyệt KQLCNT qua mạng); Phụ lục 6 (Bản cam kết); Phụ lục 7 (Thông tin VBQPPL); Phụ lục 8 (Thông báo nhà thầu nước ngoài trúng thầu); Phụ lục 9 (Thông tin xử lý vi phạm).
+
+16. Đối với gói thầu sử dụng vốn ODA, vốn vay ưu đãi (khoản 5 Điều 3 Luật Đấu thầu): vai trò trình, thẩm định, phê duyệt thực hiện theo pháp luật đấu thầu Việt Nam; nội dung hồ sơ theo điều ước quốc tế, thỏa thuận vay (nếu nhà tài trợ chấp thuận thì được áp dụng các Mẫu tại khoản 1–15 Điều này; khuyến khích đăng tải tại mục "vốn khác").
+
+17. Đối với dự án, gói thầu có chứa thông tin thuộc danh mục bí mật nhà nước: không đăng tải thông tin bí mật trên Hệ thống, quản lý theo pháp luật về bảo vệ bí mật nhà nước.
+
+18. Việc phân chia thành các gói thầu EPC, EP, EC, PC phải phù hợp với pháp luật quản lý ngành, lĩnh vực và đảm bảo nguyên tắc tại [[dieu-37-nguyen-tac-lap-ke-hoach|Điều 37 Luật Đấu thầu]], không nhằm hạn chế sự tham gia của nhà thầu theo điểm l khoản 6 [[dieu-16-hanh-vi-cam|Điều 16 Luật Đấu thầu]].
 
 **Điều 5. Quy định về định dạng của tệp tin (file) đính kèm**
 

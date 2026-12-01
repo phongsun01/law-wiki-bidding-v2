@@ -11,7 +11,7 @@ Wiki này bao gồm:
   - **Nghị định 214/2025/NĐ-CP** (1 hub document + 14 chương quy định chi tiết thi hành Luật).
   - **Nghị định 349/2026/NĐ-CP** (toàn văn 28 điều sửa đổi, bổ sung NĐ 214/2025 và NĐ 32/2019; nâng hạn mức chỉ định thầu lên 1 tỷ, 3 tỷ, 5 tỷ đồng).
   - **Nghị định 24/2024/NĐ-CP** (*Status: superseded* - lưu vết lịch sử phục vụ đối chiếu các tình huống cũ).
-  - **Thông tư 79/2025/TT-BTC** (1 hub document + 4 chương, 35 điều quy định về Hệ thống mạng đấu thầu quốc gia).
+  - **Thông tư 79/2025/TT-BTC** (1 hub document + 4 chương, 35 điều quy định về Hệ thống mạng đấu thầu quốc gia + **22 trang biểu mẫu chi tiết** gồm Mẫu 01A–02B KHLCNT và 4 bộ E-HSMT cốt lõi 3A Xây lắp, 4A Hàng hóa, 5A Phi tư vấn, 6A Tư vấn đã hợp nhất sửa đổi từ TT 134/2026).
   - **Thông tư 134/2026/TT-BTC** (1 document, 7 điều quy định chi tiết mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát hoạt động đấu thầu; sửa đổi TT 79 và thay thế TT 80).
   - **Thông tư 80/2025/TT-BTC** (*Status: superseded* - hết hiệu lực từ ngày 09/09/2026, lưu vết lịch sử).
 - **Khái niệm & Nguyên tắc Pháp lý cốt lõi (Concepts):**
@@ -67,6 +67,11 @@ python scripts/lint.py
 ```
 
 ## Lịch sử Phiên bản
+
+- **v2.4.0** (2026-12-01): Ingest trọn bộ Biểu mẫu KHLCNT & 4 bộ E-HSMT cốt lõi của Thông tư 79/2025/TT-BTC
+  - Bổ sung 22 trang biểu mẫu tại `wiki/documents/tt-79-2025/mau-ho-so/` từ 5 tệp nguồn (~1,58 MB): Mẫu 01A–01B (KHTT), Mẫu 02A–02B (KHLCNT), Mẫu 3A (E-HSMT Xây lắp 1GĐ1T), Mẫu 4A (E-HSMT Hàng hóa & Mua sắm tập trung 1GĐ1T), Mẫu 5A (E-HSMT Phi tư vấn 1GĐ1T), Mẫu 6A (E-HSMT Tư vấn 1GĐ2T).
+  - Hợp nhất trực tiếp sửa đổi tại Khoản 3 Điều 6 TT 134/2026/TT-BTC (nâng ngưỡng 100 triệu đồng tại Mẫu 02A; cập nhật Mẫu bảo lãnh dự thầu / chứng nhận bảo hiểm bảo lãnh 04A & 04B mới) và gắn ghi chú đối chiếu NĐ 349/2026/NĐ-CP.
+  - Khôi phục toàn văn 18 khoản Điều 4 Thông tư 79 tại `chuong-01.md`; chuẩn hóa bảng bố cục E-CDNT, E-BDL, E-ĐKC, E-ĐKCT sang heading có gắn anchor và liên kết đa chiều với 13 Điều luật, 7 Concepts, 6 Syntheses.
 
 - **v2.3.0** (2026-09-14): Ingest Thông tư 134/2026/TT-BTC thay thế toàn diện Thông tư 80/2025/TT-BTC
   - Thêm wiki/documents/tt-134-2026.md (toàn văn 7 điều và phụ lục 8 mẫu hồ sơ yêu cầu chỉ định thầu, 3 mẫu báo cáo đánh giá, 3 mẫu thẩm định, 6 mẫu kiểm tra, 2 mẫu giám sát).

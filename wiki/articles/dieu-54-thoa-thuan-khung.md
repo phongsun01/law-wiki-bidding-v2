@@ -51,6 +51,12 @@ Thời hạn áp dụng thỏa thuận khung được quy định trong kế ho�
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa/phan-2-3-4-ky-thuat-va-hop-dong#chuong-6-ttk|Phần 3B Mẫu số 4A (Hàng hóa)]] & [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van/phan-2-3-4-ky-thuat-va-hop-dong#chuong-6-ttk|Phần 3B Mẫu số 5A (Phi tư vấn)]] - Điều kiện chung, điều kiện cụ thể và mẫu Thỏa thuận khung
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **62 tình huống thực tế** được giải đáp liên quan đến Điều 54.

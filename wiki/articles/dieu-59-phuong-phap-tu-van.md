@@ -60,6 +60,12 @@ anchors:
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van/phan-1b-tieu-chuan-danh-gia|Chương III Mẫu số 6A (Tư vấn)]] - Tiêu chuẩn đánh giá kỹ thuật và tài chính đối với gói thầu dịch vụ tư vấn qua mạng
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **9 tình huống thực tế** được giải đáp liên quan đến Điều 59.

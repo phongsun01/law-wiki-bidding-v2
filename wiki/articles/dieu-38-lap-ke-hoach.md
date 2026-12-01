@@ -58,6 +58,12 @@ a)<sup>84</sup>(#footnote-84) Quyết định phê duyệt dự án và tài li�
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B (TT 79, sửa đổi bởi TT 134/2026)]] - Mẫu Tờ trình và Quyết định phê duyệt kế hoạch lựa chọn nhà thầu
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **11 tình huống thực tế** được giải đáp liên quan đến Điều 38.

@@ -112,6 +112,10 @@ Hồ sơ dự thầu tư vấn được đánh giá theo:
 - Phương thức: Đấu thầu hạn chế (danh sách ngắn 5 nhà thầu)
 - Tiêu chí: Kỹ thuật 70%, Tài chính 30%
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A (Thông tư 79/2025/TT-BTC)]] - Bộ E-HSMT dịch vụ tư vấn qua mạng 01 giai đoạn 02 túi hồ sơ
+
 ## Tham khảo
 
 - [[dieu-4-giai-thich-tu-ngu#khoan-4]] - Định nghĩa
