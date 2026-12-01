@@ -13,11 +13,26 @@ tags: [nghị-định, nd-214-2025, chương-09]
 
 # Chương 09. HỢP ĐỒNG
 
+## Mục lục Điều khoản
+
+- [Điều 113. Hợp đồng đối với nhà thầu được lựa chọn](#dieu-113)
+- [Điều 114. Sửa đổi hợp đồng](#dieu-114)
+- [Điều 115. Điều chỉnh giá hợp đồng do lạm phát, giảm phát](#dieu-115)
+- [Điều 116. Quản lý chất lượng hàng hóa, dịch vụ](#dieu-116)
+- [Điều 117. Đồng tiền và hình thức thanh toán hợp đồng](#dieu-117)
+- [Điều 118. Tạm ứng hợp đồng](#dieu-118)
+- [Điều 119. Thanh toán hợp đồng](#dieu-119)
+- [Điều 120. Nguyên tắc thanh toán đối với các loại hợp đồng](#dieu-120)
+- [Điều 121. Thanh lý hợp đồng](#dieu-121)
+
+---
+
+
 **Chương IX**
 
 **HỢP ĐỒNG**
 
-**Điều 113. Hợp đồng đối với nhà thầu được lựa chọn**
+### Điều 113. Hợp đồng đối với nhà thầu được lựa chọn {#dieu-113}
 
 1. Hợp đồng ký kết giữa chủ đầu tư (hoặc đơn vị được ủy quyền) với nhà thầu là hợp đồng dân sự và được xác lập bằng văn bản. Người đại diện theo pháp luật hoặc người được đại diện theo pháp luật ủy quyền (sau đây gọi là đại diện hợp pháp) của nhà thầu có trách nhiệm ký hợp đồng; đối với nhà thầu liên danh, đại diện hợp pháp của các thành viên liên danh chịu trách nhiệm ký hợp đồng theo quy định tại khoản 3 Điều 67 của Luật Đấu thầu. Hợp đồng đã được các bên ký kết, có hiệu lực và phù hợp với quy định của pháp luật là cơ sở pháp lý cao nhất ràng buộc trách nhiệm, nghĩa vụ của các bên trong quá trình thực hiện hợp đồng và để giải quyết tranh chấp phát sinh (nếu có).
 
@@ -35,7 +50,7 @@ d) Quy định của pháp luật.
 
 3. Việc quản lý chất lượng hàng hóa, dịch vụ; đồng tiền và hình thức thanh toán hợp đồng; tạm ứng; thanh toán hợp đồng; nguyên tắc thanh toán, thanh lý hợp đồng thực hiện theo quy định tại các Điều 116, 117, 118, 119, 120 và 121 của Nghị định này.
 
-**Điều 114. Sửa đổi hợp đồng**
+### Điều 114. Sửa đổi hợp đồng {#dieu-114}
 
 1. Sửa đổi hợp đồng là việc chủ đầu tư, nhà thầu thống nhất sửa đổi, bổ sung một hoặc một số nội dung so với quy định trong hợp đồng đã ký. Việc sửa đổi hợp đồng chỉ được thực hiện trong thời gian hợp đồng còn hiệu lực; việc sửa đổi các nội dung về tiến độ, khối lượng, giá thực hiện theo quy định tại khoản 2 Điều 70 của Luật Đấu thầu. Việc sửa đổi hợp đồng được áp dụng đối với tất cả loại hợp đồng quy định tại Điều 64 của Luật Đấu thầu và phải được thực hiện bằng văn bản sửa đổi hợp đồng.
 
@@ -75,7 +90,7 @@ d) Các trường hợp khác theo quy định của pháp luật và thỏa thu
 
 Trường hợp việc thay đổi các nội dung quy định tại khoản này dẫn đến không đáp ứng được một hoặc một số điều kiện quy định tại khoản 5 Điều 70 của Luật Đấu thầu thì chủ đầu tư xem xét, quyết định việc sửa đổi hợp đồng trên cơ sở quy định của pháp luật.
 
-**Điều 115. Điều chỉnh giá hợp đồng do lạm phát, giảm phát**
+### Điều 115. Điều chỉnh giá hợp đồng do lạm phát, giảm phát {#dieu-115}
 
 1. Việc điều chỉnh giá hợp đồng do lạm phát, giảm phát (sau đây gọi là điều chỉnh trượt giá hợp đồng) đối với loại hợp đồng theo đơn giá điều chỉnh được thực hiện theo quy định tại khoản 2 và khoản 3 Điều này. Đối với hợp đồng theo thời gian, hợp đồng theo kết quả đầu ra, trượt giá hợp đồng có thể được áp dụng đối với hợp đồng có thời gian thực hiện dài hoặc trong hoàn cảnh thị trường có biến động giá lớn.
 
@@ -89,13 +104,13 @@ b) Phương pháp điều chỉnh bằng công thức điều chỉnh trên cơ 
 
 c) Phương pháp điều chỉnh ngoài quy định tại điểm a và điểm b khoản này theo quy định của pháp luật.
 
-**Điều 116. Quản lý chất lượng hàng hóa, dịch vụ**
+### Điều 116. Quản lý chất lượng hàng hóa, dịch vụ {#dieu-116}
 
 1. Các yêu cầu về chất lượng hàng hoá, dịch vụ phải được quy định cụ thể thông qua chỉ tiêu, thông số, quy cách kỹ thuật sản phẩm, quy trình kiểm soát chất lượng nêu trong yêu cầu kỹ thuật, điều kiện cụ thể của hợp đồng và các nội dung khác trong hồ sơ mời thầu, hồ sơ yêu cầu. Trên cơ sở đề xuất của nhà thầu trong hồ sơ dự thầu, các nội dung làm rõ, bổ sung trong quá trình đánh giá hồ sơ dự thầu, hồ sơ đề xuất và nội dung thương thảo (nếu có), hoàn thiện hợp đồng, yêu cầu về chất lượng hàng hóa, dịch vụ được bổ sung, hoàn thiện để ký kết hợp đồng làm cơ sở thực hiện.
 
 2. Hợp đồng phải quy định quy trình và thủ tục để kiểm soát các chỉ tiêu chất lượng của hàng hóa, dịch vụ; kiểm soát nguồn gốc xuất xứ của hàng hóa.
 
-**Điều 117. Đồng tiền và hình thức thanh toán hợp đồng**
+### Điều 117. Đồng tiền và hình thức thanh toán hợp đồng {#dieu-117}
 
 1. Đồng tiền sử dụng để thanh toán hợp đồng phải được quy định cụ thể trong hợp đồng và phù hợp với yêu cầu của hồ sơ mời thầu, hồ sơ yêu cầu và không được trái với các quy định của pháp luật.
 
@@ -103,7 +118,7 @@ c) Phương pháp điều chỉnh ngoài quy định tại điểm a và điểm
 
 3. Hình thức thanh toán có thể bằng tiền mặt, chuyển khoản và các hình thức khác do các bên thỏa thuận theo quy định của pháp luật và phải được ghi trong hợp đồng.
 
-**Điều 118. Tạm ứng hợp đồng**
+### Điều 118. Tạm ứng hợp đồng {#dieu-118}
 
 1. Tạm ứng hợp đồng là khoản kinh phí được ứng trước cho nhà thầu để triển khai thực hiện các công việc theo hợp đồng.
 
@@ -111,7 +126,7 @@ c) Phương pháp điều chỉnh ngoài quy định tại điểm a và điểm
 
 3. Nhà thầu chịu trách nhiệm quản lý việc sử dụng vốn tạm ứng đúng mục đích, đúng đối tượng, có hiệu quả. Nghiêm cấm việc tạm ứng mà không sử dụng hoặc sử dụng không đúng mục đích.
 
-**Điều 119. Thanh toán hợp đồng**
+### Điều 119. Thanh toán hợp đồng {#dieu-119}
 
 1. Giá hợp đồng và các điều khoản cụ thể về thanh toán được ghi trong hợp đồng là cơ sở để thanh toán cho nhà thầu.
 
@@ -119,7 +134,7 @@ c) Phương pháp điều chỉnh ngoài quy định tại điểm a và điểm
 
 3. Trường hợp trong một hợp đồng có nhiều loại hợp đồng khác nhau thì áp dụng nguyên tắc thanh toán tương ứng với từng loại hợp đồng theo quy định tại Điều 120 của Nghị định này.
 
-**Điều 120. Nguyên tắc thanh toán đối với các loại hợp đồng**
+### Điều 120. Nguyên tắc thanh toán đối với các loại hợp đồng {#dieu-120}
 
 1. Đối với hợp đồng trọn gói:
 
@@ -155,7 +170,7 @@ Việc thanh toán căn cứ vào các chi phí thực tế mà nhà thầu đã
 
 8. Việc xử lý hồ sơ thanh toán được thực hiện trong thời hạn 14 ngày kể từ ngày nhà thầu nộp đủ chứng từ, hồ sơ thanh toán cho chủ đầu tư.
 
-**Điều 121. Thanh lý hợp đồng**
+### Điều 121. Thanh lý hợp đồng {#dieu-121}
 
 1. Hợp đồng được thanh lý trong trường hợp sau đây:
 

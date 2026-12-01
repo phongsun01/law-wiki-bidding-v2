@@ -13,11 +13,21 @@ tags: [nghị-định, nd-214-2025, chương-14]
 
 # Chương 14. ĐIỀU KHOẢN THI HÀNH
 
+## Mục lục Điều khoản
+
+- [Điều 143. Sửa đổi, bổ sung một số điều của Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên (đã được sửa đổi, bổ sung một số điều theo Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ)](#dieu-143)
+- [Điều 144. Quy định chuyển tiếp](#dieu-144)
+- [Điều 145. Hiệu lực thi hành](#dieu-145)
+- [Điều 146. Trách nhiệm thi hành](#dieu-146)
+
+---
+
+
 **Chương XIV**
 
 **ĐIỀU KHOẢN THI HÀNH**
 
-**Điều 143. Sửa đổi, bổ sung một số điều của Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên (đã được sửa đổi, bổ sung một số điều theo Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ)**
+### Điều 143. Sửa đổi, bổ sung một số điều của Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên (đã được sửa đổi, bổ sung một số điều theo Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ) {#dieu-143}
 
 1. Sửa đổi, bổ sung khoản 1 và khoản 2 Điều 12 như sau:
 
@@ -125,7 +135,7 @@ c) Cơ quan đặt hàng chịu trách nhiệm xác định nhà sản xuất, c
 
 9. Bãi bỏ khoản 5 Điều 12 và khoản 6 Điều 17 Nghị định số 32/2019/NĐ-CP.
 
-**Điều 144. Quy định chuyển tiếp**
+### Điều 144. Quy định chuyển tiếp {#dieu-144}
 
 1. Đối với gói thầu đã phê duyệt kế hoạch lựa chọn nhà thầu nhưng đến ngày Nghị định này có hiệu lực thi hành chưa phát hành hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu, chủ đầu tư được điều chỉnh kế hoạch lựa chọn nhà thầu đã phê duyệt để thực hiện theo quy định của Luật số 90/2025/QH15 và Nghị định này.
 
@@ -167,7 +177,7 @@ c) Nhà thầu đang bị cấm tham gia hoạt động đấu thầu trên đ�
 
 d) Đối với các Quyết định cấm tham gia hoạt động đấu thầu của người có thẩm quyền và cơ quan, đơn vị không thuộc các trường hợp quy định tại các điểm a, b và c khoản này, nhà thầu đang bị cấm tham gia hoạt động đấu thầu trên địa bàn hoặc phạm vi quản lý của cơ quan, đơn vị trước khi thực hiện sắp xếp thì tiếp tục bị cấm trên địa bàn hoặc phạm vi quản lý của cơ quan, đơn vị hình thành sau sắp xếp đến khi hết thời gian cấm được ghi trong Quyết định cấm tham gia hoạt động đấu thầu.
 
-**Điều 145. Hiệu lực thi hành**
+### Điều 145. Hiệu lực thi hành {#dieu-145}
 
 1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.
 
@@ -183,7 +193,7 @@ b) Khoản 5 Điều 13 và khoản 3 Điều 14 Nghị định số 165/2017/N�
 
 5. Việc xác định danh mục, yêu cầu về tính năng và yêu cầu kỹ thuật của gói thầu mua sắm thiết bị y tế, vật tư xét nghiệm phục vụ cho việc lập kế hoạch lựa chọn nhà thầu, tổ chức lựa chọn nhà thầu thực hiện theo quy định của pháp luật. Trường hợp pháp luật chưa có quy định, chủ đầu tư quyết định việc thành lập hội đồng hoặc giao một đơn vị trực thuộc để lựa chọn danh mục, yêu cầu về tính năng và yêu cầu kỹ thuật đáp ứng yêu cầu chuyên môn.
 
-**Điều 146. Trách nhiệm thi hành**
+### Điều 146. Trách nhiệm thi hành {#dieu-146}
 
 1. Bộ Tài chính có trách nhiệm:
 

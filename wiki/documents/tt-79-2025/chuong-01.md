@@ -14,7 +14,23 @@ tags: [thông-tư, tt-79-2025, chương-1, quy-định-chung, hệ-thống-mạn
 
 # Chương I. Quy định chung
 
-**Điều 1. Phạm vi điều chỉnh**
+## Mục lục Điều khoản
+
+- [Điều 1. Phạm vi điều chỉnh](#dieu-1)
+- [Điều 2. Đối tượng áp dụng](#dieu-2)
+- [Điều 3. Giải thích từ ngữ](#dieu-3)
+- [Điều 4. Áp dụng các Mẫu hồ sơ và Phụ lục](#dieu-4)
+- [Điều 5. Quy định về định dạng của tệp tin (file) đính kèm](#dieu-5)
+- [Điều 6. Xử lý kỹ thuật trong trường hợp Hệ thống gặp sự cố ngoài khả năng kiểm soát](#dieu-6)
+- [Điều 7. Quản lý tài khoản và sử dụng chứng thư số](#dieu-7)
+- [Điều 8. Gửi, nhận văn bản điện tử trên Hệ thống](#dieu-8)
+- [Điều 9. Điều kiện về hạ tầng công nghệ thông tin](#dieu-9)
+- [Điều 10. Kết nối Hệ thống với Hệ thống thông tin về quản lý ngân sách và kho bạc](#dieu-10)
+
+---
+
+
+### Điều 1. Phạm vi điều chỉnh {#dieu-1}
 
 Thông tư này hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và các mẫu hồ sơ đấu thầu, gồm:
 
@@ -26,13 +42,13 @@ Thông tư này hướng dẫn việc cung cấp, đăng tải thông tin về �
 
 4. Các mẫu khác có liên quan đến lựa chọn nhà thầu qua mạng.
 
-**Điều 2. Đối tượng áp dụng**
+### Điều 2. Đối tượng áp dụng {#dieu-2}
 
 1. Tổ chức, cá nhân liên quan đến việc lựa chọn nhà thầu thuộc phạm vi điều chỉnh quy định tại Điều 1 của Thông tư này.
 
 2. Tổ chức, cá nhân có hoạt động lựa chọn nhà thầu không thuộc phạm vi điều chỉnh quy định tại Điều 1 của Thông tư này nhưng chọn áp dụng quy định của Thông tư này. Trong trường hợp này, quy trình thực hiện theo *Hướng dẫn sử dụng* trên Hệ thống mạng đấu thầu quốc gia.
 
-**Điều 3. Giải thích từ ngữ**
+### Điều 3. Giải thích từ ngữ {#dieu-3}
 
 1. *Hệ thống mạng đấu thầu quốc gia* (sau đây gọi là Hệ thống) là hệ thống công nghệ thông tin do Bộ Tài chính xây dựng và quản lý theo quy định tại khoản 18 Điều 4 của Luật Đấu thầu có địa chỉ tại <https://muasamcong.mof.gov.vn>.
 
@@ -82,7 +98,7 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 
 13. *Khóa tài khoản* là việc tài khoản của nhà thầu bị khóa chức năng tham dự thầu trên Hệ thống.
 
-**Điều 4. Áp dụng các Mẫu hồ sơ và Phụ lục** {#dieu-4}
+### Điều 4. Áp dụng các Mẫu hồ sơ và Phụ lục {#dieu-4}
 
 1. Mẫu lập, phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (xem chi tiết tại [[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the|Mẫu số 01A & 01B]]) gồm:
    - a) **[[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the#mau-01a|Mẫu số 01A]]** được sử dụng để lập Tờ trình kế hoạch tổng thể lựa chọn nhà thầu;
@@ -130,16 +146,16 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 12. Đối với chào giá trực tuyến:
     - a) Mẫu số 12A (Hàng hóa qua mạng 1GĐ1T quy trình thông thường);
     - b) Mẫu số 12B (Phi tư vấn qua mạng 1GĐ1T quy trình thông thường);
-    - c) Mẫu số 12C (Hàng hóa quy trình rút gọn);
-    - d) Mẫu số 12D (Phi tư vấn quy trình rút gọn);
+    - c) **[[documents/tt-79-2025/mau-ho-so/mau-12c-chao-gia-truc-tuyen-rg-hang-hoa|Mẫu số 12C]]** (Hàng hóa quy trình rút gọn);
+    - d) **[[documents/tt-79-2025/mau-ho-so/mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van|Mẫu số 12D]]** (Phi tư vấn quy trình rút gọn);
     - đ) Mẫu số 12E (Xây lắp quy trình rút gọn);
     - e) Mẫu số 12G (Chào giá trực tuyến rút gọn xử lý tình huống theo Điều 140 NĐ 214/2025/NĐ-CP).
 
 13. Mẫu số 13 được sử dụng để mua sắm trực tuyến.
 
 14. Đối với Mẫu báo cáo đánh giá E-HSDT qua mạng:
-    - a) Mẫu số 14A: Báo cáo đánh giá theo quy trình 01 (điểm a khoản 1 Điều 30) cho gói thầu phi tư vấn, hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn, chào giá trực tuyến thông thường (1GĐ1T);
-    - b) Mẫu số 14B: Báo cáo đánh giá theo quy trình 02 (điểm b khoản 1 Điều 30) cho gói thầu phi tư vấn, hàng hóa, máy đặt, máy mượn (1GĐ1T);
+    - a) **[[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A]]**: Báo cáo đánh giá theo quy trình 01 (điểm a khoản 1 Điều 30) cho gói thầu phi tư vấn, hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn, chào giá trực tuyến thông thường (1GĐ1T);
+    - b) **[[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B]]**: Báo cáo đánh giá theo quy trình 02 (điểm b khoản 1 Điều 30) cho gói thầu phi tư vấn, hàng hóa, máy đặt, máy mượn (1GĐ1T);
     - c) Mẫu số 14C: Báo cáo đánh giá cho gói thầu phi tư vấn, hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn (1GĐ2T);
     - d) Mẫu số 14D: Báo cáo đánh giá cho gói thầu dịch vụ tư vấn (1GĐ2T).
 
@@ -155,7 +171,7 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 
 18. Việc phân chia thành các gói thầu EPC, EP, EC, PC phải phù hợp với pháp luật quản lý ngành, lĩnh vực và đảm bảo nguyên tắc tại [[dieu-37-nguyen-tac-lap-ke-hoach|Điều 37 Luật Đấu thầu]], không nhằm hạn chế sự tham gia của nhà thầu theo điểm l khoản 6 [[dieu-16-hanh-vi-cam|Điều 16 Luật Đấu thầu]].
 
-**Điều 5. Quy định về định dạng của tệp tin (file) đính kèm**
+### Điều 5. Quy định về định dạng của tệp tin (file) đính kèm {#dieu-5}
 
 1. Tệp tin đăng tải trên Hệ thống phải: mở được bằng phần mềm thông dụng (MS Office, PDF, AutoCad); sử dụng phông chữ Unicode; file nén mở được bằng ZIP/Rar/7Zip; không bị virus, lỗi, không có mật khẩu.
 
@@ -163,7 +179,7 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 
 3. File không đáp ứng yêu cầu trong HSDT → không được xem xét, đánh giá.
 
-**Điều 6. Xử lý kỹ thuật trong trường hợp Hệ thống gặp sự cố ngoài khả năng kiểm soát**
+### Điều 6. Xử lý kỹ thuật trong trường hợp Hệ thống gặp sự cố ngoài khả năng kiểm soát {#dieu-6}
 
 1. Hệ thống gặp sự cố → tự động gia hạn thời điểm đóng thầu đến sau 06 giờ kể từ thời điểm hoàn thành khắc phục sự cố.
 
@@ -171,13 +187,13 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 
 3. Đánh giá HSDT dựa trên thời điểm đóng thầu ban đầu hoặc thời điểm Hệ thống tự động gia hạn.
 
-**Điều 7. Quản lý tài khoản và sử dụng chứng thư số**
+### Điều 7. Quản lý tài khoản và sử dụng chứng thư số {#dieu-7}
 
 1. Tài khoản tham gia Hệ thống tạo, phân quyền, khóa/mở khóa, thiết lập lại mật khẩu cho Tài khoản nghiệp vụ.
 
 2. Chứng thư số: phải đăng ký sử dụng theo Hướng dẫn; dùng để tạo chữ ký số và xác thực; tổ chức/cá nhân chịu trách nhiệm đảm bảo tính chính xác.
 
-**Điều 8. Gửi, nhận văn bản điện tử trên Hệ thống**
+### Điều 8. Gửi, nhận văn bản điện tử trên Hệ thống {#dieu-8}
 
 1. Văn bản điện tử có giá trị pháp lý, làm cơ sở đối chiếu, xác thực phục vụ đánh giá, thẩm định, thanh tra, kiểm tra, kiểm toán và giải ngân.
 
@@ -189,10 +205,10 @@ l) *E-HSĐXTC* là hồ sơ đề xuất về tài chính qua mạng.
 
 5. Không yêu cầu cung cấp văn bản giấy khi văn bản điện tử có thể tra cứu trên Hệ thống, trừ trường hợp cần kiểm tra văn bản gốc.
 
-**Điều 9. Điều kiện về hạ tầng công nghệ thông tin**
+### Điều 9. Điều kiện về hạ tầng công nghệ thông tin {#dieu-9}
 
 Tổ chức, cá nhân tham gia Hệ thống phải đáp ứng yêu cầu về hạ tầng công nghệ thông tin quy định tại khoản 14 Điều 78, khoản 3 Điều 79 và điểm a khoản 3 Điều 82 của Luật Đấu thầu và được hướng dẫn chi tiết tại *Hướng dẫn sử dụng*.
 
-**Điều 10. Kết nối Hệ thống với Hệ thống thông tin về quản lý ngân sách và kho bạc**
+### Điều 10. Kết nối Hệ thống với Hệ thống thông tin về quản lý ngân sách và kho bạc {#dieu-10}
 
 Việc gửi hồ sơ thanh quyết toán đến Kho bạc Nhà nước được thực hiện trên Hệ thống thông qua kết nối với Hệ thống thông tin về quản lý ngân sách và kho bạc. Nhà thầu không phải cung cấp thông tin, tài liệu cho Kho bạc Nhà nước đối với các thông tin, tài liệu được lưu trữ trên Hệ thống.

@@ -13,13 +13,30 @@ tags: [nghị-định, nd-214-2025, chương-06]
 
 # Chương 06. MUA SẮM TẬP TRUNG, MUA SẮM THUỘC DỰ TOÁN MUA SẮM, MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ
 
+## Mục lục Điều khoản
+
+- **[Mục 1. MUA SẮM TẬP TRUNG](#muc-1)**
+  - [Điều 89. Nguyên tắc mua sắm tập trung](#dieu-89)
+  - [Điều 90. Trách nhiệm trong mua sắm tập trung](#dieu-90)
+  - [Điều 91. Quy trình mua sắm tập trung áp dụng đấu thầu rộng rãi](#dieu-91)
+  - [Điều 92. Nội dung thỏa thuận khung](#dieu-92)
+- **[Mục 2. MUA SẮM THUỘC DỰ TOÁN MUA SẮM](#muc-2)**
+  - [Điều 93. Quy trình thực hiện mua sắm](#dieu-93)
+- **[Mục 3. MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ](#muc-3)**
+  - [Điều 94. Lựa chọn nhà thầu theo số lượng dịch vụ kỹ thuật](#dieu-94)
+  - [Điều 95. Mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế](#dieu-95)
+  - [Điều 96. Thanh toán chi phí mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế cho các cơ sở khám bệnh, chữa bệnh tư nhân, cơ sở y tế là đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên](#dieu-96)
+
+---
+
+
 **Chương VI**
 
 **MUA SẮM TẬP TRUNG, MUA SẮM THUỘC DỰ TOÁN MUA SẮM, MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ**
 
-**Mục 1. MUA SẮM TẬP TRUNG**
+## Mục 1. MUA SẮM TẬP TRUNG {#muc-1}
 
-**Điều 89. Nguyên tắc mua sắm tập trung**
+### Điều 89. Nguyên tắc mua sắm tập trung {#dieu-89}
 
 1. Việc mua sắm tập trung được thực hiện thông qua đơn vị mua sắm tập trung thuộc bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương, Ủy ban nhân dân cấp tỉnh, trừ trường hợp quy định tại khoản 5 Điều 53 của Luật Đấu thầu. Trường hợp đơn vị mua sắm tập trung không đủ năng lực thì thuê tư vấn đấu thầu thực hiện việc lựa chọn nhà thầu.
 
@@ -27,7 +44,7 @@ tags: [nghị-định, nd-214-2025, chương-06]
 
 3. Mua sắm tập trung được thực hiện thông qua hình thức đấu thầu rộng rãi. Trường hợp hàng hóa thuộc danh mục mua sắm tập trung đáp ứng điều kiện áp dụng hình thức chỉ định thầu, chào hàng cạnh tranh, đàm phán giá, lựa chọn nhà thầu trong trường hợp đặc biệt theo quy định tại khoản 1 Điều 23, khoản 1 Điều 24, khoản 1 Điều 28, Điều 29 của Luật Đấu thầu và khoản 1 Điều 78, Điều 81, Điều 84 của Nghị định này thì được áp dụng các hình thức tương ứng.
 
-**Điều 90. Trách nhiệm trong mua sắm tập trung**
+### Điều 90. Trách nhiệm trong mua sắm tập trung {#dieu-90}
 
 1. Đơn vị mua sắm tập trung thực hiện trách nhiệm của chủ đầu tư quy định tại Điều 78 của Luật Đấu thầu.
 
@@ -43,7 +60,7 @@ d) Dịch vụ bảo vệ, vệ sinh;
 
 đ) Hàng hóa, dịch vụ khác.
 
-**Điều 91. Quy trình mua sắm tập trung áp dụng đấu thầu rộng rãi**
+### Điều 91. Quy trình mua sắm tập trung áp dụng đấu thầu rộng rãi {#dieu-91}
 
 1. Quy trình mua sắm tập trung:
 
@@ -93,7 +110,7 @@ b) Lựa chọn nhà thầu căn cứ khối lượng mời thầu:
 
 Việc lựa chọn nhà thầu căn cứ tiêu chuẩn đánh giá nêu trong hồ sơ mời thầu theo quy định tại Điều 26 và Điều 37 của Nghị định này. Nhà thầu chào thầu theo khối lượng, số lượng yêu cầu trong hồ sơ mời thầu. Danh sách phê duyệt nhà thầu trúng thầu bao gồm danh sách chính (nhà thầu xếp thứ nhất) và danh sách dự bị (nhà thầu xếp thứ 2 trở đi). Trong quá trình thực hiện hợp đồng, trường hợp nhà thầu trong danh sách chính vi phạm hợp đồng, không thể tiếp tục cung ứng hàng hóa, dịch vụ theo số lượng, khối lượng quy định tại thỏa thuận khung hoặc theo hợp đồng đã ký kết thì đơn vị mua sắm tập trung, đơn vị có nhu cầu mua sắm chấm dứt hợp đồng với nhà thầu đó và mời nhà thầu xếp hạng thứ hai (danh sách dự bị) vào hoàn thiện, ký kết thỏa thuận khung hoặc ký kết hợp đồng, đồng thời yêu cầu nhà thầu khôi phục hiệu lực của hồ sơ dự thầu, bảo đảm dự thầu để có cơ sở ký kết thỏa thuận khung, hợp đồng. Trường hợp nhà thầu xếp hạng thứ hai từ chối hoàn thiện, ký kết hợp đồng thì xử lý tình huống theo quy định tại khoản 16 Điều 140 của Nghị định này. Nhà thầu trúng thầu trước đó vi phạm hợp đồng sẽ bị phạt hợp đồng theo quy định trong hợp đồng, không được hoàn trả giá trị bảo đảm thực hiện hợp đồng, bị công khai thông tin về kết quả thực hiện hợp đồng và đăng tải trên Hệ thống mạng đấu thầu quốc gia.
 
-**Điều 92. Nội dung thỏa thuận khung**
+### Điều 92. Nội dung thỏa thuận khung {#dieu-92}
 
 1. Căn cứ quy mô, tính chất của gói thầu, đơn vị mua sắm tập trung quy định cụ thể nội dung chi tiết của thỏa thuận khung trong hồ sơ mời thầu cho phù hợp nhưng phải bao gồm những nội dung chủ yếu quy định tại khoản 2 Điều này.
 
@@ -121,17 +138,17 @@ k) Xử phạt, bồi thường thiệt hại do vi phạm hợp đồng;
 
 l) Các nội dung liên quan khác.
 
-**Mục 2. MUA SẮM THUỘC DỰ TOÁN MUA SẮM**
+## Mục 2. MUA SẮM THUỘC DỰ TOÁN MUA SẮM {#muc-2}
 
-**Điều 93. Quy trình thực hiện mua sắm**
+### Điều 93. Quy trình thực hiện mua sắm {#dieu-93}
 
 1. Việc lựa chọn nhà thầu thuộc dự toán mua sắm thực hiện theo quy trình quy định tại các Chương I, II, III, IV, V, VI, VII và VIII của Nghị định này, không phải trình, phê duyệt quyết định mua sắm.
 
 2. Đối với các hàng hóa thuộc danh mục do Chính phủ, Thủ tướng Chính phủ quy định tiêu chuẩn, định mức hoặc quyết định việc phân cấp quy định tiêu chuẩn, định mức thì điều kiện xét duyệt trúng thầu là giá đề nghị trúng thầu của từng hàng hóa đảm bảo không vượt mức giá của từng hàng hóa đó theo tiêu chuẩn, định mức do cấp có thẩm quyền ban hành.
 
-**Mục 3. MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ**
+## Mục 3. MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ {#muc-3}
 
-**Điều 94. Lựa chọn nhà thầu theo số lượng dịch vụ kỹ thuật**
+### Điều 94. Lựa chọn nhà thầu theo số lượng dịch vụ kỹ thuật {#dieu-94}
 
 1. Việc lựa chọn nhà thầu cung cấp trọn gói thiết bị, hóa chất, vật tư xét nghiệm, dịch vụ đi kèm (không bao gồm nhân công vận hành) được thực hiện theo quy định tại điểm b khoản 1 Điều 55 của Luật Đấu thầu. Hồ sơ mời thầu bao gồm các nội dung sau:
 
@@ -163,7 +180,7 @@ i) Các nội dung cần thiết khác.
 
 6. Trong mọi trường hợp, việc gia hạn thời gian thực hiện hợp đồng quy định tại khoản 4 và khoản 5 Điều này phải bảo đảm tổng thời gian gia hạn hợp đồng không quá 18 tháng.
 
-**Điều 95. Mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế**
+### Điều 95. Mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế {#dieu-95}
 
 1. Trường hợp thuốc, thiết bị y tế, vật tư xét nghiệm thuộc danh mục mua sắm tập trung trong kế hoạch lựa chọn nhà thầu được cấp có thẩm quyền phê duyệt nhưng chưa có kết quả lựa chọn nhà thầu hoặc không lựa chọn được nhà thầu trúng thầu hoặc khi thỏa thuận khung của gói thầu mua sắm tập trung hết hiệu lực thì cơ sở khám bệnh, chữa bệnh được mua sắm theo thông báo của đơn vị được giao nhiệm vụ mua sắm tập trung để đáp ứng nhu cầu sử dụng nhưng tối đa không quá 12 tháng theo một trong các hình thức lựa chọn nhà thầu: đấu thầu rộng rãi, đấu thầu hạn chế, chỉ định thầu, mua sắm trực tiếp, chào giá trực tuyến, mua sắm trực tuyến, chào hàng cạnh tranh theo quy định của Luật Đấu thầu, Nghị định này và được quỹ bảo hiểm y tế thanh toán theo đúng giá hợp đồng; trường hợp có kết quả trúng thầu mua sắm tập trung, chủ đầu tư được tiếp tục mua sắm theo hợp đồng đã ký với nhà thầu.
 
@@ -171,7 +188,7 @@ i) Các nội dung cần thiết khác.
 
 3. Đối với việc lựa chọn nhà thầu cung cấp thuốc, Bảo hiểm xã hội Việt Nam có trách nhiệm công khai giá từng loại thuốc trúng thầu được thanh toán từ nguồn quỹ bảo hiểm y tế của từng bệnh viện, địa phương, Bộ Y tế trên trang thông tin điện tử của Bảo hiểm xã hội Việt Nam.
 
-**Điều 96. Thanh toán chi phí mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế cho các cơ sở khám bệnh, chữa bệnh tư nhân, cơ sở y tế là đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên**
+### Điều 96. Thanh toán chi phí mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế cho các cơ sở khám bệnh, chữa bệnh tư nhân, cơ sở y tế là đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên {#dieu-96}
 
 1. Cơ sở khám bệnh, chữa bệnh tư nhân, cơ sở y tế là đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên được tổng hợp, gửi nhu cầu mua thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế của mình cho đơn vị mua sắm tập trung ở địa phương nơi cơ sở đó đặt trụ sở để mua sắm tập trung (cấp quốc gia, cấp địa phương), đàm phán giá. Khi tổng hợp nhu cầu mua sắm tập trung, cơ sở khám bệnh, chữa bệnh tư nhân, cơ sở y tế là đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên có trách nhiệm xây dựng kế hoạch sử dụng thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế tuân thủ các quy định về đấu thầu thuốc, hóa chất, vật tư xét nghiệm, thiết bị y tế tập trung tại địa phương như đối với cơ sở khám bệnh, chữa bệnh công lập trên địa bàn.
 

@@ -51,6 +51,7 @@ Chào hàng cạnh tranh được áp dụng đối với gói thầu có giá g
 
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-02]] - Quy trình chi tiết một giai đoạn, một túi hồ sơ
+- [[documents/tt-79-2025/mau-ho-so/mau-12c-chao-gia-truc-tuyen-rg-hang-hoa|Mẫu số 12C (Hàng hóa)]] & [[documents/tt-79-2025/mau-ho-so/mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van|Mẫu số 12D (Phi tư vấn)]] (TT 79) - Mẫu mời chào giá trực tuyến theo quy trình rút gọn
 
 ---
 

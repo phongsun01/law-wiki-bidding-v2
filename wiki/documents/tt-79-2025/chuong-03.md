@@ -14,7 +14,20 @@ tags: [thông-tư, tt-79-2025, chương-3, mẫu-hồ-sơ, e-hsmt]
 
 # Chương III. Nội dung mẫu hồ sơ đấu thầu
 
-**Điều 26. Lập, trình, thẩm định (nếu có), phê duyệt E-HSMQT, E-HSMST, E-HSMT**
+## Mục lục Điều khoản
+
+- [Điều 26. Lập, trình, thẩm định (nếu có), phê duyệt E-HSMQT, E-HSMST, E-HSMT](#dieu-26)
+- [Điều 27. Trách nhiệm của nhà thầu trong quá trình tham dự thầu](#dieu-27)
+- [Điều 28. Nội dung về hàng mẫu](#dieu-28)
+- [Điều 29. Mở thầu đối với lựa chọn nhà thầu qua mạng](#dieu-29)
+- [Điều 30. Đánh giá E-HSDT](#dieu-30)
+- [Điều 31. Trình, thẩm định (nếu có) và phê duyệt kết quả lựa chọn nhà thầu](#dieu-31)
+- [Điều 32. Hợp đồng điện tử](#dieu-32)
+
+---
+
+
+### Điều 26. Lập, trình, thẩm định (nếu có), phê duyệt E-HSMQT, E-HSMST, E-HSMT {#dieu-26}
 
 1. Tổ chuyên gia lập E-HSMQT, E-HSMST, E-HSMT trên Hệ thống. Sau khi lập, tổ chuyên gia trình chủ đầu tư để tổ chức thẩm định (nếu có), phê duyệt.
 
@@ -26,7 +39,7 @@ tags: [thông-tư, tt-79-2025, chương-3, mẫu-hồ-sơ, e-hsmt]
 
 5. Trường hợp E-HSMT có nội dung dẫn đến hạn chế sự tham gia của nhà thầu hoặc tạo lợi thế cho một/một số nhà thầu gây cạnh tranh không bình đẳng, vi phạm khoản 3 Điều 44 Luật Đấu thầu → các nội dung này không phải là căn cứ để đánh giá E-HSDT.
 
-**Điều 27. Trách nhiệm của nhà thầu trong quá trình tham dự thầu**
+### Điều 27. Trách nhiệm của nhà thầu trong quá trình tham dự thầu {#dieu-27}
 
 1. Nhà thầu chịu trách nhiệm về tính chính xác của thông tin kê khai trên webform và file đính kèm:
 
@@ -46,11 +59,11 @@ tags: [thông-tư, tt-79-2025, chương-3, mẫu-hồ-sơ, e-hsmt]
 
 5. Trách nhiệm khác: đăng ký tham gia Hệ thống; thực hiện trách nhiệm theo Điều 82 Luật Đấu thầu; quản lý tài khoản tham gia Hệ thống, chứng thư số.
 
-**Điều 28. Nội dung về hàng mẫu**
+### Điều 28. Nội dung về hàng mẫu {#dieu-28}
 
 E-HSMT không được đưa ra yêu cầu về hàng mẫu; trường hợp cần yêu cầu về hàng mẫu để đánh giá về kỹ thuật → chủ đầu tư phải bảo đảm việc yêu cầu cung cấp hàng mẫu không dẫn đến làm tăng chi phí, hạn chế sự tham gia hoặc tạo lợi thế cho một/một số nhà thầu. Trường hợp E-HSMT có yêu cầu cung cấp hàng mẫu → nhà thầu có thể nộp bổ sung hàng mẫu trong 05 ngày làm việc sau thời điểm đóng thầu.
 
-**Điều 29. Mở thầu đối với lựa chọn nhà thầu qua mạng**
+### Điều 29. Mở thầu đối với lựa chọn nhà thầu qua mạng {#dieu-29}
 
 1. Phương thức một giai đoạn một túi hồ sơ: chủ đầu tư phải tiến hành mở thầu và công khai biên bản mở thầu trên Hệ thống trong 02 giờ kể từ thời điểm đóng thầu.
 
@@ -59,7 +72,7 @@ E-HSMT không được đưa ra yêu cầu về hàng mẫu; trường hợp c�
 - Sau khi có quyết định phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật → đăng tải danh sách này trên Hệ thống và đính kèm bản scan văn bản phê duyệt. Hệ thống gửi thông báo đến các nhà thầu tham dự.
 - Sau khi đăng tải danh sách → mở E-HSĐXTC của các nhà thầu có tên trong danh sách và công khai biên bản mở E-HSĐXTC.
 
-**Điều 30. Đánh giá E-HSDT**
+### Điều 30. Đánh giá E-HSDT {#dieu-30}
 
 1. Quy trình đánh giá E-HSDT:
 
@@ -80,7 +93,7 @@ E-HSMT không được đưa ra yêu cầu về hàng mẫu; trường hợp c�
 
 3. Sau khi đánh giá E-HSDT, tổ trưởng tổ chuyên gia đính kèm bản scan báo cáo đánh giá E-HSDT (có chữ ký của tất cả thành viên) trên Hệ thống. Tổ trưởng chịu trách nhiệm về sự thống nhất giữa bản scan trên Hệ thống và bản giấy có chữ ký.
 
-**Điều 31. Trình, thẩm định (nếu có) và phê duyệt kết quả lựa chọn nhà thầu**
+### Điều 31. Trình, thẩm định (nếu có) và phê duyệt kết quả lựa chọn nhà thầu {#dieu-31}
 
 1. Tổ chuyên gia lập báo cáo đánh giá theo khoản 5 Điều 32 NĐ 214 trình chủ đầu tư. Chủ đầu tư tổ chức đối chiếu tài liệu, thương thảo hợp đồng (nếu có) trên cơ sở báo cáo đánh giá.
 
@@ -88,7 +101,7 @@ Tổ thẩm định thực hiện thẩm định kết quả lựa chọn nhà t
 
 2. Chủ đầu tư phê duyệt kết quả lựa chọn nhà thầu theo Phụ lục 5 trên cơ sở báo cáo đánh giá E-HSDT, biên bản đối chiếu tài liệu, biên bản thương thảo hợp đồng và báo cáo thẩm định (nếu có).
 
-**Điều 32. Hợp đồng điện tử**
+### Điều 32. Hợp đồng điện tử {#dieu-32}
 
 1. Hợp đồng của gói thầu áp dụng đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến, mua sắm trực tuyến quy định tại khoản 2 Điều 1 Thông tư này mà việc thanh toán hợp đồng được thực hiện qua Kho bạc nhà nước phải được ký kết trên Hệ thống. Khuyến khích áp dụng hợp đồng điện tử đối với gói thầu áp dụng hình thức đặt hàng, chỉ định thầu, mua sắm trực tiếp, đàm phán giá, lựa chọn nhà thầu trong trường hợp đặc biệt, gói thầu có sự tham gia của cộng đồng, lựa chọn tư vấn cá nhân theo quy trình rút gọn và gói thầu mà việc thanh toán hợp đồng không được thực hiện qua Kho bạc nhà nước.
 
@@ -106,3 +119,5 @@ Tổ thẩm định thực hiện thẩm định kết quả lựa chọn nhà t
 - [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A — E-HSMT Mua sắm hàng hóa & Mua sắm tập trung (1 giai đoạn 1 túi hồ sơ)]]
 - [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A — E-HSMT Dịch vụ phi tư vấn (1 giai đoạn 1 túi hồ sơ)]]
 - [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A — E-HSMT Dịch vụ tư vấn (1 giai đoạn 2 túi hồ sơ)]]
+- [[documents/tt-79-2025/mau-ho-so/mau-12c-chao-gia-truc-tuyen-rg-hang-hoa|Mẫu số 12C]] & [[documents/tt-79-2025/mau-ho-so/mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van|Mẫu số 12D]] — Chào giá trực tuyến rút gọn (Hàng hóa & Phi tư vấn)
+- [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A (Quy trình 01)]] & [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B (Quy trình 02)]] — Báo cáo đánh giá E-HSDT (1 giai đoạn 1 túi hồ sơ)

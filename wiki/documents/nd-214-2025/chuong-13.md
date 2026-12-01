@@ -13,11 +13,20 @@ tags: [nghị-định, nd-214-2025, chương-13]
 
 # Chương 13. CÁC VẤN ĐỀ KHÁC
 
+## Mục lục Điều khoản
+
+- [Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng](#dieu-140)
+- [Điều 141. Quản lý nhà thầu](#dieu-141)
+- [Điều 142. Người có thẩm quyền đối với các dự án thành phần, tiểu dự án](#dieu-142)
+
+---
+
+
 **Chương XIII**
 
 **CÁC VẤN ĐỀ KHÁC**
 
-**Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng**
+### Điều 140. Xử lý tình huống trong đấu thầu qua mạng và không qua mạng {#dieu-140}
 
 1. Trường hợp có lý do cần điều chỉnh giá gói thầu hoặc nội dung gói thầu, phải điều chỉnh kế hoạch lựa chọn nhà thầu theo quy định của pháp luật trước thời điểm đóng thầu, trừ trường hợp quy định tại khoản 2 và khoản 8 Điều này.
 
@@ -235,7 +244,7 @@ Trường hợp việc làm rõ đáp ứng được các điều kiện quy đ�
 
 34. Ngoài trường hợp quy định từ khoản 1 đến khoản 33 Điều này, khi phát sinh tình huống, chủ đầu tư xem xét, quyết định xử lý tình huống trên cơ sở bảo đảm cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế và trách nhiệm giải trình.
 
-**Điều 141. Quản lý nhà thầu**
+### Điều 141. Quản lý nhà thầu {#dieu-141}
 
 1. Trách nhiệm của nhà thầu:
 
@@ -261,6 +270,6 @@ c) Nhà thầu chịu trách nhiệm lựa chọn, sử dụng các nhà thầu 
 
 d) Nhà thầu chịu trách nhiệm thanh toán đầy đủ, đúng tiến độ cho nhà thầu phụ theo đúng thỏa thuận giữa nhà thầu với nhà thầu phụ.
 
-**Điều 142. Người có thẩm quyền đối với các dự án thành phần, tiểu dự án**
+### Điều 142. Người có thẩm quyền đối với các dự án thành phần, tiểu dự án {#dieu-142}
 
 Trường hợp dự án đầu tư được phân chia thành các dự án thành phần, vận hành, khai thác độc lập hoặc công tác bồi thường, hỗ trợ, tái định cư được tách thành tiểu dự án riêng theo các quy định pháp luật thì việc lựa chọn nhà thầu thực hiện các dự án thành phần, tiểu dự án được áp dụng như quy định đối với dự án độc lập. Người có thẩm quyền quyết định đầu tư các dự án thành phần, Chủ tịch Ủy ban nhân dân các cấp đối với tiểu dự án bồi thường, hỗ trợ, tái định cư thực hiện thẩm quyền, trách nhiệm của người có thẩm quyền trong việc tổ chức lựa chọn nhà thầu theo quy định của Luật Đấu thầu và Nghị định này.

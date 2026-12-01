@@ -26,6 +26,10 @@ Chào giá trực tuyến hỗ trợ tăng cạnh tranh về giá và yếu tố
 - [[dau-thau-qua-mang]] - Bối cảnh áp dụng
 - [[he-thong-mang-dau-thau-quoc-gia]] - Hạ tầng thực hiện
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-12c-chao-gia-truc-tuyen-rg-hang-hoa|Mẫu số 12C (Hàng hóa)]] & [[documents/tt-79-2025/mau-ho-so/mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van|Mẫu số 12D (Phi tư vấn)]] (TT 79) - Mẫu mời chào giá trực tuyến theo quy trình rút gọn
+
 ## Tham khảo
 
 - [[documents/nd-214-2025/chuong-01#dieu-2-giai-thich-tu-ngu]]

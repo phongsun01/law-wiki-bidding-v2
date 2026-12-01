@@ -13,13 +13,44 @@ tags: [nghị-định, nd-214-2025, chương-02]
 
 # Chương 02. QUY TRÌNH ĐẤU THẦU RỘNG RÃI, HẠN CHẾ KHÔNG QUA MẠNG ĐỐI VỚI GÓI THẦU CUNG CẤP DỊCH VỤ PHI TƯ VẤN, MUA SẮM HÀNG HÓA, XÂY LẮP, HỖN HỢP THEO PHƯƠNG THỨC MỘT GIAI ĐOẠN
 
+## Mục lục Điều khoản
+
+- **[Mục 1. PHƯƠNG THỨC MỘT GIAI ĐOẠN MỘT TÚI HỒ SƠ](#muc-1)**
+  - [Điều 24. Quy trình chi tiết](#dieu-24)
+  - [Điều 25. Lựa chọn danh sách ngắn](#dieu-25)
+  - [Điều 26. Lập hồ sơ mời thầu](#dieu-26)
+  - [Điều 27. Thẩm định và phê duyệt hồ sơ mời thầu](#dieu-27)
+  - [Điều 28. Tổ chức lựa chọn nhà thầu](#dieu-28)
+  - [Điều 29. Nguyên tắc đánh giá hồ sơ dự thầu](#dieu-29)
+  - [Điều 30. Làm rõ hồ sơ dự thầu](#dieu-30)
+  - [Điều 31. Sửa lỗi và hiệu chỉnh sai lệch](#dieu-31)
+  - [Điều 32. Kiểm tra và đánh giá hồ sơ dự thầu](#dieu-32)
+  - [Điều 33. Thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu](#dieu-33)
+  - [Điều 34. Hoàn thiện, ký kết hợp đồng](#dieu-34)
+  - [Điều 35. Quản lý thực hiện hợp đồng](#dieu-35)
+- **[Mục 2. PHƯƠNG THỨC MỘT GIAI ĐOẠN HAI TÚI HỒ SƠ](#muc-2)**
+  - [Điều 36. Quy trình chi tiết](#dieu-36)
+  - [Điều 37. Lập hồ sơ mời thầu](#dieu-37)
+  - [Điều 38. Tiêu chuẩn đánh giá tổng hợp](#dieu-38)
+  - [Điều 39. Thẩm định và phê duyệt hồ sơ mời thầu](#dieu-39)
+  - [Điều 40. Tổ chức lựa chọn nhà thầu](#dieu-40)
+  - [Điều 41. Nguyên tắc đánh giá, làm rõ hồ sơ dự thầu, sửa lỗi và hiệu chỉnh sai lệch](#dieu-41)
+  - [Điều 42. Kiểm tra và đánh giá hồ sơ đề xuất về kỹ thuật](#dieu-42)
+  - [Điều 43. Mở hồ sơ đề xuất về tài chính](#dieu-43)
+  - [Điều 44. Kiểm tra, đánh giá hồ sơ đề xuất về tài chính](#dieu-44)
+  - [Điều 45. Thương thảo hợp đồng](#dieu-45)
+  - [Điều 46. Thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng](#dieu-46)
+
+---
+
+
 **Chương II**
 
 **QUY TRÌNH ĐẤU THẦU RỘNG RÃI, HẠN CHẾ KHÔNG QUA MẠNG ĐỐI VỚI GÓI THẦU CUNG CẤP DỊCH VỤ PHI TƯ VẤN, MUA SẮM HÀNG HÓA, XÂY LẮP, HỖN HỢP THEO PHƯƠNG THỨC MỘT GIAI ĐOẠN**
 
-**Mục 1. PHƯƠNG THỨC MỘT GIAI ĐOẠN MỘT TÚI HỒ SƠ**
+## Mục 1. PHƯƠNG THỨC MỘT GIAI ĐOẠN MỘT TÚI HỒ SƠ {#muc-1}
 
-**Điều 24. Quy trình chi tiết**
+### Điều 24. Quy trình chi tiết {#dieu-24}
 
 1. Chuẩn bị lựa chọn nhà thầu, bao gồm:
 
@@ -57,7 +88,7 @@ c) Trình kết quả đánh giá hồ sơ dự thầu.
 
 Đối với gói thầu mua sắm hàng hóa, ngoài nhà thầu là tổ chức, nhà thầu là cá nhân, nhóm cá nhân chào thầu sản phẩm đổi mới sáng tạo của mình đáp ứng quy định tại khoản 4 Điều 6 của Nghị định này được tham dự thầu.
 
-**Điều 25. Lựa chọn danh sách ngắn**
+### Điều 25. Lựa chọn danh sách ngắn {#dieu-25}
 
 Căn cứ quy mô, tính chất của gói thầu, chủ đầu tư quyết định áp dụng thủ tục lựa chọn danh sách ngắn. Việc áp dụng thủ tục lựa chọn danh sách ngắn phải được ghi trong kế hoạch lựa chọn nhà thầu.
 
@@ -103,7 +134,7 @@ b) Sau khi phê duyệt, danh sách ngắn được đăng tải theo quy địn
 
 3. Các nhà thầu có tên trong danh sách ngắn không được liên danh với nhau để tham dự thầu; trường hợp liên danh với nhà thầu ngoài danh sách ngắn thì phải được sự chấp thuận của chủ đầu tư trước thời điểm đóng thầu.
 
-**Điều 26. Lập hồ sơ mời thầu**
+### Điều 26. Lập hồ sơ mời thầu {#dieu-26}
 
 1. Căn cứ lập hồ sơ mời thầu:
 
@@ -261,13 +292,13 @@ Trường hợp kế hoạch lựa chọn nhà thầu có quy định về tùy 
 
 Trường hợp nhà sản xuất hoặc văn phòng đại diện hoặc đại lý của nhà sản xuất thực hiện một hoặc một số hành vi sau mà không có lý do chính đáng: không cung cấp giấy phép bán hàng; cung cấp giấy phép bán hàng sau đó rút giấy phép này; chỉ cung cấp giấy phép bán hàng cho một hoặc một số nhà thầu làm hạn chế cạnh tranh; thực hiện các hành vi hạn chế cạnh tranh khác thì nhà thầu, chủ đầu tư đăng tải thông tin trên Hệ thống mạng đấu thầu quốc gia. Nhà sản xuất hoặc văn phòng đại diện hoặc đại lý của nhà sản xuất bị nhà thầu, chủ đầu tư phản ánh được phản hồi thông qua Hệ thống mạng đấu thầu quốc gia.
 
-**Điều 27. Thẩm định và phê duyệt hồ sơ mời thầu**
+### Điều 27. Thẩm định và phê duyệt hồ sơ mời thầu {#dieu-27}
 
 1. Chủ đầu tư không bắt buộc phải thẩm định hồ sơ mời thầu; trường hợp có yêu cầu thẩm định thì thực hiện theo quy định tại Điều 135 của Nghị định này trước khi phê duyệt.
 
 2. Việc phê duyệt hồ sơ mời thầu phải căn cứ vào tờ trình phê duyệt, báo cáo thẩm định hồ sơ mời thầu (nếu có).
 
-**Điều 28. Tổ chức lựa chọn nhà thầu**
+### Điều 28. Tổ chức lựa chọn nhà thầu {#dieu-28}
 
 1. Mời thầu:
 
@@ -305,7 +336,7 @@ b) Biên bản mở thầu: Các thông tin quy định tại điểm a khoản 
 
 c) Đại diện của chủ đầu tư phải ký xác nhận vào bản gốc đơn dự thầu, thư giảm giá (nếu có), giấy ủy quyền của người đại diện theo pháp luật của nhà thầu (nếu có); thỏa thuận liên danh (nếu có); bảo đảm dự thầu; các nội dung đề xuất về tài chính và các nội dung quan trọng khác của từng hồ sơ dự thầu.
 
-**Điều 29. Nguyên tắc đánh giá hồ sơ dự thầu**
+### Điều 29. Nguyên tắc đánh giá hồ sơ dự thầu {#dieu-29}
 
 1. Việc đánh giá hồ sơ dự thầu phải căn cứ vào tiêu chuẩn đánh giá hồ sơ dự thầu và các yêu cầu khác trong hồ sơ mời thầu, căn cứ vào hồ sơ dự thầu đã nộp, các tài liệu giải thích, làm rõ hồ sơ dự thầu của nhà thầu để bảo đảm lựa chọn được nhà thầu có đủ năng lực và kinh nghiệm, có giải pháp khả thi để thực hiện gói thầu; trường hợp hồ sơ mời thầu có các nội dung làm hạn chế cạnh tranh theo quy định tại khoản 2 Điều 26 của Nghị định này thì các nội dung này không phải căn cứ để xem xét đánh giá hồ sơ dự thầu.
 
@@ -335,7 +366,7 @@ d) Với điều kiện hồ sơ dự thầu đáp ứng cơ bản yêu cầu n�
 
 8. Chủ đầu tư không được chấp thuận cho nhà thầu sử dụng nhà thầu phụ mà nhà thầu phụ này có tham gia thực hiện cung cấp dịch vụ tư vấn cho gói thầu mà nhà thầu đã trúng thầu và các công việc tư vấn này bao gồm: lập, thẩm tra thiết kế kỹ thuật, thiết kế bản vẽ thi công, dự toán, thiết kế FEED; thẩm định giá; giám sát thực hiện hợp đồng, kiểm định; lập, thẩm định hồ sơ mời sơ tuyển, hồ sơ mời thầu; đánh giá hồ sơ dự sơ tuyển, hồ sơ dự thầu; thẩm định kết quả sơ tuyển, kết quả lựa chọn nhà thầu; tư vấn quản lý dự án, quản lý hợp đồng, tư vấn khác mà các dịch vụ tư vấn này có phần công việc liên quan trực tiếp tới gói thầu.
 
-**Điều 30. Làm rõ hồ sơ dự thầu**
+### Điều 30. Làm rõ hồ sơ dự thầu {#dieu-30}
 
 1. Sau khi mở thầu, nhà thầu có trách nhiệm làm rõ hồ sơ dự thầu theo yêu cầu của chủ đầu tư. Trường hợp hồ sơ dự thầu của nhà thầu thiếu tài liệu về tư cách hợp lệ, hợp đồng tương tự, năng lực sản xuất, báo cáo tài chính, nghĩa vụ kê khai thuế và nộp thuế, nhân sự, thiết bị thì chủ đầu tư yêu cầu nhà thầu làm rõ, bổ sung tài liệu để chứng minh tư cách hợp lệ, năng lực và kinh nghiệm, đối với phần xây lắp trong gói thầu EC, gói thầu xây lắp, PC được tổ chức đấu thầu trong nước, nội dung nhân sự chủ chốt, thiết bị chủ yếu, chủ đầu tư chỉ yêu cầu nhà thầu làm rõ, bổ sung tài liệu để chứng minh đối với nhà thầu xếp hạng thứ nhất.
 
@@ -347,7 +378,7 @@ d) Với điều kiện hồ sơ dự thầu đáp ứng cơ bản yêu cầu n�
 
 5. Trường hợp có nghi ngờ về tính xác thực của các tài liệu do nhà thầu cung cấp, chủ đầu tư được xác minh với các tổ chức, cá nhân có liên quan đến nội dung của tài liệu.
 
-**Điều 31. Sửa lỗi và hiệu chỉnh sai lệch**
+### Điều 31. Sửa lỗi và hiệu chỉnh sai lệch {#dieu-31}
 
 1. Sửa lỗi là việc sửa lại những sai sót trong hồ sơ dự thầu bao gồm lỗi số học và các lỗi khác được tiến hành theo nguyên tắc sau đây:
 
@@ -397,7 +428,7 @@ Trường hợp hồ sơ dự thầu của nhà thầu có sai lệch thiếu sa
 
 5. Sau khi sửa lỗi, hiệu chỉnh sai lệch và áp đơn giá đối với phần sai lệch thiếu theo quy định tại các khoản 1, 2, 3 và 4 Điều này, chủ đầu tư phải thông báo bằng văn bản cho nhà thầu về việc sửa lỗi, hiệu chỉnh sai lệch, áp đơn giá đối với hồ sơ dự thầu của nhà thầu. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo của chủ đầu tư, nhà thầu phải có văn bản thông báo cho chủ đầu tư về việc chấp thuận kết quả sửa lỗi, hiệu chỉnh sai lệch, áp đơn giá theo thông báo của chủ đầu tư. Trường hợp nhà thầu không đồng ý với kết quả sửa lỗi, hiệu chỉnh sai lệch, áp đơn giá theo thông báo của chủ đầu tư thì hồ sơ dự thầu của nhà thầu đó bị loại, trừ trường hợp việc sửa lỗi, hiệu chỉnh sai lệch, áp đơn giá của chủ đầu tư không phù hợp, chính xác.
 
-**Điều 32. Kiểm tra và đánh giá hồ sơ dự thầu**
+### Điều 32. Kiểm tra và đánh giá hồ sơ dự thầu {#dieu-32}
 
 1. Kiểm tra tính hợp lệ của hồ sơ dự thầu:
 
@@ -445,7 +476,7 @@ g) Những nội dung cần lưu ý (nếu có).
 
 6. Đối với gói thầu mua sắm hàng hóa, xây lắp, cung cấp dịch vụ phi tư vấn áp dụng đấu thầu quốc tế, gói thầu hỗn hợp và gói thầu áp dụng đấu thầu hạn chế quy định tại khoản 1 Điều 22 của Luật Đấu thầu, trường hợp áp dụng thương thảo hợp đồng, chủ đầu tư mời nhà thầu xếp hạng thứ nhất thương thảo hợp đồng theo quy định tại Điều 45 của Nghị định này.
 
-**Điều 33. Thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu**
+### Điều 33. Thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu {#dieu-33}
 
 1. Căn cứ báo cáo đánh giá hồ sơ dự thầu của tổ chuyên gia, kết quả thương thảo hợp đồng (nếu có), tổ thẩm định thực hiện thẩm định kết quả lựa chọn nhà thầu theo quy định tại khoản 1 và khoản 4 Điều 136 của Nghị định này trước khi được chủ đầu tư phê duyệt.
 
@@ -475,7 +506,7 @@ c) Kế hoạch hoàn thiện, ký kết hợp đồng với nhà thầu đượ
 
 Trường hợp có yêu cầu giải thích về lý do cụ thể nhà thầu không trúng thầu, nhà thầu gửi đề nghị tới chủ đầu tư hoặc gặp trực tiếp chủ đầu tư. Chủ đầu tư có trách nhiệm trả lời yêu cầu của nhà thầu trong thời hạn 02 ngày làm việc kể từ ngày nhận được yêu cầu của nhà thầu.
 
-**Điều 34. Hoàn thiện, ký kết hợp đồng**
+### Điều 34. Hoàn thiện, ký kết hợp đồng {#dieu-34}
 
 1. Chủ đầu tư mời nhà thầu trúng thầu đến hoàn thiện hợp đồng. Trong quá trình hoàn thiện hợp đồng, các bên tiến hành hoàn thiện dự thảo văn bản hợp đồng; điều kiện cụ thể của hợp đồng, phụ lục hợp đồng gồm danh mục chi tiết về phạm vi công việc, biểu giá, tiến độ thực hiện (nếu có). Việc hoàn thiện hợp đồng được thực hiện trên cơ sở:
 
@@ -495,7 +526,7 @@ d) Các nội dung nêu trong hồ sơ dự thầu và giải thích làm rõ h�
 
 4. Nhà thầu được quyền từ chối hoàn thiện hợp đồng, không bị đánh giá về uy tín theo quy định tại khoản 1 Điều 20 của Nghị định này và được hoàn trả giá trị bảo đảm dự thầu (nếu có) trong trường hợp chủ đầu tư đưa ra các yêu cầu khi hoàn thiện hợp đồng không phù hợp với nội dung của hồ sơ mời thầu, hồ sơ dự thầu, kết quả thương thảo hợp đồng (nếu có), quyết định phê duyệt kết quả lựa chọn nhà thầu.
 
-**Điều 35. Quản lý thực hiện hợp đồng**
+### Điều 35. Quản lý thực hiện hợp đồng {#dieu-35}
 
 1. Quản lý thực hiện hợp đồng bao gồm các nội dung: tiến độ thực hiện, chất lượng, chi phí và các nội dung khác của hợp đồng. Chủ đầu tư có trách nhiệm quản lý việc thực hiện hợp đồng.
 
@@ -503,9 +534,9 @@ d) Các nội dung nêu trong hồ sơ dự thầu và giải thích làm rõ h�
 
 3. Chủ đầu tư có trách nhiệm công khai về kết quả thực hiện hợp đồng của nhà thầu trên Hệ thống mạng đấu thầu quốc gia theo quy định tại khoản 3 và khoản 4 Điều 20 của Nghị định này. Đối với gói thầu có nội dung cung cấp hàng hóa, chủ đầu tư còn phải công khai trên Hệ thống mạng đấu thầu quốc gia về chất lượng hàng hóa do nhà thầu cung cấp theo quy định tại các khoản 5, 6 và 7 Điều 20 của Nghị định này.
 
-**Mục 2. PHƯƠNG THỨC MỘT GIAI ĐOẠN HAI TÚI HỒ SƠ**
+## Mục 2. PHƯƠNG THỨC MỘT GIAI ĐOẠN HAI TÚI HỒ SƠ {#muc-2}
 
-**Điều 36. Quy trình chi tiết**
+### Điều 36. Quy trình chi tiết {#dieu-36}
 
 1. Chuẩn bị lựa chọn nhà thầu, bao gồm:
 
@@ -553,7 +584,7 @@ d) Trình kết quả đánh giá hồ sơ dự thầu.
 
 Đối với gói thầu mua sắm hàng hóa, ngoài nhà thầu là tổ chức, nhà thầu là cá nhân, nhóm cá nhân chào thầu sản phẩm đổi mới sáng tạo của mình đáp ứng quy định tại khoản 4 Điều 6 của Nghị định này được tham dự thầu.
 
-**Điều 37. Lập hồ sơ mời thầu**
+### Điều 37. Lập hồ sơ mời thầu {#dieu-37}
 
 1. Trường hợp gói thầu áp dụng lựa chọn danh sách ngắn thì thực hiện theo quy định tại Điều 25 của Nghị định này.
 
@@ -625,7 +656,7 @@ d) Tiêu chuẩn xác định giá đánh giá (đối với trường hợp áp
 
 15. Quy định về giấy phép bán hàng được thực hiện theo quy định tại khoản 12 Điều 26 của Nghị định này.
 
-**Điều 38. Tiêu chuẩn đánh giá tổng hợp**
+### Điều 38. Tiêu chuẩn đánh giá tổng hợp {#dieu-38}
 
 1. Tiêu chuẩn đánh giá tổng hợp được áp dụng đối với phương pháp kết hợp giữa kỹ thuật và giá trên cơ sở xác định điểm tổng hợp.
 
@@ -659,13 +690,13 @@ c) Đối với gói thầu quy định khoản 1a Điều 31 của Luật Đấ
 
 3. Trường hợp cần ưu tiên về yếu tố kỹ thuật so với yếu tố về giá, chủ đầu tư xem xét, quyết định tỷ trọng điểm về kỹ thuật (K) và tỷ trọng điểm về giá (T) nhưng đảm bảo tỷ trọng điểm về kỹ thuật không vượt quá 50% đối gói thầu quy định tại điểm a và điểm b khoản 2 Điều này.
 
-**Điều 39. Thẩm định và phê duyệt hồ sơ mời thầu**
+### Điều 39. Thẩm định và phê duyệt hồ sơ mời thầu {#dieu-39}
 
 1. Chủ đầu tư không bắt buộc phải thẩm định hồ sơ mời thầu; trường hợp có yêu cầu thẩm định thì thực hiện theo quy định tại Điều 135 của Nghị định này trước khi phê duyệt.
 
 2. Việc phê duyệt hồ sơ mời thầu được thực hiện bằng văn bản căn cứ vào tờ trình phê duyệt, báo cáo thẩm định hồ sơ mời thầu (nếu có).
 
-**Điều 40. Tổ chức lựa chọn nhà thầu**
+### Điều 40. Tổ chức lựa chọn nhà thầu {#dieu-40}
 
 1. Mời thầu:
 
@@ -693,7 +724,7 @@ d) Đại diện của chủ đầu tư phải ký xác nhận vào bản gốc 
 
 đ) Hồ sơ đề xuất về tài chính của tất cả các nhà thầu được chủ đầu tư niêm phong trong một túi riêng biệt và được đại diện của chủ đầu tư, nhà thầu tham dự lễ mở hồ sơ đề xuất về kỹ thuật ký niêm phong.
 
-**Điều 41. Nguyên tắc đánh giá, làm rõ hồ sơ dự thầu, sửa lỗi và hiệu chỉnh sai lệch**
+### Điều 41. Nguyên tắc đánh giá, làm rõ hồ sơ dự thầu, sửa lỗi và hiệu chỉnh sai lệch {#dieu-41}
 
 1. Việc đánh giá hồ sơ dự thầu thực hiện theo nguyên tắc quy định tại các khoản 1, 2, 3, 5, 6, 7 và 8 Điều 29 của Nghị định này.
 
@@ -703,7 +734,7 @@ d) Đại diện của chủ đầu tư phải ký xác nhận vào bản gốc 
 
 3. Việc sửa lỗi và hiệu chỉnh sai lệch thực hiện theo quy định tại Điều 31 của Nghị định này.
 
-**Điều 42. Kiểm tra và đánh giá hồ sơ đề xuất về kỹ thuật**
+### Điều 42. Kiểm tra và đánh giá hồ sơ đề xuất về kỹ thuật {#dieu-42}
 
 1. Nội dung kiểm tra tính hợp lệ của hồ sơ đề xuất về kỹ thuật:
 
@@ -735,7 +766,7 @@ b) Nhà thầu đáp ứng yêu cầu về kỹ thuật hoặc đạt điểm k�
 
 5. Tổ chuyên gia lập báo cáo đánh giá hồ sơ đề xuất về kỹ thuật trình chủ đầu tư xem xét. Danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật được thẩm định theo quy định tại khoản 1 và khoản 3 Điều 136 của Nghị định này. Căn cứ báo cáo đánh giá hồ sơ đề xuất kỹ thuật, báo cáo thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, chủ đầu tư phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật. Chủ đầu tư thông báo danh sách các nhà thầu đáp ứng và nhà thầu không đáp ứng yêu cầu về kỹ thuật bằng văn bản, nêu lý do nhà thầu không đáp ứng đồng thời mời tất cả các nhà thầu tham dự thầu đến mở hồ sơ đề xuất về tài chính; báo cáo đánh giá hồ sơ đề xuất về kỹ thuật, báo cáo thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, quyết định phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật phải có thứ tự xếp hạng các nhà thầu đáp ứng yêu cầu về kỹ thuật. Chủ đầu tư phải đăng tải danh sách nhà thầu đáp ứng về kỹ thuật trên Hệ thống mạng đấu thầu quốc gia trong thời hạn 05 ngày làm việc kể từ ngày phê duyệt danh sách này.
 
-**Điều 43. Mở hồ sơ đề xuất về tài chính**
+### Điều 43. Mở hồ sơ đề xuất về tài chính {#dieu-43}
 
 1. Chủ đầu tư kiểm tra niêm phong túi đựng các hồ sơ đề xuất về tài chính.
 
@@ -753,7 +784,7 @@ a) Các thông tin quy định tại khoản 1 và khoản 2 Điều này phải
 
 b) Đại diện của chủ đầu tư phải ký xác nhận vào tất cả các trang bản gốc của hồ sơ đề xuất về tài chính.
 
-**Điều 44. Kiểm tra, đánh giá hồ sơ đề xuất về tài chính**
+### Điều 44. Kiểm tra, đánh giá hồ sơ đề xuất về tài chính {#dieu-44}
 
 1. Nội dung kiểm tra tính hợp lệ của hồ sơ đề xuất về tài chính:
 
@@ -775,7 +806,7 @@ a) Việc đánh giá chi tiết hồ sơ đề xuất về tài chính và xế
 
 b) Tổ chuyên gia lập báo cáo đánh giá hồ sơ dự thầu, trình chủ đầu tư xem xét theo quy định tại khoản 5 Điều 32 của Nghị định này. Chủ đầu tư không phải phê duyệt danh sách xếp hạng nhà thầu. Trường hợp áp dụng thương thảo hợp đồng, chủ đầu tư mời nhà thầu xếp hạng thứ nhất thương thảo hợp đồng theo quy định tại Điều 45 của Nghị định này.
 
-**Điều 45. Thương thảo hợp đồng**
+### Điều 45. Thương thảo hợp đồng {#dieu-45}
 
 1. Trường hợp gói thầu áp dụng thương thảo hợp đồng, nhà thầu xếp hạng thứ nhất được chủ đầu tư mời đến thương thảo hợp đồng.
 
@@ -817,7 +848,7 @@ e) Các nội dung cần thiết khác.
 
 8. Trường hợp thương thảo không thành công, chủ đầu tư xem xét, quyết định mời nhà thầu xếp hạng tiếp theo vào thương thảo.
 
-**Điều 46. Thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng**
+### Điều 46. Thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng {#dieu-46}
 
 1. Việc thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu thực hiện theo quy định tại Điều 33 của Nghị định này.
 

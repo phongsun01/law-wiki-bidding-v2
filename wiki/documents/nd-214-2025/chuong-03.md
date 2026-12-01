@@ -13,13 +13,35 @@ tags: [nghị-định, nd-214-2025, chương-03]
 
 # Chương 03. QUY TRÌNH ĐẤU THẦU RỘNG RÃI, HẠN CHẾ KHÔNG QUA MẠNG ĐỐI VỚI GÓI THẦU MUA SẮM HÀNG HÓA, XÂY LẮP, HỖN HỢP THEO PHƯƠNG THỨC HAI GIAI ĐOẠN
 
+## Mục lục Điều khoản
+
+- **[Mục 1. PHƯƠNG THỨC HAI GIAI ĐOẠN MỘT TÚI HỒ SƠ](#muc-1)**
+  - [Điều 47. Chuẩn bị đấu thầu giai đoạn một](#dieu-47)
+  - [Điều 48. Tổ chức đấu thầu giai đoạn một](#dieu-48)
+  - [Điều 49. Đánh giá hồ sơ đề xuất về kỹ thuật, trình, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một](#dieu-49)
+  - [Điều 50. Chuẩn bị, tổ chức đấu thầu giai đoạn hai](#dieu-50)
+  - [Điều 51. Đánh giá hồ sơ dự thầu giai đoạn hai](#dieu-51)
+  - [Điều 52. Thương thảo hợp đồng, thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng](#dieu-52)
+- **[Mục 2. PHƯƠNG THỨC HAI GIAI ĐOẠN HAI TÚI HỒ SƠ](#muc-2)**
+  - [Điều 53. Chuẩn bị đấu thầu giai đoạn một](#dieu-53)
+  - [Điều 54. Tổ chức đấu thầu giai đoạn một](#dieu-54)
+  - [Điều 55. Đánh giá hồ sơ đề xuất về kỹ thuật, thẩm định, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một](#dieu-55)
+  - [Điều 56. Chuẩn bị, tổ chức đấu thầu giai đoạn hai](#dieu-56)
+  - [Điều 57. Đánh giá hồ sơ đề xuất về kỹ thuật giai đoạn hai](#dieu-57)
+  - [Điều 58. Thẩm định, phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật giai đoạn hai](#dieu-58)
+  - [Điều 59. Đánh giá hồ sơ đề xuất về tài chính giai đoạn hai](#dieu-59)
+  - [Điều 60. Thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng](#dieu-60)
+
+---
+
+
 **Chương III**
 
 **QUY TRÌNH ĐẤU THẦU RỘNG RÃI, HẠN CHẾ KHÔNG QUA MẠNG ĐỐI VỚI GÓI THẦU MUA SẮM HÀNG HÓA, XÂY LẮP, HỖN HỢP THEO PHƯƠNG THỨC HAI GIAI ĐOẠN**
 
-**Mục 1. PHƯƠNG THỨC HAI GIAI ĐOẠN MỘT TÚI HỒ SƠ**
+## Mục 1. PHƯƠNG THỨC HAI GIAI ĐOẠN MỘT TÚI HỒ SƠ {#muc-1}
 
-**Điều 47. Chuẩn bị đấu thầu giai đoạn một**
+### Điều 47. Chuẩn bị đấu thầu giai đoạn một {#dieu-47}
 
 1. Thủ tục lựa chọn danh sách ngắn đối với trường hợp đấu thầu rộng rãi và đấu thầu hạn chế thực hiện theo quy định tại Điều 25 của Nghị định này.
 
@@ -37,7 +59,7 @@ a) Hồ sơ mời thầu được thẩm định theo quy định tại Điều 
 
 b) Việc phê duyệt hồ sơ mời thầu căn cứ vào tờ trình phê duyệt, báo cáo thẩm định hồ sơ mời thầu.
 
-**Điều 48. Tổ chức đấu thầu giai đoạn một**
+### Điều 48. Tổ chức đấu thầu giai đoạn một {#dieu-48}
 
 1. Việc mời thầu giai đoạn một thực hiện theo quy định tại khoản 1 Điều 28 của Nghị định này.
 
@@ -55,7 +77,7 @@ Việc mở thầu thực hiện theo quy định tại khoản 4 Điều 28 c�
 
 Biên bản mở thầu giai đoạn một không bao gồm các thông tin về bảo đảm dự thầu, giá dự thầu và giá trị giảm giá (nếu có) của các nhà thầu.
 
-**Điều 49. Đánh giá hồ sơ đề xuất về kỹ thuật, trình, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một**
+### Điều 49. Đánh giá hồ sơ đề xuất về kỹ thuật, trình, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một {#dieu-49}
 
 1. Nguyên tắc đánh giá hồ sơ dự thầu thực hiện theo quy định tại Điều 29 của Nghị định này.
 
@@ -63,7 +85,7 @@ Biên bản mở thầu giai đoạn một không bao gồm các thông tin về
 
 3. Việc phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một thực hiện theo quy định tại Điều 33 của Nghị định này. Danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một phải được đăng tải trên Hệ thống mạng đấu thầu quốc gia chậm nhất là 05 ngày làm việc kể từ ngày phê duyệt.
 
-**Điều 50. Chuẩn bị, tổ chức đấu thầu giai đoạn hai**
+### Điều 50. Chuẩn bị, tổ chức đấu thầu giai đoạn hai {#dieu-50}
 
 1. Trao đổi về hồ sơ dự thầu giai đoạn một:
 
@@ -101,7 +123,7 @@ Việc chuẩn bị, nộp, tiếp nhận, quản lý, sửa đổi, rút hồ s
 
 Việc mở thầu thực hiện theo quy định tại khoản 4 Điều 28 của Nghị định này.
 
-**Điều 51. Đánh giá hồ sơ dự thầu giai đoạn hai**
+### Điều 51. Đánh giá hồ sơ dự thầu giai đoạn hai {#dieu-51}
 
 1. Nguyên tắc đánh giá hồ sơ dự thầu thực hiện theo quy định tại Điều 29 của Nghị định này.
 
@@ -111,7 +133,7 @@ Việc mở thầu thực hiện theo quy định tại khoản 4 Điều 28 c�
 
 4. Việc đánh giá hồ sơ dự thầu thực hiện theo quy định tại Điều 32 của Nghị định này.
 
-**Điều 52. Thương thảo hợp đồng, thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng**
+### Điều 52. Thương thảo hợp đồng, thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng {#dieu-52}
 
 1. Nhà thầu xếp hạng thứ nhất được chủ đầu tư mời đến thương thảo hợp đồng.
 
@@ -121,9 +143,9 @@ Việc mở thầu thực hiện theo quy định tại khoản 4 Điều 28 c�
 
 4. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này.
 
-**Mục 2. PHƯƠNG THỨC HAI GIAI ĐOẠN HAI TÚI HỒ SƠ**
+## Mục 2. PHƯƠNG THỨC HAI GIAI ĐOẠN HAI TÚI HỒ SƠ {#muc-2}
 
-**Điều 53. Chuẩn bị đấu thầu giai đoạn một**
+### Điều 53. Chuẩn bị đấu thầu giai đoạn một {#dieu-53}
 
 1. Thủ tục lựa chọn danh sách ngắn đối với trường hợp đấu thầu rộng rãi và đấu thầu hạn chế thực hiện theo quy định tại Điều 25 của Nghị định này.
 
@@ -139,7 +161,7 @@ a) Hồ sơ mời thầu được thẩm định theo quy định tại Điều 
 
 b) Việc phê duyệt hồ sơ mời thầu căn cứ vào tờ trình phê duyệt, báo cáo thẩm định hồ sơ mời thầu.
 
-**Điều 54. Tổ chức đấu thầu giai đoạn một**
+### Điều 54. Tổ chức đấu thầu giai đoạn một {#dieu-54}
 
 1. Việc mời thầu giai đoạn một thực hiện theo quy định tại khoản 1 Điều 28 của Nghị định này.
 
@@ -153,7 +175,7 @@ a) Việc mở thầu thực hiện theo quy định tại khoản 4 Điều 28 
 
 b) Biên bản mở thầu giai đoạn một không bao gồm các thông tin về bảo đảm dự thầu, giá dự thầu và giá trị giảm giá của các nhà thầu.
 
-**Điều 55. Đánh giá hồ sơ đề xuất về kỹ thuật, thẩm định, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một**
+### Điều 55. Đánh giá hồ sơ đề xuất về kỹ thuật, thẩm định, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một {#dieu-55}
 
 1. Nguyên tắc đánh giá hồ sơ dự thầu thực hiện theo quy định tại Điều 29 của Nghị định này.
 
@@ -161,7 +183,7 @@ b) Biên bản mở thầu giai đoạn một không bao gồm các thông tin v
 
 3. Việc thẩm định, phê duyệt, công khai danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một thực hiện theo quy định tại Điều 33 của Nghị định này. Danh sách nhà thầu đáp ứng yêu cầu của hồ sơ mời thầu giai đoạn một được đăng tải trên Hệ thống mạng đấu thầu quốc gia chậm nhất là 05 ngày làm việc kể từ ngày phê duyệt.
 
-**Điều 56. Chuẩn bị, tổ chức đấu thầu giai đoạn hai**
+### Điều 56. Chuẩn bị, tổ chức đấu thầu giai đoạn hai {#dieu-56}
 
 1. Trao đổi về hồ sơ dự thầu giai đoạn một:
 
@@ -199,19 +221,19 @@ Việc chuẩn bị, nộp, tiếp nhận, quản lý, sửa đổi, rút hồ s
 
 Việc mở hồ sơ đề xuất về kỹ thuật thực hiện theo quy định tại khoản 4 Điều 40 của Nghị định này.
 
-**Điều 57. Đánh giá hồ sơ đề xuất về kỹ thuật giai đoạn hai**
+### Điều 57. Đánh giá hồ sơ đề xuất về kỹ thuật giai đoạn hai {#dieu-57}
 
 1. Nguyên tắc đánh giá hồ sơ dự thầu thực hiện theo quy định tại Điều 29 của Nghị định này.
 
 2. Việc làm rõ hồ sơ dự thầu thực hiện theo quy định tại Điều 30 của Nghị định này.
 
-**Điều 58. Thẩm định, phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật giai đoạn hai**
+### Điều 58. Thẩm định, phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật giai đoạn hai {#dieu-58}
 
 1. Thẩm định, phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật giai đoạn hai thực hiện theo quy định tại khoản 1 và khoản 3 Điều 136 của Nghị định này.
 
 2. Chủ đầu tư thông báo, đăng tải danh sách các nhà thầu đáp ứng yêu cầu về kỹ thuật trên Hệ thống mạng đấu thầu quốc gia chậm nhất là 05 ngày làm việc kể từ ngày danh sách này được phê duyệt và tiến hành mở hồ sơ đề xuất về tài chính đối với các nhà thầu đáp ứng yêu cầu về kỹ thuật.
 
-**Điều 59. Đánh giá hồ sơ đề xuất về tài chính giai đoạn hai**
+### Điều 59. Đánh giá hồ sơ đề xuất về tài chính giai đoạn hai {#dieu-59}
 
 1. Nguyên tắc đánh giá hồ sơ dự thầu thực hiện theo quy định tại Điều 29 của Nghị định này.
 
@@ -221,7 +243,7 @@ Việc mở hồ sơ đề xuất về kỹ thuật thực hiện theo quy đị
 
 4. Việc đánh giá hồ sơ đề xuất về tài chính thực hiện theo quy định tại Điều 44 của Nghị định này.
 
-**Điều 60. Thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng**
+### Điều 60. Thẩm định, phê duyệt và công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng {#dieu-60}
 
 1. Nhà thầu xếp hạng thứ nhất được chủ đầu tư mời đến thương thảo hợp đồng.
 

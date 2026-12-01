@@ -609,6 +609,92 @@ def ingest_ehsmt_bundle(cfg):
         write_wiki_page(f"{slug}/{sf['name']}.md", sf_fm, sf_body)
 
 
+def ingest_single_template(cfg):
+    """Ingest a compact standalone template file (12C, 12D, 14A, 14B) with anchors, TOC, and clean footnotes."""
+    raw_lines = (RAW_DIR / cfg["raw_file"]).read_text(encoding="utf-8").splitlines()
+    fn_start = cfg["fn_start"]
+    fn_map = extract_footnotes(raw_lines, fn_start) if fn_start else {}
+    body_lines = raw_lines[: fn_start - 1] if fn_start else raw_lines
+
+    out_lines = []
+    toc_entries = []
+    seen_anchors = set()
+
+    for ln in body_lines:
+        s = ln.strip()
+        # Normalize stray H1/H2 lines in 14A
+        if s == "# BÁO CÁO ĐÁNH GIÁ E-HSDT":
+            out_lines.append("**BÁO CÁO ĐÁNH GIÁ E-HSDT**")
+            continue
+        if s.startswith("## *[Trường hợp không có nội dung này") or s == "## Báo cáo đánh giá này được lập bởi:":
+            out_lines.append(s.lstrip("#").strip())
+            continue
+
+        # Convert major Roman sections (I., II., III.) to H2 with anchor
+        m_sec = re.match(r"^(?:##\s*|\*\*)(I{1,3})\.\s+(.+?)(?:\*\*)?$", s)
+        if m_sec:
+            roman = m_sec.group(1).lower()
+            title = m_sec.group(2).replace("**", "").strip()
+            anchor = f"muc-{roman}"
+            if anchor not in seen_anchors:
+                seen_anchors.add(anchor)
+                out_lines.append(f"## {m_sec.group(1)}. {title} {{#{anchor}}}")
+                toc_entries.append((f"{m_sec.group(1)}. {title}", anchor))
+                continue
+
+        # Convert sub-template headings (**Mẫu số 01...**, **Mẫu số 02A...**) to H2 with anchor
+        m_sub = re.match(r"^\*\*Mẫu số\s+(\d+[A-Z]?)(?:\s*\([^)]+\))?\*\*$", s)
+        if m_sub:
+            mnum = m_sub.group(1).lower()
+            anchor = f"mau-{mnum}"
+            if anchor not in seen_anchors:
+                seen_anchors.add(anchor)
+                label = s.replace("**", "").strip()
+                out_lines.append(f"---\n\n## {label} {{#{anchor}}}")
+                toc_entries.append((label, anchor))
+                continue
+
+        out_lines.append(ln)
+
+    body_text = "\n".join(out_lines)
+    body_text = clean_inline(body_text)
+    body_text = apply_footnotes_to_slice(body_text, fn_map)
+
+    toc_md = ""
+    if toc_entries:
+        toc_lines = ["## Mục lục biểu mẫu & phần chính", ""]
+        for lbl, anc in toc_entries:
+            toc_lines.append(f"- [{lbl}](#{anc})")
+        toc_md = "\n".join(toc_lines) + "\n\n---\n\n"
+
+    callout = f"\n{cfg['callout']}\n" if cfg.get("callout") else ""
+
+    full_body = f"""# Mẫu số {cfg['code']} — {cfg['full_title']}
+
+**Thuộc:** [[documents/tt-79-2025|Thông tư 79/2025/TT-BTC]] ({cfg['dieu4_ref']})  
+**Áp dụng cho:** {cfg['applies_to']}  
+**Điều luật & Khái niệm:** {cfg['related_links']}
+{callout}
+---
+
+{toc_md}{body_text}"""
+
+    write_wiki_page(
+        cfg["out_file"],
+        {
+            "type": "document-template",
+            "document_id": "tt-79-2025",
+            "template_code": cfg["code"],
+            "title": f"Mẫu số {cfg['code']}: {cfg['full_title']}",
+            "effective_date": "2025-10-01",
+            "status": "active",
+            "related_law_articles": cfg["related_articles"],
+            "tags": cfg["tags"],
+        },
+        full_body,
+    )
+
+
 def main():
     print("🚀 Ingesting TT-79 templates from raw/ into wiki/documents/tt-79-2025/mau-ho-so/ ...")
     ingest_01_02()
@@ -851,7 +937,65 @@ def main():
     for b in bundles:
         ingest_ehsmt_bundle(b)
 
-    print("\n✅ Completed generating 22 TT-79 template wiki files.")
+    single_templates = [
+        {
+            "raw_file": "tt79-mau-12c-cgttrg-mshh.md",
+            "out_file": "mau-12c-chao-gia-truc-tuyen-rg-hang-hoa.md",
+            "code": "12C",
+            "full_title": "Mẫu mời chào giá trực tuyến gói thầu mua sắm hàng hóa theo quy trình rút gọn",
+            "dieu4_ref": "Điểm c Khoản 12 Điều 4",
+            "applies_to": "Gói thầu mua sắm hàng hóa áp dụng hình thức chào giá trực tuyến theo quy trình rút gọn trên Hệ thống mạng đấu thầu quốc gia",
+            "related_links": "[[dieu-50-dau-thau-qua-mang|Điều 50]], [[documents/nd-214-2025/chuong-07#dieu-99|Điều 99–100 NĐ 214/2025]] | [[chao-gia-truc-tuyen|Chào giá trực tuyến]], [[hang-hoa|Hàng hóa]]",
+            "related_articles": [24, 50, 64, 65],
+            "tags": ["thông-tư-79", "biểu-mẫu", "chào-giá-trực-tuyến", "rút-gọn", "hàng-hóa", "mau-12c"],
+            "fn_start": 646,
+            "callout": "> [!NOTE]\n> **Đối chiếu quy định liên quan:** Điều kiện và hạn mức áp dụng chào giá trực tuyến quy trình rút gọn thực hiện theo [[documents/nd-214-2025/chuong-07#dieu-99|Điều 99 Nghị định 214/2025/NĐ-CP]] và [[documents/nd-349-2026#dieu-9|Điều 9 Nghị định 349/2026/NĐ-CP]].",
+        },
+        {
+            "raw_file": "tt79-mau-12d-cgttrg-ptv.md",
+            "out_file": "mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van.md",
+            "code": "12D",
+            "full_title": "Mẫu mời chào giá trực tuyến gói thầu dịch vụ phi tư vấn theo quy trình rút gọn",
+            "dieu4_ref": "Điểm d Khoản 12 Điều 4",
+            "applies_to": "Gói thầu dịch vụ phi tư vấn áp dụng hình thức chào giá trực tuyến theo quy trình rút gọn trên Hệ thống mạng đấu thầu quốc gia",
+            "related_links": "[[dieu-50-dau-thau-qua-mang|Điều 50]], [[documents/nd-214-2025/chuong-07#dieu-99|Điều 99–100 NĐ 214/2025]] | [[chao-gia-truc-tuyen|Chào giá trực tuyến]], [[dich-vu-phi-tu-van|Dịch vụ phi tư vấn]]",
+            "related_articles": [24, 50, 64, 65],
+            "tags": ["thông-tư-79", "biểu-mẫu", "chào-giá-trực-tuyến", "rút-gọn", "dịch-vụ-phi-tư-vấn", "mau-12d"],
+            "fn_start": 639,
+            "callout": "> [!NOTE]\n> **Đối chiếu quy định liên quan:** Điều kiện áp dụng chào giá trực tuyến quy trình rút gọn thực hiện theo [[documents/nd-214-2025/chuong-07#dieu-99|Điều 99 Nghị định 214/2025/NĐ-CP]] và [[documents/nd-349-2026#dieu-9|Điều 9 Nghị định 349/2026/NĐ-CP]].",
+        },
+        {
+            "raw_file": "tt-79-mau-14a.md",
+            "out_file": "mau-14a-bao-cao-danh-gia-qt01.md",
+            "code": "14A",
+            "full_title": "Mẫu Báo cáo đánh giá E-HSDT theo quy trình 01 (01 giai đoạn 01 túi hồ sơ)",
+            "dieu4_ref": "Điểm a Khoản 14 Điều 4 & Điểm a Khoản 1 Điều 30",
+            "applies_to": "Gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt/máy mượn, chào giá trực tuyến quy trình thông thường (1GĐ1T) đánh giá theo Quy trình 01",
+            "related_links": "[[dieu-19-to-chuyen-gia|Điều 19]], [[dieu-58-phuong-phap-phi-tu-van|Điều 58]], [[dieu-61-xet-duyet-trung-thau-phi-tu-van|Điều 61]], [[documents/tt-79-2025/chuong-03#dieu-30|Điều 30 TT 79]] | [[danh-gia-ho-so|Đánh giá hồ sơ]], [[to-chuyen-gia|Tổ chuyên gia]]",
+            "related_articles": [19, 30, 50, 58, 61, 80],
+            "tags": ["thông-tư-79", "biểu-mẫu", "báo-cáo-đánh-giá", "quy-trình-01", "mau-14a"],
+            "fn_start": 703,
+            "callout": "> [!NOTE]\n> **Đối chiếu Quy trình 01 vs Quy trình 02:** Quy trình 01 (Mẫu 14A) đánh giá tuần tự Tính hợp lệ → Năng lực kinh nghiệm → Kỹ thuật → Tài chính cho tất cả nhà thầu (áp dụng cho mọi gói 1GĐ1T). Xem thêm [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B (Quy trình 02)]] và mẫu báo cáo đánh giá không qua mạng tại [[documents/tt-134-2026#dieu-2|Thông tư 134/2026/TT-BTC]].",
+        },
+        {
+            "raw_file": "tt-79-mau-14b.md",
+            "out_file": "mau-14b-bao-cao-danh-gia-qt02.md",
+            "code": "14B",
+            "full_title": "Mẫu Báo cáo đánh giá E-HSDT theo quy trình 02 (01 giai đoạn 01 túi hồ sơ)",
+            "dieu4_ref": "Điểm b Khoản 14 Điều 4 & Điểm b Khoản 1 Điều 30",
+            "applies_to": "Gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, máy đặt/máy mượn (1GĐ1T) dùng phương pháp giá thấp nhất, các nhà thầu/E-HSDT không có ưu đãi và không có từ 02 nhà thầu cùng xếp thứ nhất",
+            "related_links": "[[dieu-19-to-chuyen-gia|Điều 19]], [[dieu-58-phuong-phap-phi-tu-van|Điều 58]], [[dieu-61-xet-duyet-trung-thau-phi-tu-van|Điều 61]], [[documents/tt-79-2025/chuong-03#dieu-30|Điều 30 TT 79]] | [[danh-gia-ho-so|Đánh giá hồ sơ]], [[to-chuyen-gia|Tổ chuyên gia]]",
+            "related_articles": [19, 30, 50, 58, 61, 80],
+            "tags": ["thông-tư-79", "biểu-mẫu", "báo-cáo-đánh-giá", "quy-trình-02", "mau-14b"],
+            "fn_start": 404,
+            "callout": "> [!NOTE]\n> **Điều kiện áp dụng Quy trình 02 ([[documents/tt-79-2025/chuong-03#dieu-30|Điều 30 TT 79]]):** Hệ thống tự động xếp hạng theo giá dự thầu sau giảm giá thấp nhất, tổ chuyên gia đánh giá nhà thầu xếp thứ nhất (Hợp lệ → Năng lực KN → Kỹ thuật); nếu có từ 02 nhà thầu cùng xếp thứ nhất hoặc có ưu đãi thì phải chuyển sang [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A (Quy trình 01)]].",
+        },
+    ]
+
+    for st in single_templates:
+        ingest_single_template(st)
+
+    print("\n✅ Completed generating 26 TT-79 template wiki files.")
 
 
 if __name__ == "__main__":

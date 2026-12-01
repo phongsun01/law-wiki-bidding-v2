@@ -132,6 +132,10 @@ liên quan đến nội dung gói thầu, dự án đầu tư kinh doanh.
 - Thường 3-7 người
 - Phải đảm bảo đủ chuyên môn (pháp lý + kỹ thuật + tài chính)
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A (Quy trình 01)]] & [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B (Quy trình 02)]] (TT 79) - Mẫu Báo cáo đánh giá E-HSDT (1GĐ1T)
+
 ## Tham khảo
 
 - [[dieu-19-to-chuyen-gia]] - Quy định gốc

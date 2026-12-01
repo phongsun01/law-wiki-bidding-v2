@@ -13,11 +13,20 @@ tags: [nghị-định, nd-214-2025, chương-12]
 
 # Chương 12. GIẢI QUYẾT KIẾN NGHỊ TRONG ĐẤU THẦU
 
+## Mục lục Điều khoản
+
+- [Điều 137. Điều kiện xem xét, giải quyết kiến nghị](#dieu-137)
+- [Điều 138. Quy trình giải quyết kiến nghị](#dieu-138)
+- [Điều 139. Thành phần, trách nhiệm và hoạt động của Hội đồng giải quyết kiến nghị](#dieu-139)
+
+---
+
+
 **Chương XII**
 
 **GIẢI QUYẾT KIẾN NGHỊ TRONG ĐẤU THẦU**
 
-**Điều 137. Điều kiện xem xét, giải quyết kiến nghị**
+### Điều 137. Điều kiện xem xét, giải quyết kiến nghị {#dieu-137}
 
 1. Đối với các vấn đề trước khi có thông báo kết quả lựa chọn nhà thầu, để được xem xét, giải quyết thì đơn kiến nghị phải đáp ứng đủ các điều kiện sau đây:
 
@@ -43,7 +52,7 @@ e) Nhà thầu phải gửi đơn kiến nghị đến chủ đầu tư, bộ ph
 
 3. Trường hợp kiến nghị của nhà thầu, cơ quan, tổ chức không đáp ứng điều kiện quy định tại khoản 1 và khoản 2 Điều này, người có trách nhiệm giải quyết kiến nghị thông báo bằng văn bản cho nhà thầu, cơ quan, tổ chức về việc không xem xét, giải quyết kiến nghị.
 
-**Điều 138. Quy trình giải quyết kiến nghị**
+### Điều 138. Quy trình giải quyết kiến nghị {#dieu-138}
 
 1. Việc giải quyết kiến nghị về các vấn đề trước khi có thông báo kết quả lựa chọn nhà thầu được thực hiện theo một trong hai quy trình sau đây:
 
@@ -75,7 +84,7 @@ Trường hợp nhà thầu gửi đơn kiến nghị đồng thời đến bộ
 
 7. Đối với hoạt động lựa chọn nhà thầu quy định tại điểm d khoản 7 Điều 3 của Luật Đấu thầu hoặc hoạt động lựa chọn nhà thầu không thuộc phạm vi điều chỉnh, đối tượng áp dụng của Luật Đấu thầu nhưng tổ chức, đơn vị, doanh nghiệp nhà nước chọn áp dụng Luật Đấu thầu theo quy định tại khoản 4 Điều 2 của Luật Đấu thầu thì trách nhiệm giải quyết kiến nghị thuộc người đứng đầu tổ chức, đơn vị, doanh nghiệp nhà nước. Người đứng đầu tổ chức, đơn vị, doanh nghiệp nhà nước tự ban hành điều kiện, quy trình về giải quyết kiến nghị trong đơn vị mình.
 
-**Điều 139. Thành phần, trách nhiệm và hoạt động của Hội đồng giải quyết kiến nghị**
+### Điều 139. Thành phần, trách nhiệm và hoạt động của Hội đồng giải quyết kiến nghị {#dieu-139}
 
 1. Thẩm quyền, trách nhiệm của Hội đồng giải quyết kiến nghị:
 

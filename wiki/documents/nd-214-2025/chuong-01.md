@@ -13,11 +13,40 @@ tags: [nghị-định, nd-214-2025, chương-01]
 
 # Chương 01. NHỮNG QUY ĐỊNH CHUNG
 
+## Mục lục Điều khoản
+
+- [Điều 1. Phạm vi điều chỉnh](#dieu-1)
+- [Điều 2. Giải thích từ ngữ](#dieu-2-giai-thich-tu-ngu)
+- [Điều 3. Áp dụng Luật Đấu thầu trong trường hợp có quy định khác với điều ước quốc tế, thỏa thuận vay nước ngoài](#dieu-3)
+- [Điều 4. Bảo đảm cạnh tranh trong đấu thầu](#dieu-4)
+- [Điều 5. Nguyên tắc ưu đãi](#dieu-5)
+- [Điều 6. Ưu đãi đối với hàng hóa có xuất xứ Việt Nam](#dieu-6)
+- [Điều 7. Ưu đãi đối với đấu thầu quốc tế](#dieu-7)
+- [Điều 8. Ưu đãi đối với đấu thầu trong nước](#dieu-8)
+- [Điều 9. Ưu đãi đối với nhà thầu trong nước thuộc trường hợp quy định tại điểm g khoản 1 Điều 10 của Luật Đấu thầu](#dieu-9)
+- [Điều 10. Ưu đãi đối với nhà thầu trong nước sản xuất hàng hóa có xuất xứ Việt Nam](#dieu-10)
+- [Điều 11. Ưu đãi đối với sản phẩm, dịch vụ được chứng nhận nhãn sinh thái, nhãn năng lượng và tương đương](#dieu-11)
+- [Điều 12. Đấu thầu bền vững](#dieu-12)
+- [Điều 13. Nguyên tắc áp dụng hình thức lựa chọn nhà thầu](#dieu-13)
+- [Điều 14. Chi phí trong lựa chọn nhà thầu](#dieu-14)
+- [Điều 15. Nội dung chi cho Hội đồng giải quyết kiến nghị của nhà thầu về kết quả lựa chọn nhà thầu](#dieu-15)
+- [Điều 16. Lập, trình và phê duyệt kế hoạch tổng thể lựa chọn nhà thầu cho dự án](#dieu-16)
+- [Điều 17. Nội dung kế hoạch tổng thể lựa chọn nhà thầu cho dự án](#dieu-17)
+- [Điều 18. Giá gói thầu và thời gian tổ chức lựa chọn nhà thầu](#dieu-18)
+- [Điều 19. Cơ sở dữ liệu quốc gia về nhà thầu, chất lượng hàng hóa đã được sử dụng](#dieu-19)
+- [Điều 20. Thông tin về kết quả thực hiện hợp đồng của nhà thầu và chất lượng hàng hóa đã được sử dụng](#dieu-20)
+- [Điều 21. Điều kiện năng lực, kinh nghiệm đối với tổ chuyên gia, tổ thẩm định](#dieu-21)
+- [Điều 22. Công khai thông tin về lựa chọn nhà thầu](#dieu-22)
+- [Điều 23. Đăng ký và quản lý tài khoản trên Hệ thống mạng đấu thầu quốc gia](#dieu-23)
+
+---
+
+
 **Chương I**
 
 **NHỮNG QUY ĐỊNH CHUNG**
 
-**Điều 1. Phạm vi điều chỉnh**
+### Điều 1. Phạm vi điều chỉnh {#dieu-1}
 
 1. Nghị định này quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu, bao gồm: khoản 5 Điều 3; khoản 1 Điều 5; khoản 6 Điều 6; khoản 6 Điều 10; khoản 3 Điều 15; khoản 4 Điều 19; khoản 2 Điều 20; Điều 23; khoản 1 Điều 24; khoản 2 Điều 29; khoản 2 Điều 29a; khoản 3 Điều 29b; khoản 4 Điều 36; khoản 2 Điều 39; khoản 2 Điều 43; khoản 2 và khoản 4 Điều 44; khoản 3 Điều 45; Điều 50; khoản 3 và khoản 7 Điều 53; khoản 3 và khoản 4 Điều 55; Điều 57; khoản 1 Điều 61; khoản 4 Điều 67; khoản 6 Điều 70; khoản 2 Điều 84; khoản 4 Điều 86; khoản 5 Điều 87; khoản 4 Điều 88; khoản 5 Điều 89 Luật Đấu thầu.
 
@@ -31,7 +60,7 @@ c) Công khai thông tin trong hoạt động đấu thầu;
 
 d) Quản lý nhà thầu.
 
-## Điều 2. Giải thích từ ngữ {#dieu-2-giai-thich-tu-ngu}
+### Điều 2. Giải thích từ ngữ {#dieu-2-giai-thich-tu-ngu}
 
 1.Chào giá trực tuyến là một quá trình lặp lại nhiều lần việc nhà thầu sử dụng phương tiện điện tử để đưa ra mức giá mới hoặc giá trị mới cho yếu tố ngoài giá có thể định lượng được theo các tiêu chuẩn đánh giá trong hồ sơ mời thầu để làm cơ sở cho việc xếp hạng hoặc xếp hạng lại hồ sơ dự thầu trên Hệ thống mạng đấu thầu quốc gia.
 
@@ -41,7 +70,7 @@ d) Quản lý nhà thầu.
 
 4. Mua sắm trực tuyến là việc mua trực tiếp hàng hóa, dịch vụ trên Hệ thống mạng đấu thầu quốc gia từ nhà thầu đã trúng thầu gói thầu cung cấp hàng hóa, dịch vụ đó thông qua mua sắm tập trung.
 
-**Điều 3. Áp dụng Luật Đấu thầu trong trường hợp có quy định khác với điều ước quốc tế, thỏa thuận vay nước ngoài**
+### Điều 3. Áp dụng Luật Đấu thầu trong trường hợp có quy định khác với điều ước quốc tế, thỏa thuận vay nước ngoài {#dieu-3}
 
 Trước khi ký kết điều ước quốc tế, thỏa thuận vay nước ngoài có quy định về đấu thầu khác hoặc chưa được quy định tại Luật Đấu thầu, Chính phủ quyết định việc áp dụng quy định về đấu thầu theo trình tự, thủ tục như sau:
 
@@ -55,7 +84,7 @@ b) Sự cần thiết và đánh giá tác động của việc áp dụng các 
 
 3. Trước khi ký điều ước quốc tế, thỏa thuận vay nước ngoài, cơ quan chủ trì đàm phán trình Chính phủ xem xét, quyết định việc áp dụng theo quy định của nhà tài trợ hoặc của tổ chức quốc tế mà Nhà nước, Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
-**Điều 4. Bảo đảm cạnh tranh trong đấu thầu**
+### Điều 4. Bảo đảm cạnh tranh trong đấu thầu {#dieu-4}
 
 1. Nhà thầu tham dự thầu gói thầu xây lắp, mua sắm hàng hóa, phi tư vấn, PC phải độc lập về pháp lý và độc lập về tài chính với các bên sau đây:
 
@@ -131,7 +160,7 @@ Yi: Là tỷ lệ phần trăm (%) khối lượng công việc của thành vi�
 
 n: Là số thành viên tham gia trong liên danh.
 
-**Điều 5. Nguyên tắc ưu đãi**
+### Điều 5. Nguyên tắc ưu đãi {#dieu-5}
 
 1. Nhà thầu tham dự thầu thuộc đối tượng được hưởng nhiều hơn một loại ưu đãi trong đánh giá về năng lực và kinh nghiệm hoặc trong đánh giá về tài chính thì khi tính ưu đãi chỉ được hưởng một loại ưu đãi có lợi nhất cho nhà thầu tương ứng với từng nội dung đánh giá về năng lực và kinh nghiệm hoặc đánh giá về tài chính.
 
@@ -141,7 +170,7 @@ n: Là số thành viên tham gia trong liên danh.
 
 4. Nhà thầu phải chứng minh nhà thầu, hàng hóa, dịch vụ do nhà thầu chào thuộc đối tượng được hưởng ưu đãi theo quy định tại khoản 1 Điều 10 của Luật Đấu thầu.
 
-**Điều 6. Ưu đãi đối với hàng hóa có xuất xứ Việt Nam**
+### Điều 6. Ưu đãi đối với hàng hóa có xuất xứ Việt Nam {#dieu-6}
 
 1. Ưu đãi đối với hàng hóa có xuất xứ Việt Nam có tỷ lệ chi phí sản xuất trong nước dưới 50% và không có hàng hóa nào có chi phí sản xuất trong nước từ 50% trở lên và ưu đãi đối với thuốc được xác định như sau:
 
@@ -233,7 +262,7 @@ D: Là tỷ lệ % chi phí sản xuất trong nước của hàng hóa. D ≥ 3
 
 Đối với sản phẩm quy định tại điểm i khoản 1 Điều 10 của Luật Đấu thầu, việc xác định hàng hóa thuộc đối tượng được hưởng ưu đãi thực hiện theo quy định của pháp luật quản lý ngành, lĩnh vực.
 
-**Điều 7. Ưu đãi đối với đấu thầu quốc tế**
+### Điều 7. Ưu đãi đối với đấu thầu quốc tế {#dieu-7}
 
 1. Đối với gói thầu dịch vụ tư vấn:
 
@@ -261,7 +290,7 @@ d) Trường hợp áp dụng phương pháp dựa trên kỹ thuật, nhà th�
 
 6. Ưu đãi đối với dịch vụ công nghệ số quy định tại điểm i khoản 1 Điều 10 của Luật Đấu thầu thực hiện theo quy định tại khoản 1 và khoản 2 Điều này.
 
-**Điều 8. Ưu đãi đối với đấu thầu trong nước**
+### Điều 8. Ưu đãi đối với đấu thầu trong nước {#dieu-8}
 
 1. Đối với gói thầu mua sắm hàng hóa, việc áp dụng ưu đãi đối với hàng hóa có xuất xứ Việt Nam thực hiện theo quy định tại Điều 6 của Nghị định này, việc áp dụng ưu đãi đối với sản phẩm quy định tại điểm i khoản 1 Điều 10 của Luật Đấu thầu thực hiện theo quy định tại khoản 3 Điều 6 của Nghị định này.
 
@@ -275,7 +304,7 @@ Chủ đầu tư quyết định áp dụng hoặc không áp dụng việc gói
 
 5. Ưu đãi đối với dịch vụ công nghệ số quy định tại điểm i khoản 1 Điều 10 của Luật Đấu thầu thực hiện theo quy định tại khoản 1 và khoản 2 Điều 7 của Nghị định này.
 
-**Điều 9. Ưu đãi đối với nhà thầu trong nước thuộc trường hợp quy định tại** **điểm g khoản 1 Điều 10 của Luật Đấu thầu**
+### Điều 9. Ưu đãi đối với nhà thầu trong nước thuộc trường hợp quy định tại điểm g khoản 1 Điều 10 của Luật Đấu thầu {#dieu-9}
 
 1. Doanh nghiệp khởi nghiệp sáng tạo trong nước khi chào thầu sản phẩm đổi mới sáng tạo của doanh nghiệp đó theo quy định tại khoản 4 Điều 6 của Nghị định này không phải đáp ứng yêu cầu về doanh thu, số năm hoạt động trong cùng ngành nghề trong thời hạn 06 năm kể từ khi sản phẩm lần đầu được sản xuất và đủ điều kiện để đưa ra thị trường.
 
@@ -285,7 +314,7 @@ Chủ đầu tư quyết định áp dụng hoặc không áp dụng việc gói
 
 4. Sản phẩm đổi mới sáng tạo quy định tại khoản 4 Điều 6 của Nghị định này là dịch vụ của doanh nghiệp khởi nghiệp sáng tạo trong nước khi tham dự thầu trong nước, quốc tế được hưởng ưu đãi theo quy định tại khoản 1 và khoản 2 Điều 7 của Nghị định này.
 
-**Điều 10. Ưu đãi đối với nhà thầu trong nước sản xuất hàng hóa có xuất xứ Việt Nam**
+### Điều 10. Ưu đãi đối với nhà thầu trong nước sản xuất hàng hóa có xuất xứ Việt Nam {#dieu-10}
 
 1. Đối với nhà thầu trong nước được chuyển giao công nghệ để sản xuất hàng hóa có xuất xứ Việt Nam phù hợp với hồ sơ mời thầu:
 
@@ -305,13 +334,13 @@ b) Được hưởng ưu đãi theo quy định tại điểm b khoản 1 Điề
 
 4. Căn cứ xác định nhà thầu trong nước được chuyển giao công nghệ, nhà thầu trong nước được chuyển giao công nghệ khuyến khích chuyển giao để sản xuất hàng hóa có xuất xứ Việt Nam là Giấy chứng nhận đăng ký chuyển giao công nghệ, Giấy chứng nhận chuyển giao công nghệ khuyến khích chuyển giao theo quy định của pháp luật về công nghệ, pháp luật về đầu tư.
 
-**Điều 11. Ưu đãi đối với sản phẩm, dịch vụ được chứng nhận nhãn sinh thái, nhãn năng lượng và tương đương**
+### Điều 11. Ưu đãi đối với sản phẩm, dịch vụ được chứng nhận nhãn sinh thái, nhãn năng lượng và tương đương {#dieu-11}
 
 1. Sản phẩm, dịch vụ được chứng nhận nhãn sinh thái, nhãn năng lượng và tương đương theo quy định của pháp luật được hưởng ưu đãi theo quy định tại khoản 3 Điều 10 của Luật Đấu thầu.
 
 2. Căn cứ tính chất của gói thầu và nhu cầu sử dụng, chủ đầu tư được quy định trong hồ sơ yêu cầu, hồ sơ mời thầu yêu cầu về kỹ thuật để mua sản phẩm, dịch vụ được chứng nhận nhãn sinh thái, nhãn năng lượng và tương đương trên cơ sở tuân thủ quy định tại khoản 3 Điều 44 của Luật Đấu thầu; được quy định trong công thức xác định giá đánh giá để ưu tiên đối với sản phẩm, dịch vụ được chứng nhận nhãn sinh thái, nhãn năng lượng và tương đương.
 
-**Điều 12. Đấu thầu bền vững**
+### Điều 12. Đấu thầu bền vững {#dieu-12}
 
 Căn cứ tính chất gói thầu, chủ đầu tư được quy định các yêu cầu về đấu thầu bền vững trong hồ sơ mời thầu, hồ sơ yêu cầu theo một hoặc các cách thức sau:
 
@@ -319,13 +348,13 @@ Căn cứ tính chất gói thầu, chủ đầu tư được quy định các y
 
 2. Quy định trong công thức xác định giá đánh giá, trong đó lượng hóa các yếu tố đấu thầu bền vững vào công thức xác định giá đánh giá để so sánh, xếp hạng nhà thầu.
 
-**Điều 13. Nguyên tắc áp dụng hình thức lựa chọn nhà thầu**
+### Điều 13. Nguyên tắc áp dụng hình thức lựa chọn nhà thầu {#dieu-13}
 
 1. Chủ đầu tư được lựa chọn áp dụng các hình thức lựa chọn nhà thầu theo quy định tại Điều 29b của Luật Đấu thầu.
 
 2. Gói thầu đáp ứng điều kiện áp dụng hình thức chào giá trực tuyến theo quy trình rút gọn và mua sắm trực tuyến quy định tại khoản 3 Điều 99, Điều 103 của Nghị định này nhưng chủ đầu tư quyết định không áp dụng các hình thức này thì được áp dụng hình thức đấu thầu rộng rãi hoặc chào hàng cạnh tranh quy định tại Điều 21 và Điều 24 của Luật Đấu thầu.
 
-**Điều 14. Chi phí trong lựa chọn nhà thầu**
+### Điều 14. Chi phí trong lựa chọn nhà thầu {#dieu-14}
 
 1. Đối với đấu thầu quốc tế, căn cứ quy mô, tính chất của gói thầu, chủ đầu tư quyết định theo thông lệ đấu thầu quốc tế mức tiền nhà thầu phải nộp để mua bản điện tử hồ sơ mời thầu, hồ sơ yêu cầu khi nộp hồ sơ dự thầu, hồ sơ đề xuất.
 
@@ -397,7 +426,7 @@ d) Chi phí kết nối chức năng bảo lãnh dự thầu điện tử giữa
 
 10. Nhà thầu có trách nhiệm nộp chi phí quy định tại khoản 9 Điều này. Hết thời hạn thanh toán chi phí mà nhà thầu không thanh toán thì tài khoản của nhà thầu bị chuyển sang trạng thái tạm ngừng, nhà thầu không thực hiện được các giao dịch liên quan trên Hệ thống mạng đấu thầu quốc gia cho đến khi hoàn thành trách nhiệm thanh toán chi phí theo quy định.
 
-**Điều 15. Nội dung chi cho Hội đồng giải quyết kiến nghị của nhà thầu về kết quả lựa chọn nhà thầu**
+### Điều 15. Nội dung chi cho Hội đồng giải quyết kiến nghị của nhà thầu về kết quả lựa chọn nhà thầu {#dieu-15}
 
 1. Nội dung chi gồm: chi trực tiếp thù lao cho các thành viên Hội đồng để thực hiện nhiệm vụ, chi công tác phí, văn phòng phẩm, dịch thuật, in ấn, họp và các chi phí khác phục vụ giải quyết kiến nghị của nhà thầu.
 
@@ -411,7 +440,7 @@ a) Một hoặc các nội dung kiến nghị của nhà thầu được kết l
 
 b) Nhà thầu rút đơn kiến nghị trong quá trình giải quyết kiến nghị.
 
-**Điều 16. Lập, trình và phê duyệt kế hoạch tổng thể lựa chọn nhà thầu cho dự án**
+### Điều 16. Lập, trình và phê duyệt kế hoạch tổng thể lựa chọn nhà thầu cho dự án {#dieu-16}
 
 1. Căn cứ quy mô, tính chất công tác đấu thầu của dự án, chủ đầu tư (trường hợp đã được xác định) có thể trình người có thẩm quyền xem xét chủ trương lập kế hoạch tổng thể lựa chọn nhà thầu cho dự án. Trường hợp chưa xác định được chủ đầu tư, cơ quan được giao chuẩn bị dự án có thể trình người có thẩm quyền xem xét chủ trương lập kế hoạch tổng thể lựa chọn nhà thầu cho dự án.
 
@@ -435,7 +464,7 @@ Kế hoạch tổng thể lựa chọn nhà thầu bao gồm các nội dung quy
 
 5. Chủ đầu tư chịu trách nhiệm đăng tải kế hoạch tổng thể lựa chọn nhà thầu trên Hệ thống mạng đấu thầu quốc gia chậm nhất là 05 ngày làm việc kể từ ngày văn bản được ban hành.
 
-**Điều 17. Nội dung kế hoạch tổng thể lựa chọn nhà thầu cho dự án**
+### Điều 17. Nội dung kế hoạch tổng thể lựa chọn nhà thầu cho dự án {#dieu-17}
 
 1. Phân tích bối cảnh thực hiện dự án:
 
@@ -489,7 +518,7 @@ c) Loại hợp đồng: xác định loại hợp đồng phù hợp với từ
 
 d) Nội dung cần lưu ý trong quá trình xây dựng hồ sơ mời thầu, hồ sơ yêu cầu, quản lý thực hiện hợp đồng (nếu có).
 
-**Điều 18. Giá gói thầu và thời gian tổ chức lựa chọn nhà thầu**
+### Điều 18. Giá gói thầu và thời gian tổ chức lựa chọn nhà thầu {#dieu-18}
 
 1. Giá gói thầu được tính đúng, tính đủ toàn bộ chi phí để thực hiện gói thầu, kể cả chi phí dự phòng (chi phí dự phòng trượt giá, chi phí dự phòng phát sinh khối lượng), phí, lệ phí và thuế. Đối với gói thầu xây lắp áp dụng loại hợp đồng theo đơn giá cố định và đơn giá điều chỉnh, chi phí dự phòng bao gồm cả các khoản tạm tính (nếu có) và chỉ được sử dụng khi có phát sinh xảy ra. Đối với các gói thầu có thời gian thực hiện gói thầu ngắn, ít có khả năng phát sinh rủi ro, trượt giá thì chi phí dự phòng cho yếu tố trượt giá được tính bằng không. Chi phí dự phòng do chủ đầu tư xác định theo tính chất từng gói thầu nhưng không được vượt mức tối đa theo quy định của pháp luật (nếu có). Trường hợp pháp luật có quy định hàng hóa thuộc đối tượng được miễn thuế, miễn phí thì giá gói thầu không bao gồm các khoản thuế, phí được miễn. Giá gói thầu được cập nhật trong thời hạn 28 ngày trước ngày mở thầu nếu cần thiết. Trường hợp gói thầu gồm nhiều phần riêng biệt thì nêu rõ giá trị ước tính của từng phần.
 
@@ -543,7 +572,7 @@ Trường hợp gói thầu có thời gian thực hiện hợp đồng dài hơ
 
 8. Đối với dự toán được phê duyệt theo quy định tại điểm c khoản 8 Điều 39 của Luật Đấu thầu và khoản 2 Điều 140 của Nghị định này, trường hợp pháp luật quản lý ngành, lĩnh vực có quy định về việc lập dự toán và thẩm quyền phê duyệt dự toán thì việc lập, phê duyệt dự toán thực hiện theo quy định của pháp luật quản lý ngành, lĩnh vực; trường hợp pháp luật quản lý ngành, lĩnh vực không có quy định thì chủ đầu tư hoặc cơ quan, đơn vị được người có thẩm quyền giao phê duyệt dự toán thực hiện việc phê duyệt dự toán.
 
-**Điều 19. Cơ sở dữ liệu quốc gia về nhà thầu, chất lượng hàng hóa đã được sử dụng**
+### Điều 19. Cơ sở dữ liệu quốc gia về nhà thầu, chất lượng hàng hóa đã được sử dụng {#dieu-19}
 
 1. Cơ sở dữ liệu quốc gia về nhà thầu bao gồm:
 
@@ -577,7 +606,7 @@ e) Các thông tin khác.
 
 4. Bộ Tài chính quy định chi tiết Điều này.
 
-**Điều 20. Thông tin về kết quả thực hiện hợp đồng của nhà thầu và chất lượng hàng hóa đã được sử dụng**
+### Điều 20. Thông tin về kết quả thực hiện hợp đồng của nhà thầu và chất lượng hàng hóa đã được sử dụng {#dieu-20}
 
 1. Trừ trường hợp nhà thầu đồng thời được xếp thứ nhất ở nhiều gói thầu hoặc do bất khả kháng, nhà thầu bị đánh giá về uy tín trong việc tham dự thầu khi thực hiện các hành vi sau:
 
@@ -637,7 +666,7 @@ Trong thời hạn tối đa 20 ngày kể từ ngày chủ đầu tư hoặc đ
 
 9. Cơ sở dữ liệu về kết quả thực hiện hợp đồng và chất lượng hàng hóa đã được sử dụng quy định tại các khoản 3, 5 và 6 Điều này được sử dụng để làm căn cứ xây dựng tiêu chuẩn đánh giá về kỹ thuật, đưa vào công thức xác định giá đánh giá (nếu có). Trường hợp cần thiết, chủ đầu tư có thể công bố bổ sung thông tin ngoài các thông tin quy định tại các khoản 3, 5 và 6 Điều này để làm căn cứ xây dựng tiêu chuẩn đánh giá về kỹ thuật, đưa vào công thức xác định giá đánh giá (nếu có). Việc xây dựng các tiêu chí đánh giá về kỹ thuật phải bảo đảm không được làm hạn chế sự tham gia của nhà thầu hoặc nhằm tạo lợi thế cho một hoặc một số nhà thầu gây ra sự cạnh tranh không bình đẳng theo quy định tại khoản 3 Điều 44 của Luật Đấu thầu.
 
-**Điều 21. Điều kiện năng lực, kinh nghiệm đối với tổ chuyên gia, tổ thẩm định**
+### Điều 21. Điều kiện năng lực, kinh nghiệm đối với tổ chuyên gia, tổ thẩm định {#dieu-21}
 
 > [!NOTE]
 > **Lưu ý sửa đổi từ 09/09/2026 bởi [[documents/nd-349-2026|Nghị định 349/2026/NĐ-CP (Điều 2)]]:**
@@ -661,7 +690,7 @@ Trường hợp cần ý kiến của chuyên gia chuyên ngành thì các chuy�
 
 3. Đối với lĩnh vực y tế, trường hợp chủ đầu tư không có nhân sự đáp ứng yêu cầu quy định tại khoản 1 Điều này thì được huy động, giao việc cho các nhân sự thuộc quyền quản lý hoặc mời các cán bộ thuộc Sở Y tế, Bộ Y tế và các chuyên gia trong lĩnh vực y tế tham gia tổ chuyên gia, tổ thẩm định mà không phải đáp ứng quy định tại điểm a và điểm b khoản 1 Điều này hoặc thuê đơn vị tư vấn. Việc tổ chức lựa chọn nhà thầu phải đáp ứng mục tiêu của công tác đấu thầu là cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế và trách nhiệm giải trình.
 
-**Điều 22. Công khai thông tin về lựa chọn nhà thầu**
+### Điều 22. Công khai thông tin về lựa chọn nhà thầu {#dieu-22}
 
 1. Các thông tin về lựa chọn nhà thầu được đăng tải công khai trên Hệ thống mạng đấu thầu quốc gia theo quy định tại Điều 7 và Điều 8 của Luật Đấu thầu. Chủ đầu tư có trách nhiệm đăng tải thông tin sau trên Hệ thống mạng đấu thầu quốc gia:
 
@@ -675,7 +704,7 @@ Trường hợp cần sửa đổi các thông tin này, chủ đầu tư thực
 
 2. Bộ Tài chính quy định chi tiết về việc đăng tải thông tin, quản lý, sử dụng thông tin theo quy định tại khoản 1 Điều này.
 
-**Điều 23. Đăng ký và quản lý tài khoản trên Hệ thống mạng đấu thầu quốc gia**
+### Điều 23. Đăng ký và quản lý tài khoản trên Hệ thống mạng đấu thầu quốc gia {#dieu-23}
 
 1. Việc đăng ký tham gia Hệ thống mạng đấu thầu quốc gia thực hiện như sau:
 

@@ -1,3 +1,32 @@
+## 2026-12-01 - Bổ sung 4 Mẫu TT 79: 12C, 12D (Chào giá trực tuyến rút gọn) & 14A, 14B (Báo cáo đánh giá E-HSDT) (COMPLETE)
+
+**Date:** 2026-12-01  
+**Source:** `raw/tt79-mau-12c-cgttrg-mshh.md`, `raw/tt79-mau-12d-cgttrg-ptv.md`, `raw/tt-79-mau-14a.md`, `raw/tt-79-mau-14b.md`  
+**Script:** `scripts/ingest_tt79_templates.py`  
+**Output:**
+- Tạo 4 trang biểu mẫu chuẩn hóa có Mục lục & Anchor trong `wiki/documents/tt-79-2025/mau-ho-so/`:
+  - `mau-12c-chao-gia-truc-tuyen-rg-hang-hoa.md` (Mẫu 12C — 57,3 KB)
+  - `mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van.md` (Mẫu 12D — 51,5 KB)
+  - `mau-14a-bao-cao-danh-gia-qt01.md` (Mẫu 14A Quy trình 01 — 54,1 KB)
+  - `mau-14b-bao-cao-danh-gia-qt02.md` (Mẫu 14B Quy trình 02 — 30,7 KB)
+- Nâng tổng số trang biểu mẫu TT 79 lên **26 trang** (tổng kho tri thức `wiki/`: **1.789 tệp**).
+- Đấu nối liên kết vào Hub/Chương I & III TT 79, Điều 24, 50, 61, 80, các Concepts (`chao-gia-truc-tuyen`, `danh-gia-ho-so`, `to-chuyen-gia`), Syntheses, `INDEX.md`, `SCHEMA.md`, `README.md` và `SKILL.md`.
+
+---
+
+## 2026-12-01 - Chuẩn hóa Heading, Anchor & Mục lục cho toàn bộ Nghị định, Thông tư (COMPLETE)
+
+**Date:** 2026-12-01  
+**Script:** `scripts/normalize_document_anchors.py`  
+**Output:**
+- Chuẩn hóa **216 Điều và 19 Mục** trên 20 tệp văn bản quy phạm dưới luật trong `wiki/documents/`:
+  - 14 chương `nd-214-2025/` (146 Điều, 19 Mục): chuyển sang heading chuẩn `## Mục Y {#muc-Y}` / `### Điều X {#dieu-X}` (bảo toàn anchor cũ `{#dieu-2-giai-thich-tu-ngu}`) và bổ sung `## Mục lục Điều khoản` ngay đầu mỗi chương.
+  - `nd-349-2026.md` (28 Điều) & `tt-134-2026.md` (7 Điều): gắn anchor `{#dieu-X}` đồng nhất.
+  - 4 chương `tt-79-2025/` (35 Điều): chuyển sang heading chuẩn có anchor `{#dieu-X}` và bổ sung `## Mục lục Điều khoản` đầu chương.
+- Chạy `py scripts/lint.py`: **0 lỗi, 0 cảnh báo**.
+
+---
+
 ## 2026-12-01 - Ingest Bộ Mẫu Hồ sơ & E-HSMT Thông tư 79/2025/TT-BTC (COMPLETE)
 
 **Date:** 2026-12-01  

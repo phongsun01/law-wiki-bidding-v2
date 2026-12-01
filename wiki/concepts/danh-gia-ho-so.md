@@ -166,6 +166,10 @@ tags: [đánh-giá, hồ-sơ, tổ-chuyên-gia]
 - [[dieu-44-noi-dung-ho-so]] - Nội dung hồ sơ mời thầu
 - [[dieu-40-phe-duyet-du-an]] - Phê duyệt kết quả
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A (Quy trình 01)]] & [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B (Quy trình 02)]] (TT 79) - Mẫu Báo cáo đánh giá E-HSDT (1GĐ1T)
+
 ## Tham khảo
 
 - [[ho-so-du-thau]] - Hồ sơ dự thầu

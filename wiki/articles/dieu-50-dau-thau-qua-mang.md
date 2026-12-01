@@ -84,6 +84,8 @@ Chính phủ quy định việc kết nối, chia sẻ thông tin theo quy đị
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-05]] - Quy trình chỉ định thầu, chào hàng cạnh tranh và trường hợp đặc biệt
 - [[documents/tt-79-2025|Thông tư 79/2025/TT-BTC]] - Hệ thống mẫu E-HSMT qua mạng ([[documents/tt-79-2025/mau-ho-so/mau-3a-xay-lap|Mẫu 3A Xây lắp]], [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu 4A Hàng hóa]], [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu 5A Phi tư vấn]], [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu 6A Tư vấn]])
+- [[documents/tt-79-2025/mau-ho-so/mau-12c-chao-gia-truc-tuyen-rg-hang-hoa|Mẫu số 12C (Hàng hóa)]] & [[documents/tt-79-2025/mau-ho-so/mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van|Mẫu số 12D (Phi tư vấn)]] (TT 79) - Mẫu mời chào giá trực tuyến theo quy trình rút gọn
+- [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A (Quy trình 01)]] & [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B (Quy trình 02)]] (TT 79) - Mẫu Báo cáo đánh giá E-HSDT (1GĐ1T)
 
 ---
 

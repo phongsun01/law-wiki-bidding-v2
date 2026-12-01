@@ -13,13 +13,38 @@ tags: [nghị-định, nd-214-2025, chương-04]
 
 # Chương 04. QUY TRÌNH ĐẤU THẦU RỘNG RÃI, HẠN CHẾ KHÔNG QUA MẠNG ĐỐI VỚI GÓI THẦU CUNG CẤP DỊCH VỤ TƯ VẤN
 
+## Mục lục Điều khoản
+
+- **[Mục 1. NHÀ THẦU LÀ TỔ CHỨC](#muc-1)**
+  - [Điều 61. Quy trình chi tiết](#dieu-61)
+  - [Điều 62. Lựa chọn danh sách ngắn](#dieu-62)
+  - [Điều 63. Lập hồ sơ mời thầu](#dieu-63)
+  - [Điều 64. Thẩm định và phê duyệt hồ sơ mời thầu](#dieu-64)
+  - [Điều 65. Tổ chức lựa chọn nhà thầu](#dieu-65)
+  - [Điều 66. Nguyên tắc đánh giá hồ sơ dự thầu](#dieu-66)
+  - [Điều 67. Làm rõ hồ sơ dự thầu](#dieu-67)
+  - [Điều 68. Sửa lỗi và hiệu chỉnh sai lệch](#dieu-68)
+  - [Điều 69. Kiểm tra và đánh giá hồ sơ đề xuất về kỹ thuật](#dieu-69)
+  - [Điều 70. Mở, kiểm tra và đánh giá hồ sơ đề xuất về tài chính](#dieu-70)
+  - [Điều 71. Thương thảo hợp đồng](#dieu-71)
+  - [Điều 72. Thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng](#dieu-72)
+- **[Mục 2. NHÀ THẦU LÀ CÁ NHÂN](#muc-2)**
+  - [Điều 73. Lựa chọn tư vấn cá nhân](#dieu-73)
+  - [Điều 74. Lập, phê duyệt điều khoản tham chiếu theo quy trình thông thường](#dieu-74)
+  - [Điều 75. Đăng tải thông báo mời thầu và đánh giá hồ sơ lý lịch khoa học của tư vấn cá nhân; phê duyệt kết quả lựa chọn nhà thầu; ký kết hợp đồng; đăng tải kết quả lựa chọn tư vấn cá nhân theo quy trình thông thường](#dieu-75)
+  - [Điều 76. Lập, phê duyệt điều khoản tham chiếu, danh sách tư vấn cá nhân theo quy trình rút gọn](#dieu-76)
+  - [Điều 77. Gửi thư mời và đánh giá hồ sơ lý lịch khoa học của tư vấn cá nhân; phê duyệt kết quả lựa chọn nhà thầu; ký kết hợp đồng; đăng tải kết quả lựa chọn tư vấn cá nhân theo quy trình rút gọn](#dieu-77)
+
+---
+
+
 **Chương IV**
 
 **QUY TRÌNH ĐẤU THẦU RỘNG RÃI, HẠN CHẾ KHÔNG QUA MẠNG ĐỐI VỚI GÓI THẦU CUNG CẤP DỊCH VỤ TƯ VẤN**
 
-**Mục 1. NHÀ THẦU LÀ TỔ CHỨC**
+## Mục 1. NHÀ THẦU LÀ TỔ CHỨC {#muc-1}
 
-**Điều 61. Quy trình chi tiết**
+### Điều 61. Quy trình chi tiết {#dieu-61}
 
 1. Chuẩn bị lựa chọn nhà thầu, bao gồm:
 
@@ -65,7 +90,7 @@ d) Trình kết quả đánh giá hồ sơ dự thầu.
 
 8. Các hoạt động đấu thầu trước quy định tại Điều 42 của Luật Đấu thầu được thực hiện theo quy trình, thủ tục quy định tại các khoản 1, 2, 3, 4, 5 và 6 Điều này. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng quy định tại khoản 7 Điều này chỉ được thực hiện sau khi dự án được phê duyệt đầu tư.
 
-**Điều 62. Lựa chọn danh sách ngắn**
+### Điều 62. Lựa chọn danh sách ngắn {#dieu-62}
 
 1. Căn cứ quy mô, tính chất của gói thầu, chủ đầu tư quyết định áp dụng thủ tục lựa chọn danh sách ngắn. Việc áp dụng thủ tục lựa chọn danh sách ngắn phải được ghi trong kế hoạch lựa chọn nhà thầu.
 
@@ -107,7 +132,7 @@ b) Sau khi phê duyệt, danh sách ngắn được đăng tải theo quy địn
 
 4. Các nhà thầu có tên trong danh sách ngắn không được liên danh với nhau để tham dự thầu; trường hợp liên danh với nhà thầu ngoài danh sách ngắn thì phải được sự chấp thuận của chủ đầu tư trước thời điểm đóng thầu.
 
-**Điều 63. Lập hồ sơ mời thầu**
+### Điều 63. Lập hồ sơ mời thầu {#dieu-63}
 
 1. Căn cứ lập hồ sơ mời thầu:
 
@@ -220,13 +245,13 @@ G: tỷ trọng điểm về giá quy định trong thang điểm tổng hợp, 
 
 K + G = 100%.
 
-**Điều 64. Thẩm định và phê duyệt hồ sơ mời thầu**
+### Điều 64. Thẩm định và phê duyệt hồ sơ mời thầu {#dieu-64}
 
 1. Chủ đầu tư không bắt buộc phải thẩm định hồ sơ mời thầu; trường hợp có yêu cầu thẩm định thì thực hiện theo quy định tại Điều 135 của Nghị định này trước khi phê duyệt.
 
 2. Việc phê duyệt hồ sơ mời thầu phải được thực hiện bằng văn bản căn cứ vào tờ trình phê duyệt, báo cáo thẩm định hồ sơ mời thầu (nếu có).
 
-**Điều 65. Tổ chức lựa chọn nhà thầu**
+### Điều 65. Tổ chức lựa chọn nhà thầu {#dieu-65}
 
 1. Mời thầu:
 
@@ -240,7 +265,7 @@ b) Trường hợp gói thầu áp dụng thủ tục lựa chọn danh sách ng
 
 4. Việc mở hồ sơ đề xuất về kỹ thuật thực hiện theo quy định tại khoản 4 Điều 40 của Nghị định này nhưng không bao gồm nội dung về bảo đảm dự thầu. Biên bản mở thầu phải được gửi cho các nhà thầu tham dự thầu; được đăng tải trên Hệ thống mạng đấu thầu quốc gia trong thời hạn 24 giờ kể từ thời điểm mở thầu.
 
-**Điều 66. Nguyên tắc đánh giá hồ sơ dự thầu**
+### Điều 66. Nguyên tắc đánh giá hồ sơ dự thầu {#dieu-66}
 
 1. Việc đánh giá hồ sơ dự thầu phải căn cứ vào tiêu chuẩn đánh giá hồ sơ dự thầu và các yêu cầu khác trong hồ sơ mời thầu, căn cứ vào hồ sơ dự thầu đã nộp, các tài liệu giải thích, làm rõ hồ sơ dự thầu của nhà thầu để bảo đảm lựa chọn được nhà thầu có đủ năng lực và kinh nghiệm, có giải pháp khả thi để thực hiện gói thầu; trường hợp hồ sơ mời thầu có các nội dung làm hạn chế cạnh tranh theo quy định tại khoản 2 Điều 63 của Nghị định này thì các nội dung này không phải căn cứ để xem xét đánh giá hồ sơ dự thầu.
 
@@ -248,7 +273,7 @@ b) Trường hợp gói thầu áp dụng thủ tục lựa chọn danh sách ng
 
 3. Việc đánh giá hồ sơ dự thầu được thực hiện trên bản chụp, nhà thầu phải chịu trách nhiệm về tính thống nhất giữa bản gốc và bản chụp. Trường hợp có sự sai khác giữa bản gốc và bản chụp nhưng không làm thay đổi thứ tự xếp hạng nhà thầu thì căn cứ vào bản gốc để đánh giá. Trường hợp có sự sai khác giữa bản gốc và bản chụp dẫn đến kết quả đánh giá trên bản gốc khác kết quả đánh giá trên bản chụp, làm thay đổi thứ tự xếp hạng nhà thầu thì hồ sơ dự thầu của nhà thầu bị loại, nhà thầu bị coi là có hành vi gian lận và bị xử lý theo quy định tại điểm a khoản 1 Điều 133 của Nghị định này.
 
-**Điều 67. Làm rõ hồ sơ dự thầu**
+### Điều 67. Làm rõ hồ sơ dự thầu {#dieu-67}
 
 1. Sau khi mở thầu, nhà thầu có trách nhiệm làm rõ hồ sơ dự thầu theo yêu cầu của chủ đầu tư. Trường hợp hồ sơ dự thầu của nhà thầu thiếu tài liệu về tư cách hợp lệ, hợp đồng có tính chất tương tự, nghĩa vụ kê khai thuế và nộp thuế, tài liệu về nhân sự cụ thể đã được đề xuất trong hồ sơ dự thầu thì chủ đầu tư yêu cầu nhà thầu làm rõ, bổ sung tài liệu.
 
@@ -260,7 +285,7 @@ b) Trường hợp gói thầu áp dụng thủ tục lựa chọn danh sách ng
 
 5. Trường hợp có nghi ngờ về tính xác thực của các tài liệu do nhà thầu cung cấp, chủ đầu tư được xác minh với các tổ chức, cá nhân có liên quan đến nội dung của tài liệu.
 
-**Điều 68. Sửa lỗi và hiệu chỉnh sai lệch**
+### Điều 68. Sửa lỗi và hiệu chỉnh sai lệch {#dieu-68}
 
 1. Đối với các loại hợp đồng quy định tại Điều 64 của Luật Đấu thầu, trường hợp trong hồ sơ đề xuất về tài chính, nhà thầu không chào giá cho một hoặc nhiều hạng mục công việc đã nêu trong hồ sơ đề xuất về kỹ thuật theo yêu cầu của hồ sơ mời thầu thì nhà thầu được coi là đã chào giá cho các hạng mục công việc này và phân bổ chi phí vào các phần công việc khác của gói thầu.
 
@@ -284,7 +309,7 @@ Việc sửa lỗi, hiệu chỉnh sai lệch được thực hiện theo quy đ
 
 5. Sau khi sửa lỗi, hiệu chỉnh sai lệch theo quy định tại các khoản 1, 2, 3 và 4 Điều này, chủ đầu tư phải thông báo bằng văn bản cho nhà thầu về việc sửa lỗi, hiệu chỉnh sai lệch đối với hồ sơ dự thầu của nhà thầu. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo của chủ đầu tư, nhà thầu phải có văn bản thông báo cho chủ đầu tư về việc chấp thuận kết quả sửa lỗi, hiệu chỉnh sai lệch theo thông báo của chủ đầu tư. Trường hợp nhà thầu không chấp thuận kết quả sửa lỗi, hiệu chỉnh sai lệch theo thông báo của chủ đầu tư thì hồ sơ dự thầu của nhà thầu đó sẽ bị loại, trừ trường hợp việc sửa lỗi, hiệu chỉnh sai lệch của chủ đầu tư là không phù hợp, không chính xác.
 
-**Điều 69. Kiểm tra và đánh giá hồ sơ đề xuất về kỹ thuật**
+### Điều 69. Kiểm tra và đánh giá hồ sơ đề xuất về kỹ thuật {#dieu-69}
 
 1. Kiểm tra tính hợp lệ của hồ sơ đề xuất về kỹ thuật:
 
@@ -304,7 +329,7 @@ c) Nhà thầu đáp ứng yêu cầu về kỹ thuật hoặc đạt điểm k�
 
 4. Tổ chuyên gia lập báo cáo đánh giá hồ sơ đề xuất về kỹ thuật trình chủ đầu tư xem xét. Danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật được thẩm định theo quy định tại khoản 1 và khoản 3 Điều 136 của Nghị định này. Căn cứ báo cáo đánh giá hồ sơ đề xuất kỹ thuật, báo cáo thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, chủ đầu tư phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật bằng văn bản; đối với phương pháp dựa trên kỹ thuật, trong báo cáo đánh giá hồ sơ đề xuất về kỹ thuật, báo cáo thẩm định danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, quyết định phê duyệt danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật phải có thứ tự xếp hạng các nhà thầu đáp ứng yêu cầu về kỹ thuật. Chủ đầu tư phải thông báo danh sách các nhà thầu đáp ứng và nhà thầu không đáp ứng yêu cầu về kỹ thuật, nêu rõ lý do không đáp ứng và mời tất cả các nhà thầu tham dự thầu đến mở hồ sơ đề xuất về tài chính. Chủ đầu tư phải đăng tải danh sách nhà thầu đáp ứng về kỹ thuật trên Hệ thống mạng đấu thầu quốc gia trong thời hạn 05 ngày làm việc kể từ ngày phê duyệt danh sách này.
 
-**Điều 70. Mở, kiểm tra và đánh giá hồ sơ đề xuất về tài chính**
+### Điều 70. Mở, kiểm tra và đánh giá hồ sơ đề xuất về tài chính {#dieu-70}
 
 1. Việc mở hồ sơ đề xuất về tài chính thực hiện theo quy định tại Điều 43 của Nghị định này; đối với gói thầu áp dụng phương pháp dựa trên kỹ thuật, chỉ mở hồ sơ đề xuất của nhà thầu có điểm kỹ thuật cao nhất.
 
@@ -314,7 +339,7 @@ Nhà thầu có hồ sơ đề xuất về tài chính hợp lệ sẽ được 
 
 3. Việc đánh giá chi tiết hồ sơ đề xuất về tài chính, xếp hạng nhà thầu, trình kết quả đánh giá hồ sơ dự thầu thực hiện theo quy định tại khoản 3 Điều 44 của Nghị định này. Chủ đầu tư không phải phê duyệt danh sách xếp hạng nhà thầu.
 
-**Điều 71. Thương thảo hợp đồng**
+### Điều 71. Thương thảo hợp đồng {#dieu-71}
 
 1. Nhà thầu xếp hạng thứ nhất được chủ đầu tư mời đến thương thảo hợp đồng. Căn cứ thương thảo hợp đồng và nguyên tắc thương thảo hợp đồng được thực hiện theo quy định tại khoản 2 và điểm a khoản 3 Điều 45 của Nghị định này.
 
@@ -338,19 +363,19 @@ e) Thương thảo về các nội dung cần thiết khác.
 
 4. Trường hợp thương thảo không thành công, chủ đầu tư xem xét, quyết định mời nhà thầu xếp hạng tiếp theo vào thương thảo.
 
-**Điều 72. Thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng**
+### Điều 72. Thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng {#dieu-72}
 
 Việc thẩm định, phê duyệt, công khai kết quả lựa chọn nhà thầu, hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại các Điều 33, 34 và 35 của Nghị định này.
 
-**Mục 2. NHÀ THẦU LÀ CÁ NHÂN**
+## Mục 2. NHÀ THẦU LÀ CÁ NHÂN {#muc-2}
 
-**Điều 73. Lựa chọn tư vấn cá nhân**
+### Điều 73. Lựa chọn tư vấn cá nhân {#dieu-73}
 
 1. Tư vấn cá nhân có thể bao gồm một hoặc một nhóm chuyên gia. Trường hợp tư vấn là nhóm chuyên gia thì các chuyên gia cử đại diện để giao dịch với chủ đầu tư. Đối với nhóm chuyên gia, trường hợp trúng thầu, tất cả các thành viên trong nhóm chuyên gia phải trực tiếp ký hợp đồng với chủ đầu tư. Việc lựa chọn tư vấn cá nhân được thực hiện theo phương pháp giá cố định trên cơ sở năng lực và kinh nghiệm của tư vấn cá nhân.
 
 2. Đối với gói thầu dịch vụ tư vấn cá nhân có giá gói thầu không quá 300 triệu đồng, việc lựa chọn nhà thầu được thực hiện theo quy trình rút gọn quy định tại Điều 76 và Điều 77 của Nghị định này. Đối với gói thầu dịch vụ tư vấn cá nhân có giá gói thầu trên 300 triệu đồng, việc lựa chọn nhà thầu được thực hiện theo quy trình thông thường quy định tại Điều 74 và Điều 75 của Nghị định này.
 
-**Điều 74. Lập, phê duyệt điều khoản tham chiếu theo quy trình thông thường**
+### Điều 74. Lập, phê duyệt điều khoản tham chiếu theo quy trình thông thường {#dieu-74}
 
 1. Điều khoản tham chiếu bao gồm các nội dung:
 
@@ -368,7 +393,7 @@ e) Các nội dung cần thiết khác (nếu có).
 
 2. Căn cứ tài liệu do tổ chuyên gia trình, chủ đầu tư xem xét, phê duyệt điều khoản tham chiếu.
 
-**Điều 75. Đăng tải thông báo mời thầu và đánh giá hồ sơ lý lịch khoa học của tư vấn cá nhân; phê duyệt kết quả lựa chọn nhà thầu; ký kết hợp đồng; đăng tải kết quả lựa chọn tư vấn cá nhân theo quy trình thông thường**
+### Điều 75. Đăng tải thông báo mời thầu và đánh giá hồ sơ lý lịch khoa học của tư vấn cá nhân; phê duyệt kết quả lựa chọn nhà thầu; ký kết hợp đồng; đăng tải kết quả lựa chọn tư vấn cá nhân theo quy trình thông thường {#dieu-75}
 
 1. Sau khi điều khoản tham chiếu được phê duyệt, chủ đầu tư đăng tải thông báo mời thầu kèm theo điều khoản tham chiếu trên Hệ thống mạng đấu thầu quốc gia, trong đó nêu rõ thời hạn nhận hồ sơ lý lịch khoa học. Thời gian tối thiểu để tư vấn cá nhân chuẩn bị hồ sơ lý lịch khoa học là 05 ngày làm việc.
 
@@ -392,13 +417,13 @@ Chủ đầu tư mời tư vấn cá nhân xếp hạng thứ nhất đến thư
 
 6. Việc đăng tải kết quả lựa chọn tư vấn cá nhân được thực hiện trên Hệ thống mạng đấu thầu quốc gia theo quy định tại điểm a khoản 1 và khoản 4 Điều 8 của Luật Đấu thầu.
 
-**Điều 76. Lập, phê duyệt điều khoản tham chiếu, danh sách tư vấn cá nhân theo quy trình rút gọn**
+### Điều 76. Lập, phê duyệt điều khoản tham chiếu, danh sách tư vấn cá nhân theo quy trình rút gọn {#dieu-76}
 
 1. Việc lập, phê duyệt điều khoản tham chiếu được thực hiện theo quy định tại Điều 74 của Nghị định này.
 
 2. Chủ đầu tư xác định và phê duyệt danh sách tối thiểu 03 tư vấn cá nhân được gửi thư mời.
 
-**Điều 77. Gửi thư mời và đánh giá hồ sơ lý lịch khoa học của tư vấn cá nhân; phê duyệt kết quả lựa chọn nhà thầu; ký kết hợp đồng; đăng tải kết quả lựa chọn tư vấn cá nhân theo quy trình rút gọn**
+### Điều 77. Gửi thư mời và đánh giá hồ sơ lý lịch khoa học của tư vấn cá nhân; phê duyệt kết quả lựa chọn nhà thầu; ký kết hợp đồng; đăng tải kết quả lựa chọn tư vấn cá nhân theo quy trình rút gọn {#dieu-77}
 
 1. Sau khi điều khoản tham chiếu và danh sách tư vấn cá nhân được phê duyệt, chủ đầu tư gửi thư mời và điều khoản tham chiếu đến các tư vấn cá nhân có tên trong danh sách, trong đó nêu rõ thời hạn và địa chỉ nhận hồ sơ lý lịch khoa học. Thời gian tối thiểu để tư vấn cá nhân chuẩn bị hồ sơ lý lịch khoa học là 03 ngày làm việc.
 

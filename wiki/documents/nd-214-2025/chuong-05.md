@@ -13,13 +13,34 @@ tags: [nghị-định, nd-214-2025, chương-05]
 
 # Chương 05. QUY TRÌNH CHỈ ĐỊNH THẦU, CHÀO HÀNG CẠNH TRANH, MUA SẮM TRỰC TIẾP, TỰ THỰC HIỆN, LỰA CHỌN NHÀ THẦU TRONG TRƯỜNG HỢP ĐẶC BIỆT VÀ LỰA CHỌN NHÀ THẦU THỰC HIỆN GÓI THẦU CÓ SỰ THAM GIA THỰC HIỆN CỦA CỘNG ĐỒNG
 
+## Mục lục Điều khoản
+
+- **[Mục 1. CHỈ ĐỊNH THẦU](#muc-1)**
+  - [Điều 78. Các trường hợp chỉ định thầu](#dieu-78)
+  - [Điều 79. Quy trình chỉ định thầu thông thường](#dieu-79)
+  - [Điều 80. Quy trình chỉ định thầu rút gọn](#dieu-80)
+- **[Mục 2. CHÀO HÀNG CẠNH TRANH, MUA SẮM TRỰC TIẾP, TỰ THỰC HIỆN](#muc-2)**
+  - [Điều 81. Chào hàng cạnh tranh](#dieu-81)
+  - [Điều 82. Quy trình mua sắm trực tiếp](#dieu-82)
+  - [Điều 83. Quy trình tự thực hiện](#dieu-83)
+- **[Mục 3. LỰA CHỌN NHÀ THẦU TRONG TRƯỜNG HỢP ĐẶC BIỆT](#muc-3)**
+  - [Điều 84. Các gói thầu áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt](#dieu-84)
+  - [Điều 85. Quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt](#dieu-85)
+- **[Mục 4. LỰA CHỌN NHÀ THẦU THỰC HIỆN GÓI THẦU CÓ SỰ THAM GIA THỰC HIỆN CỦA CỘNG ĐỒNG](#muc-4)**
+  - [Điều 86. Tư cách hợp lệ của cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương](#dieu-86)
+  - [Điều 87. Quy trình lựa chọn nhà thầu là cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương](#dieu-87)
+  - [Điều 88. Tạm ứng, thanh toán và giám sát, nghiệm thu gói thầu](#dieu-88)
+
+---
+
+
 **Chương V**
 
 **QUY TRÌNH CHỈ ĐỊNH THẦU, CHÀO HÀNG CẠNH TRANH, MUA SẮM TRỰC TIẾP, TỰ THỰC HIỆN, LỰA CHỌN NHÀ THẦU TRONG TRƯỜNG HỢP ĐẶC BIỆT VÀ LỰA CHỌN NHÀ THẦU THỰC HIỆN GÓI THẦU CÓ SỰ THAM GIA THỰC HIỆN CỦA CỘNG ĐỒNG**
 
-**Mục 1. CHỈ ĐỊNH THẦU**
+## Mục 1. CHỈ ĐỊNH THẦU {#muc-1}
 
-**Điều 78. Các trường hợp chỉ định thầu**
+### Điều 78. Các trường hợp chỉ định thầu {#dieu-78}
 
 > [!NOTE]
 > **Lưu ý sửa đổi từ 09/09/2026 bởi [[documents/nd-349-2026|Nghị định 349/2026/NĐ-CP (Điều 4)]]:**
@@ -103,7 +124,7 @@ h) Gói thầu cung cấp dịch vụ tư vấn lập báo cáo nghiên cứu kh
 
 Đối với gói thầu thuộc trường hợp chỉ định thầu theo quy định tại khoản này, căn cứ tiến độ hoàn thành của gói thầu, chủ đầu tư thực hiện quy trình chỉ định thầu thông thường hoặc rút gọn theo quy định tương ứng tại Điều 79, khoản 2 và khoản 3 Điều 80 của Nghị định này. Trường hợp có quy định khác tại Nghị quyết của Quốc hội hoặc pháp luật quản lý ngành, lĩnh vực về quy trình, thủ tục chỉ định thầu thì thực hiện theo Nghị quyết Quốc hội hoặc pháp luật quản lý ngành, lĩnh vực đó.
 
-**Điều 79. Quy trình chỉ định thầu thông thường**
+### Điều 79. Quy trình chỉ định thầu thông thường {#dieu-79}
 
 > [!NOTE]
 > **Lưu ý sửa đổi từ 09/09/2026 bởi [[documents/nd-349-2026|Nghị định 349/2026/NĐ-CP (Điều 5, 6)]]:**
@@ -156,7 +177,7 @@ Việc phê duyệt và công khai kết quả lựa chọn nhà thầu thực h
 
 Hợp đồng ký kết giữa các bên phải phù hợp với quyết định phê duyệt kết quả chỉ định thầu, hồ sơ đề xuất, hồ sơ yêu cầu và các tài liệu liên quan khác. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này.
 
-**Điều 80. Quy trình chỉ định thầu rút gọn**
+### Điều 80. Quy trình chỉ định thầu rút gọn {#dieu-80}
 
 1. Đối với gói thầu thuộc trường hợp quy định tại khoản 1 Điều 78 của Nghị định này, căn cứ quy mô, tính chất của gói thầu và thông tin sơ bộ về nhà thầu có khả năng thực hiện gói thầu, chủ đầu tư hoặc cơ quan trực tiếp quản lý gói thầu xác định và giao cho nhà thầu có năng lực, kinh nghiệm thực hiện ngay gói thầu. Trong thời hạn 15 ngày kể từ ngày bắt đầu thực hiện gói thầu, các bên phải hoàn thiện thủ tục chỉ định thầu quy định tại khoản 3 Điều này. Việc thực hiện chỉ định thầu không phải đáp ứng các điều kiện quy định tại khoản 2 Điều 79 của Nghị định này.
 
@@ -184,9 +205,9 @@ Hợp đồng ký kết giữa các bên phải phù hợp với quyết định
 
 5. Trường hợp chủ đầu tư không áp dụng quy trình rút gọn quy định tại khoản 3 Điều này mà áp dụng quy trình thông thường thì thực hiện theo quy định tại Điều 79 của Nghị định này.
 
-**Mục 2. CHÀO HÀNG CẠNH TRANH, MUA SẮM TRỰC TIẾP, TỰ THỰC HIỆN**
+## Mục 2. CHÀO HÀNG CẠNH TRANH, MUA SẮM TRỰC TIẾP, TỰ THỰC HIỆN {#muc-2}
 
-**Điều 81. Chào hàng cạnh tranh**
+### Điều 81. Chào hàng cạnh tranh {#dieu-81}
 
 Chào hàng cạnh tranh được áp dụng đối với gói thầu quy định tại khoản 1 Điều 24 của Luật Đấu thầu và có giá gói thầu không quá 10 tỷ đồng. Chào hàng cạnh tranh được thực hiện theo quy trình sau:
 
@@ -230,7 +251,7 @@ Việc phê duyệt và công khai kết quả lựa chọn nhà thầu thực h
 
 Hợp đồng ký kết giữa các bên phải phù hợp với quyết định phê duyệt kết quả lựa chọn nhà thầu, hồ sơ dự thầu, hồ sơ mời thầu và các tài liệu liên quan khác. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này.
 
-**Điều 82. Quy trình mua sắm trực tiếp**
+### Điều 82. Quy trình mua sắm trực tiếp {#dieu-82}
 
 1. Chủ đầu tư chỉ được áp dụng mua sắm trực tiếp một lần đối với các hàng hóa thuộc gói thầu dự kiến áp dụng mua sắm trực tiếp trong thời gian thực hiện dự án hoặc trong một năm ngân sách, năm tài chính của dự toán mua sắm; đối với dự toán mua sắm, trường hợp gói thầu dự kiến áp dụng mua sắm trực tiếp có thời gian thực hiện dài hơn một năm thì chỉ được áp dụng mua sắm trực tiếp một lần đối với các hàng hóa thuộc gói thầu đó trong tất cả các năm của dự toán mua sắm.
 
@@ -268,7 +289,7 @@ Việc phê duyệt và công khai kết quả mua sắm trực tiếp thực hi
 
 Hợp đồng ký kết giữa các bên phải phù hợp với quyết định phê duyệt kết quả mua sắm trực tiếp, hồ sơ yêu cầu, hồ sơ đề xuất và các tài liệu liên quan khác. Việc hoàn thiện, quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này.
 
-**Điều 83. Quy trình tự thực hiện**
+### Điều 83. Quy trình tự thực hiện {#dieu-83}
 
 1. Chuẩn bị phương án tự thực hiện và dự thảo thỏa thuận giao việc, văn bản giao việc:
 
@@ -290,9 +311,9 @@ b) Trường hợp pháp luật có quy định các nội dung công việc thu
 
 c) Trường hợp pháp luật không có quy định hoặc không có tư vấn giám sát độc lập quan tâm hoặc không lựa chọn được tư vấn giám sát độc lập do gói thầu được thực hiện tại địa bàn có điều kiện kinh tế, xã hội khó khăn, gói thầu có giá gói thầu dưới 01 tỷ đồng thì tổ chức trực tiếp quản lý, sử dụng gói thầu phải tự tổ chức thực hiện giám sát.
 
-**Mục 3. LỰA CHỌN NHÀ THẦU TRONG TRƯỜNG HỢP ĐẶC BIỆT**
+## Mục 3. LỰA CHỌN NHÀ THẦU TRONG TRƯỜNG HỢP ĐẶC BIỆT {#muc-3}
 
-**Điều 84. Các gói thầu áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt**
+### Điều 84. Các gói thầu áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt {#dieu-84}
 
 1. Gói thầu thực hiện nhiệm vụ chính trị của quốc gia, lợi ích quốc gia theo chỉ đạo tại Nghị quyết, Kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước mà không thể áp dụng được một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27, 28 và 29a của Luật Đấu thầu hoặc nếu áp dụng một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27, 28 và 29a của Luật Đấu thầu thì không đáp ứng được yêu cầu thực hiện dự án, gói thầu.
 
@@ -342,7 +363,7 @@ t) Gói thầu mua dịch vụ bảo lãnh phát hành, tư vấn pháp lý và 
 
 u) Gói thầu thuộc dự án, dự toán mua sắm khác có một hoặc một số điều kiện đặc thù về quy trình, thủ tục, tiêu chí lựa chọn nhà thầu, điều kiện ký kết và thực hiện hợp đồng không thuộc một trong các trường hợp quy định tại các điểm a, b, c, d, đ, e, g, h, i, k, l, m, n, o, p, q, r, s và t khoản này.
 
-**Điều 85. Quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt**
+### Điều 85. Quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt {#dieu-85}
 
 1. Đối với gói thầu thuộc trường hợp quy định tại khoản 1, khoản 2, khoản 3 và các điểm i, k, l, m, n, o, p, q, r, s và u khoản 4 Điều 84 của Nghị định này, chủ đầu tư thực hiện như sau:
 
@@ -432,15 +453,15 @@ b) Phê duyệt lựa chọn các tổ chức hoặc tổ hợp quản lý phát
 
 c) Chủ đầu tư đàm phán và ký các hợp đồng liên quan với đơn vị được lựa chọn.
 
-**Mục 4. LỰA CHỌN NHÀ THẦU THỰC HIỆN GÓI THẦU CÓ SỰ THAM GIA THỰC HIỆN CỦA CỘNG ĐỒNG**
+## Mục 4. LỰA CHỌN NHÀ THẦU THỰC HIỆN GÓI THẦU CÓ SỰ THAM GIA THỰC HIỆN CỦA CỘNG ĐỒNG {#muc-4}
 
-**Điều 86. Tư cách hợp lệ của cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương**
+### Điều 86. Tư cách hợp lệ của cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương {#dieu-86}
 
 1. Cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương có tư cách hợp lệ để tham gia thực hiện các gói thầu quy định tại Điều 27 của Luật Đấu thầu khi người dân thuộc cộng đồng dân cư, nhóm thợ hoặc các hội viên của tổ chức đoàn thể sinh sống, cư trú trên địa bàn triển khai gói thầu và được hưởng lợi từ gói thầu.
 
 2. Người đại diện của cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ phải có năng lực hành vi dân sự đầy đủ theo quy định pháp luật, không đang bị truy cứu trách nhiệm hình sự, được cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ lựa chọn để thay mặt cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ ký kết hợp đồng.
 
-**Điều 87. Quy trình lựa chọn nhà thầu là cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương**
+### Điều 87. Quy trình lựa chọn nhà thầu là cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ tại địa phương {#dieu-87}
 
 1. Sau khi có kế hoạch lựa chọn nhà thầu được phê duyệt, chủ đầu tư dự thảo hợp đồng bao gồm các yêu cầu về phạm vi, nội dung công việc cần thực hiện, chất lượng, tiến độ công việc cần đạt được, giá hợp đồng, quyền và nghĩa vụ của các bên.
 
@@ -456,7 +477,7 @@ Trường hợp chỉ có một cộng đồng dân cư hoặc tổ chức đoà
 
 6. Chủ đầu tư công khai kết quả lựa chọn cộng đồng dân cư hoặc tổ chức đoàn thể hoặc nhóm thợ được lựa chọn trên Hệ thống mạng đấu thầu quốc gia, tại trụ sở Ủy ban nhân dân cấp xã và thông báo trên các phương tiện truyền thông cấp xã.
 
-**Điều 88. Tạm ứng, thanh toán và giám sát, nghiệm thu gói thầu**
+### Điều 88. Tạm ứng, thanh toán và giám sát, nghiệm thu gói thầu {#dieu-88}
 
 1. Cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ được chủ đầu tư tạm ứng, thanh toán trực tiếp bằng tiền mặt hoặc chuyển khoản thông qua người đại diện của cộng đồng dân cư, tổ chức đoàn thể, nhóm thợ.
 

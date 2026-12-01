@@ -14,7 +14,28 @@ tags: [thông-tư, tt-79-2025, chương-2, đăng-tải-thông-tin, hệ-thống
 
 # Chương II. Cung cấp, đăng tải thông tin về đấu thầu
 
-**Điều 11. Cung cấp thông tin để xây dựng cơ sở dữ liệu quốc gia về nhà thầu, chất lượng hàng hóa đã được sử dụng**
+## Mục lục Điều khoản
+
+- [Điều 11. Cung cấp thông tin để xây dựng cơ sở dữ liệu quốc gia về nhà thầu, chất lượng hàng hóa đã được sử dụng](#dieu-11)
+- [Điều 12. Thông tin chủ yếu của hợp đồng, thỏa thuận khung](#dieu-12)
+- [Điều 13. Thông tin về dự án, kế hoạch tổng thể lựa chọn nhà thầu, kế hoạch lựa chọn nhà thầu](#dieu-13)
+- [Điều 14. Thông báo mời quan tâm, thông báo mời sơ tuyển, E-TBMQT, E-TBMST](#dieu-14)
+- [Điều 15. Phát hành, sửa đổi, làm rõ hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, E-HSMQT, E-HSMST](#dieu-15)
+- [Điều 16. Danh sách ngắn đối với gói thầu áp dụng sơ tuyển, mời quan tâm](#dieu-16)
+- [Điều 17. Thông báo mời thầu, E-TBMT](#dieu-17)
+- [Điều 18. Phát hành, sửa đổi, làm rõ hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu theo quy trình thông thường](#dieu-18)
+- [Điều 19. Hủy, gia hạn, sửa đổi thông tin đã đăng tải](#dieu-19)
+- [Điều 20. Kết quả lựa chọn nhà thầu](#dieu-20)
+- [Điều 21. Các thông tin khác đăng tải trên Hệ thống và quy trình đăng tải trên Hệ thống](#dieu-21)
+- [Điều 22. Trách nhiệm của chủ đầu tư](#dieu-22)
+- [Điều 23. Trách nhiệm của cơ quan có thẩm quyền trong lựa chọn nhà đầu tư](#dieu-23)
+- [Điều 24. Trách nhiệm của bên mời thầu trong lựa chọn nhà đầu tư](#dieu-24)
+- [Điều 25. Trách nhiệm của Trung tâm và Doanh nghiệp dự án e-GP](#dieu-25)
+
+---
+
+
+### Điều 11. Cung cấp thông tin để xây dựng cơ sở dữ liệu quốc gia về nhà thầu, chất lượng hàng hóa đã được sử dụng {#dieu-11}
 
 1. Thông tin về tình trạng pháp lý của nhà thầu: Hệ thống trích xuất từ Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Nhà thầu chưa đăng ký cung cấp thông tin khi đăng ký tham gia Hệ thống.
 
@@ -30,7 +51,7 @@ tags: [thông-tư, tt-79-2025, chương-2, đăng-tải-thông-tin, hệ-thống
 
 7. Chủ đầu tư cung cấp thông tin về xử lý vi phạm pháp luật đấu thầu.
 
-**Điều 12. Thông tin chủ yếu của hợp đồng, thỏa thuận khung**
+### Điều 12. Thông tin chủ yếu của hợp đồng, thỏa thuận khung {#dieu-12}
 
 1. Thông tin chủ yếu của hợp đồng: số hiệu, chủ thể, giá, loại, thời gian thực hiện gói thầu, thời gian thực hiện hợp đồng, thời điểm có hiệu lực, danh sách nhà thầu phụ, phạm vi công việc.
 
@@ -38,7 +59,7 @@ tags: [thông-tư, tt-79-2025, chương-2, đăng-tải-thông-tin, hệ-thống
 
 3. Đơn vị mua sắm tập trung công khai thông tin chủ yếu của thỏa thuận khung chậm nhất 05 ngày làm việc kể từ ngày thỏa thuận khung có hiệu lực.
 
-**Điều 13. Thông tin về dự án, kế hoạch tổng thể lựa chọn nhà thầu, kế hoạch lựa chọn nhà thầu**
+### Điều 13. Thông tin về dự án, kế hoạch tổng thể lựa chọn nhà thầu, kế hoạch lựa chọn nhà thầu {#dieu-13}
 
 1. Thời gian đăng tải: theo quy định tại điểm a khoản 1 và khoản 4 Điều 8 Luật Đấu thầu và khoản 5 Điều 16 NĐ 214.
 
@@ -48,11 +69,11 @@ tags: [thông-tư, tt-79-2025, chương-2, đăng-tải-thông-tin, hệ-thống
 
 4. Tài liệu đính kèm: quyết định phê duyệt kế hoạch tổng thể ([[documents/tt-79-2025/mau-ho-so/mau-01a-01b-ke-hoach-tong-the|Mẫu số 01A & 01B]]), kế hoạch lựa chọn nhà thầu ([[documents/tt-79-2025/mau-ho-so/mau-02a-02b-ke-hoach-lcnt|Mẫu số 02A & 02B]]).
 
-**Điều 14. Thông báo mời quan tâm, thông báo mời sơ tuyển, E-TBMQT, E-TBMST**
+### Điều 14. Thông báo mời quan tâm, thông báo mời sơ tuyển, E-TBMQT, E-TBMST {#dieu-14}
 
 Chủ đầu tư đăng tải theo tiến độ tổ chức lựa chọn nhà thầu và phù hợp với thời gian trong kế hoạch. Hủy thông báo chỉ được thực hiện trước thời điểm đóng thầu, trừ trường hợp không có nhà thầu nộp hồ sơ.
 
-**Điều 15. Phát hành, sửa đổi, làm rõ hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, E-HSMQT, E-HSMST**
+### Điều 15. Phát hành, sửa đổi, làm rõ hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, E-HSMQT, E-HSMST {#dieu-15}
 
 1. Phát hành: miễn phí trên Hệ thống ngay sau khi đăng tải thành công thông báo. Không phát hành bản giấy (bản giấy không có giá trị pháp lý).
 
@@ -60,17 +81,17 @@ Chủ đầu tư đăng tải theo tiến độ tổ chức lựa chọn nhà th
 
 3. Làm rõ: nhà thầu gửi đề nghị tối thiểu 03 ngày làm việc trước đóng thầu; chủ đầu tư trả lời tối thiểu 02 ngày làm việc trước đóng thầu; nội dung làm rõ không được trái với hồ sơ đã phê duyệt.
 
-**Điều 16. Danh sách ngắn đối với gói thầu áp dụng sơ tuyển, mời quan tâm**
+### Điều 16. Danh sách ngắn đối với gói thầu áp dụng sơ tuyển, mời quan tâm {#dieu-16}
 
 1. Đấu thầu qua mạng: chủ đầu tư phê duyệt kết quả trên Hệ thống. Đính kèm báo cáo đánh giá tổng hợp (không kèm phiếu chấm).
 
 2. Đấu thầu không qua mạng: đăng tải chậm nhất 05 ngày làm việc kể từ ngày danh sách ngắn được ban hành. Đính kèm quyết định phê duyệt + báo cáo đánh giá tổng hợp.
 
-**Điều 17. Thông báo mời thầu, E-TBMT**
+### Điều 17. Thông báo mời thầu, E-TBMT {#dieu-17}
 
 Chủ đầu tư đăng tải theo tiến độ và phù hợp với thời gian trong kế hoạch. Sửa đổi, hủy thông báo chỉ được thực hiện trước thời điểm đóng thầu, trừ trường hợp không có nhà thầu nộp hồ sơ.
 
-**Điều 18. Phát hành, sửa đổi, làm rõ hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu theo quy trình thông thường**
+### Điều 18. Phát hành, sửa đổi, làm rõ hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu theo quy trình thông thường {#dieu-18}
 
 1. Phát hành: được phê duyệt trên Hệ thống. Không qua mạng: phát hành ngay sau khi đăng tải thành công thông báo. Không phát hành bản giấy (bản giấy không có giá trị pháp lý).
 
@@ -78,11 +99,11 @@ Chủ đầu tư đăng tải theo tiến độ và phù hợp với thời gian
 
 3. Làm rõ: nhà thầu gửi đề nghị tối thiểu 03 ngày làm việc (trong nước) hoặc 05 ngày (quốc tế) trước đóng thầu; chủ đầu tư trả lời tối thiểu 02 ngày làm việc trước đóng thầu; có thể tổ chức hội nghị tiền đấu thầu (biên bản đăng tải trong 02 ngày làm việc).
 
-**Điều 19. Hủy, gia hạn, sửa đổi thông tin đã đăng tải**
+### Điều 19. Hủy, gia hạn, sửa đổi thông tin đã đăng tải {#dieu-19}
 
 Thực hiện theo *Hướng dẫn sử dụng*.
 
-**Điều 20. Kết quả lựa chọn nhà thầu**
+### Điều 20. Kết quả lựa chọn nhà thầu {#dieu-20}
 
 1. Đấu thầu qua mạng: chủ đầu tư phê duyệt và đăng tải trên Hệ thống. Đính kèm báo cáo đánh giá tổng hợp.
 
@@ -92,7 +113,7 @@ Thực hiện theo *Hướng dẫn sử dụng*.
 
 4. Gói thầu mua sắm hàng hóa phải công khai chi tiết: danh mục, ký mã hiệu, nhãn hiệu, năm sản xuất, xuất xứ, hãng sản xuất, cấu hình/tính năng, đơn vị tính, khối lượng, mã HS, đơn giá trúng thầu.
 
-**Điều 21. Các thông tin khác đăng tải trên Hệ thống và quy trình đăng tải trên Hệ thống**
+### Điều 21. Các thông tin khác đăng tải trên Hệ thống và quy trình đăng tải trên Hệ thống {#dieu-21}
 
 1. Các thông tin khác:
 - Biên bản mở thầu (không qua mạng): trong 24 giờ kể từ thời điểm mở thầu
@@ -104,7 +125,7 @@ Thực hiện theo *Hướng dẫn sử dụng*.
 
 2. Quy trình đăng tải thực hiện theo *Hướng dẫn sử dụng*.
 
-**Điều 22. Trách nhiệm của chủ đầu tư**
+### Điều 22. Trách nhiệm của chủ đầu tư {#dieu-22}
 
 1. Thực hiện trách nhiệm theo Điều 78 Luật Đấu thầu.
 
@@ -118,7 +139,7 @@ Thực hiện theo *Hướng dẫn sử dụng*.
 
 6. Quản lý và phân quyền cho Tài khoản nghiệp vụ; quản lý việc sử dụng chứng thư số.
 
-**Điều 23. Trách nhiệm của cơ quan có thẩm quyền trong lựa chọn nhà đầu tư**
+### Điều 23. Trách nhiệm của cơ quan có thẩm quyền trong lựa chọn nhà đầu tư {#dieu-23}
 
 1. Đăng tải thông tin theo các điểm a, b, e khoản 2 Điều 7 Luật Đấu thầu.
 
@@ -126,7 +147,7 @@ Thực hiện theo *Hướng dẫn sử dụng*.
 
 3. Quản lý và phân quyền cho Tài khoản nghiệp vụ; quản lý việc sử dụng chứng thư số.
 
-**Điều 24. Trách nhiệm của bên mời thầu trong lựa chọn nhà đầu tư**
+### Điều 24. Trách nhiệm của bên mời thầu trong lựa chọn nhà đầu tư {#dieu-24}
 
 1. Thực hiện trách nhiệm theo khoản 2 Điều 79 Luật Đấu thầu.
 
@@ -138,7 +159,7 @@ Thực hiện theo *Hướng dẫn sử dụng*.
 
 5. Quản lý và phân quyền cho Tài khoản nghiệp vụ; quản lý việc sử dụng chứng thư số.
 
-**Điều 25. Trách nhiệm của Trung tâm và Doanh nghiệp dự án e-GP**
+### Điều 25. Trách nhiệm của Trung tâm và Doanh nghiệp dự án e-GP {#dieu-25}
 
 1. Trung tâm: quản lý, giám sát vận hành Hệ thống; xây dựng *Hướng dẫn sử dụng*; hỗ trợ tổ chức tham gia Hệ thống; cung cấp dịch vụ tuyên truyền, đào tạo; phối hợp với Doanh nghiệp dự án e-GP thực hiện trách nhiệm theo Điều 52 Luật Đấu thầu.
 

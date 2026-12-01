@@ -16,7 +16,7 @@ Kỹ năng này hướng dẫn Muse / AI Agent truy cập, định vị và gi�
   - `wiki/documents/nd-214-2025/`: Nghị định 214/2025/NĐ-CP (hướng dẫn thi hành Luật Đấu thầu, chia theo 14 chương).
   - `wiki/documents/nd-349-2026.md`: Nghị định 349/2026/NĐ-CP (sửa đổi NĐ 214, điều chỉnh nâng hạn mức chỉ định thầu lên 1 tỷ, 3 tỷ, 5 tỷ).
   - `wiki/documents/nd-24-2024.md`: Nghị định 24/2024/NĐ-CP (*Status: superseded* - lưu vết lịch sử).
-  - `wiki/documents/tt-79-2025/`: Thông tư 79/2025/TT-BTC (4 chương điều khoản + thư mục `mau-ho-so/` chứa 22 trang biểu mẫu KHLCNT Mẫu 01A–02B và 4 bộ E-HSMT cốt lõi: `mau-3a-xay-lap`, `mau-4a-hang-hoa`, `mau-5a-phi-tu-van`, `mau-6a-tu-van` đã hợp nhất sửa đổi từ TT 134/2026).
+  - `wiki/documents/tt-79-2025/`: Thông tư 79/2025/TT-BTC (4 chương điều khoản + thư mục `mau-ho-so/` chứa 26 trang biểu mẫu cốt lõi: KHLCNT Mẫu 01A–02B, 4 bộ E-HSMT `mau-3a-xay-lap`, `mau-4a-hang-hoa`, `mau-5a-phi-tu-van`, `mau-6a-tu-van`, Chào giá trực tuyến rút gọn `12C`, `12D` và Báo cáo đánh giá `14A`, `14B` đã hợp nhất sửa đổi từ TT 134/2026).
   - `wiki/documents/tt-134-2026.md` (thay thế `tt-80-2025.md`): Mẫu HSYC chỉ định thầu, báo cáo đánh giá không qua mạng, thẩm định, kiểm tra, giám sát và sửa đổi TT 79.
 - **Khái niệm & Nguyên tắc:**
   - `wiki/concepts/`: 38 khái niệm và chủ thể đấu thầu (Chủ đầu tư, Bên mời thầu, Nhà đầu tư, Bảo đảm cạnh tranh, Chỉ định thầu, v.v.).
@@ -40,6 +40,7 @@ Khi người dùng hỏi về cách lập tờ trình/quyết định KHLCNT, qu
   - `phan-1b-tieu-chuan-danh-gia.md`: Tiêu chuẩn đánh giá tính hợp lệ, năng lực kinh nghiệm, kỹ thuật, tài chính (Chương III).
   - `phan-1c-bieu-mau-du-thau.md`: Webform mời thầu/dự thầu & Mẫu Bảo lãnh dự thầu / Chứng nhận bảo hiểm bảo lãnh `04A`, `04B` bản mới theo TT 134/2026 (Chương IV).
   - `phan-2-3-...`: Yêu cầu kỹ thuật / TOR (Chương V), Điều kiện chung E-ĐKC, Điều kiện cụ thể E-ĐKCT, Thỏa thuận khung và Biểu mẫu hợp đồng.
+- **Chào giá trực tuyến rút gọn & Báo cáo đánh giá E-HSDT:** `mau-12c-chao-gia-truc-tuyen-rg-hang-hoa.md` (Mẫu 12C), `mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van.md` (Mẫu 12D), `mau-14a-bao-cao-danh-gia-qt01.md` (Mẫu 14A Quy trình 01), `mau-14b-bao-cao-danh-gia-qt02.md` (Mẫu 14B Quy trình 02).
 
 ### Tra cứu Q&A Thực tiễn (BẮT BUỘC)
 - **Tuyệt đối không kỳ vọng điều luật chứa link trực tiếp tới 1.570 Q&A:**

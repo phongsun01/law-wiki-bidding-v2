@@ -242,6 +242,8 @@ Cập nhật: 2026-12-01 (Đồng bộ theo Nghị định 349/2026/NĐ-CP, Thô
   - [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu 4A]] — E-HSMT Mua sắm hàng hóa & Mua sắm tập trung qua mạng (1 giai đoạn 1 túi hồ sơ)
   - [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu 5A]] — E-HSMT Dịch vụ phi tư vấn qua mạng (1 giai đoạn 1 túi hồ sơ)
   - [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu 6A]] — E-HSMT Dịch vụ tư vấn qua mạng (1 giai đoạn 2 túi hồ sơ)
+  - [[documents/tt-79-2025/mau-ho-so/mau-12c-chao-gia-truc-tuyen-rg-hang-hoa|Mẫu 12C]] & [[documents/tt-79-2025/mau-ho-so/mau-12d-chao-gia-truc-tuyen-rg-phi-tu-van|Mẫu 12D]] — Chào giá trực tuyến quy trình rút gọn (Hàng hóa & Phi tư vấn)
+  - [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu 14A (QT01)]] & [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu 14B (QT02)]] — Báo cáo đánh giá E-HSDT qua mạng (1GĐ1T)
 - [[documents/tt-134-2026|Thông tư 134/2026/TT-BTC]] - Mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát (Hiệu lực 09/09/2026, thay thế TT 80)
 - [[documents/tt-80-2025|Thông tư 80/2025/TT-BTC]] - *(Status: superseded - hết hiệu lực từ 09/09/2026)*
 
@@ -275,9 +277,9 @@ Cập nhật: 2026-12-01 (Đồng bộ theo Nghị định 349/2026/NĐ-CP, Thô
 - Chương: 10
 - Điều luật: 100 (98 điều gốc + Điều 29a, Điều 29b)
 - Khái niệm (Concepts): 38
-- Văn bản hướng dẫn (Documents): 6 văn bản (NĐ 214, NĐ 349, NĐ 24, TT 79 + 22 trang biểu mẫu KHLCNT & E-HSMT, TT 80, TT 134)
+- Văn bản hướng dẫn (Documents): 6 văn bản (NĐ 214, NĐ 349, NĐ 24, TT 79 + 26 trang biểu mẫu KHLCNT, E-HSMT, Chào giá TT & Báo cáo đánh giá, TT 80, TT 134)
 - Chuyên đề thực tiễn (Syntheses): 15
 - Tình huống thực tiễn (Q&A): 1.570
-- Tổng số tệp tri thức trong wiki/: 1.785 files
+- Tổng số tệp tri thức trong wiki/: 1.789 files
 
 **Cập nhật lần cuối:** 2026-12-01

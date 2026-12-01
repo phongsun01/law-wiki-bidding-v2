@@ -13,17 +13,26 @@ tags: [nghị-định, nd-214-2025, chương-11]
 
 # Chương 11. NỘI DUNG, TRÁCH NHIỆM THẨM ĐỊNH TRONG LỰA CHỌN NHÀ THẦU
 
+## Mục lục Điều khoản
+
+- [Điều 134. Trách nhiệm của đơn vị thẩm định](#dieu-134)
+- [Điều 135. Thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu](#dieu-135)
+- [Điều 136. Thẩm định kết quả đánh giá hồ sơ quan tâm, kết quả đánh giá hồ sơ dự sơ tuyển, danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, kết quả lựa chọn nhà thầu](#dieu-136)
+
+---
+
+
 **Chương XI**
 
 **NỘI DUNG, TRÁCH NHIỆM THẨM ĐỊNH TRONG LỰA CHỌN NHÀ THẦU**
 
-**Điều 134. Trách nhiệm của đơn vị thẩm định**
+### Điều 134. Trách nhiệm của đơn vị thẩm định {#dieu-134}
 
 1. Chủ đầu tư chịu trách nhiệm tổ chức thẩm định các nội dung sau đây: hồ sơ mời quan tâm (nếu có), hồ sơ mời sơ tuyển (nếu có), hồ sơ mời thầu (nếu có), hồ sơ yêu cầu (nếu có), kết quả đánh giá hồ sơ quan tâm, kết quả đánh giá hồ sơ dự sơ tuyển, danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật (đối với gói thầu áp dụng phương thức một giai đoạn hai túi hồ sơ, hai giai đoạn hai túi hồ sơ), kết quả lựa chọn nhà thầu.
 
 2. Trường hợp tổ chức, cá nhân được giao thẩm định không đủ năng lực thì tiến hành lựa chọn một tổ chức tư vấn có đủ năng lực và kinh nghiệm để thẩm định.
 
-**Điều 135. Thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu**
+### Điều 135. Thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu {#dieu-135}
 
 1. Hồ sơ trình thẩm định, phê duyệt bao gồm:
 
@@ -57,7 +66,7 @@ d) Các ý kiến khác (nếu có).
 
 4. Trước khi ký báo cáo thẩm định, đơn vị thẩm định có thể tổ chức họp giữa các bên để giải quyết các vấn đề còn tồn tại nếu thấy cần thiết.
 
-**Điều 136. Thẩm định kết quả đánh giá hồ sơ quan tâm, kết quả đánh giá hồ sơ dự sơ tuyển, danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, kết quả lựa chọn nhà thầu**
+### Điều 136. Thẩm định kết quả đánh giá hồ sơ quan tâm, kết quả đánh giá hồ sơ dự sơ tuyển, danh sách nhà thầu đáp ứng yêu cầu về kỹ thuật, kết quả lựa chọn nhà thầu {#dieu-136}
 
 1. Nguyên tắc chung:
 

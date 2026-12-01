@@ -59,6 +59,7 @@ e)<sup>115</sup>(#footnote-115) Có giá đề nghị trúng thầu không vư�
 
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-09]] - Quy định hợp đồng, quản lý thực hiện và điều chỉnh trong quá trình thực hiện
+- [[documents/tt-79-2025/mau-ho-so/mau-14a-bao-cao-danh-gia-qt01|Mẫu số 14A (Quy trình 01)]] & [[documents/tt-79-2025/mau-ho-so/mau-14b-bao-cao-danh-gia-qt02|Mẫu số 14B (Quy trình 02)]] (TT 79) - Mẫu Báo cáo đánh giá E-HSDT (1GĐ1T)
 
 ---
 

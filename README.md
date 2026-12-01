@@ -11,7 +11,7 @@ Wiki này bao gồm:
   - **Nghị định 214/2025/NĐ-CP** (1 hub document + 14 chương quy định chi tiết thi hành Luật).
   - **Nghị định 349/2026/NĐ-CP** (toàn văn 28 điều sửa đổi, bổ sung NĐ 214/2025 và NĐ 32/2019; nâng hạn mức chỉ định thầu lên 1 tỷ, 3 tỷ, 5 tỷ đồng).
   - **Nghị định 24/2024/NĐ-CP** (*Status: superseded* - lưu vết lịch sử phục vụ đối chiếu các tình huống cũ).
-  - **Thông tư 79/2025/TT-BTC** (1 hub document + 4 chương, 35 điều quy định về Hệ thống mạng đấu thầu quốc gia + **22 trang biểu mẫu chi tiết** gồm Mẫu 01A–02B KHLCNT và 4 bộ E-HSMT cốt lõi 3A Xây lắp, 4A Hàng hóa, 5A Phi tư vấn, 6A Tư vấn đã hợp nhất sửa đổi từ TT 134/2026).
+  - **Thông tư 79/2025/TT-BTC** (1 hub document + 4 chương, 35 điều quy định về Hệ thống mạng đấu thầu quốc gia + **26 trang biểu mẫu chi tiết** gồm Mẫu 01A–02B KHLCNT, 4 bộ E-HSMT cốt lõi 3A/4A/5A/6A, Chào giá trực tuyến rút gọn 12C/12D và Báo cáo đánh giá 14A/14B đã hợp nhất sửa đổi từ TT 134/2026).
   - **Thông tư 134/2026/TT-BTC** (1 document, 7 điều quy định chi tiết mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát hoạt động đấu thầu; sửa đổi TT 79 và thay thế TT 80).
   - **Thông tư 80/2025/TT-BTC** (*Status: superseded* - hết hiệu lực từ ngày 09/09/2026, lưu vết lịch sử).
 - **Khái niệm & Nguyên tắc Pháp lý cốt lõi (Concepts):**
@@ -67,6 +67,10 @@ python scripts/lint.py
 ```
 
 ## Lịch sử Phiên bản
+
+- **v2.4.1** (2026-12-01): Chuẩn hóa toàn bộ Heading/Anchor văn bản dưới luật & bổ sung Mẫu 12C, 12D, 14A, 14B (TT 79)
+  - Chuẩn hóa **216 Điều và 19 Mục** trên 20 tệp Nghị định/Thông tư (NĐ 214, NĐ 349, TT 79, TT 134) với anchor `{#dieu-X}`, `{#muc-Y}` và Mục lục Điều khoản đầu chương (`scripts/normalize_document_anchors.py`).
+  - Bổ sung 4 trang mẫu TT 79 tại `wiki/documents/tt-79-2025/mau-ho-so/`: Mẫu 12C & 12D (Chào giá trực tuyến quy trình rút gọn Hàng hóa & Phi tư vấn) và Mẫu 14A & 14B (Báo cáo đánh giá E-HSDT Quy trình 01 & Quy trình 02), nâng tổng lên **26 trang mẫu TT 79** (1.789 tệp tri thức).
 
 - **v2.4.0** (2026-12-01): Ingest trọn bộ Biểu mẫu KHLCNT & 4 bộ E-HSMT cốt lõi của Thông tư 79/2025/TT-BTC
   - Bổ sung 22 trang biểu mẫu tại `wiki/documents/tt-79-2025/mau-ho-so/` từ 5 tệp nguồn (~1,58 MB): Mẫu 01A–01B (KHTT), Mẫu 02A–02B (KHLCNT), Mẫu 3A (E-HSMT Xây lắp 1GĐ1T), Mẫu 4A (E-HSMT Hàng hóa & Mua sắm tập trung 1GĐ1T), Mẫu 5A (E-HSMT Phi tư vấn 1GĐ1T), Mẫu 6A (E-HSMT Tư vấn 1GĐ2T).

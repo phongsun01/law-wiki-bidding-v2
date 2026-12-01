@@ -13,13 +13,34 @@ tags: [nghị-định, nd-214-2025, chương-10]
 
 # Chương 10. KIỂM TRA, GIÁM SÁT HOẠT ĐỘNG ĐẤU THẦU VÀ XỬ LÝ VI PHẠM TRONG ĐẤU THẦU
 
+## Mục lục Điều khoản
+
+- **[Mục 1. KIỂM TRA HOẠT ĐỘNG ĐẤU THẦU](#muc-1)**
+  - [Điều 122. Trách nhiệm kiểm tra hoạt động đấu thầu](#dieu-122)
+  - [Điều 123. Trách nhiệm của đoàn kiểm tra, thành viên đoàn kiểm tra](#dieu-123)
+  - [Điều 124. Trách nhiệm của tổ chức, cá nhân thuộc đơn vị được kiểm tra và tổ chức, cá nhân có liên quan](#dieu-124)
+  - [Điều 125. Nguyên tắc tổ chức kiểm tra](#dieu-125)
+  - [Điều 126. Hình thức kiểm tra](#dieu-126)
+  - [Điều 127. Phương thức kiểm tra](#dieu-127)
+  - [Điều 128. Thời gian và kinh phí kiểm tra hoạt động đấu thầu](#dieu-128)
+  - [Điều 129. Quy trình kiểm tra theo phương thức kiểm tra trực tiếp](#dieu-129)
+  - [Điều 130. Quy trình kiểm tra theo phương thức báo cáo bằng văn bản](#dieu-130)
+- **[Mục 2. GIÁM SÁT HOẠT ĐỘNG ĐẤU THẦU](#muc-2)**
+  - [Điều 131. Giám sát hoạt động đấu thầu của người có thẩm quyền](#dieu-131)
+  - [Điều 132. Giám sát thường xuyên hoạt động đấu thầu của cơ quan quản lý nhà nước về đấu thầu thuộc bộ, ngành, địa phương](#dieu-132)
+- **[Mục 3. XỬ LÝ VI PHẠM](#muc-3)**
+  - [Điều 133. Cấm tham gia hoạt động đấu thầu](#dieu-133)
+
+---
+
+
 **Chương X**
 
 **KIỂM TRA, GIÁM SÁT HOẠT ĐỘNG ĐẤU THẦU VÀ XỬ LÝ VI PHẠM TRONG ĐẤU THẦU**
 
-**Mục 1. KIỂM TRA HOẠT ĐỘNG ĐẤU THẦU**
+## Mục 1. KIỂM TRA HOẠT ĐỘNG ĐẤU THẦU {#muc-1}
 
-**Điều 122. Trách nhiệm kiểm tra hoạt động đấu thầu**
+### Điều 122. Trách nhiệm kiểm tra hoạt động đấu thầu {#dieu-122}
 
 1. Bộ Tài chính:
 
@@ -37,7 +58,7 @@ b) Sở Tài chính giúp Ủy ban nhân dân cấp tỉnh thực hiện kiểm 
 
 4. Người có thẩm quyền tổ chức kiểm tra hoạt động đấu thầu đối với các gói thầu thuộc dự án, dự toán mua sắm thuộc phạm vi quản lý của mình.
 
-**Điều 123. Trách nhiệm của đoàn kiểm tra, thành viên đoàn kiểm tra**
+### Điều 123. Trách nhiệm của đoàn kiểm tra, thành viên đoàn kiểm tra {#dieu-123}
 
 1. Trách nhiệm của đoàn kiểm tra:
 
@@ -65,7 +86,7 @@ c) Báo cáo Trưởng đoàn kiểm tra về kết quả kiểm tra do mình th
 
 d) Được quyền bảo lưu ý kiến và chịu trách nhiệm trước pháp luật về ý kiến của mình.
 
-**Điều 124. Trách nhiệm của tổ chức, cá nhân thuộc đơn vị được kiểm tra và tổ chức, cá nhân có liên quan**
+### Điều 124. Trách nhiệm của tổ chức, cá nhân thuộc đơn vị được kiểm tra và tổ chức, cá nhân có liên quan {#dieu-124}
 
 1. Trách nhiệm của tổ chức, cá nhân thuộc đơn vị được kiểm tra:
 
@@ -85,7 +106,7 @@ a) Báo cáo trung thực, cung cấp thông tin, tài liệu kịp thời, đ�
 
 b) Giải trình về các nội dung tại dự thảo báo cáo kiểm tra (nếu có).
 
-**Điều 125. Nguyên tắc tổ chức kiểm tra**
+### Điều 125. Nguyên tắc tổ chức kiểm tra {#dieu-125}
 
 1. Tuân thủ quy định của pháp luật, bảo đảm chính xác, khách quan, công khai, minh bạch và kịp thời.
 
@@ -97,7 +118,7 @@ b) Giải trình về các nội dung tại dự thảo báo cáo kiểm tra (n�
 
 5. Trường hợp có sự trùng lặp về đơn vị được kiểm tra thì ưu tiên thực hiện kiểm tra của cơ quan quản lý chuyên ngành hoặc cơ quan cấp trên.
 
-**Điều 126. Hình thức kiểm tra**
+### Điều 126. Hình thức kiểm tra {#dieu-126}
 
 1. Kiểm tra định kỳ:
 
@@ -117,7 +138,7 @@ a) Kiểm tra đột xuất do người đứng đầu cơ quan có thẩm quy�
 
 b) Kiểm tra đột xuất được thực hiện đối với từng trường hợp theo yêu cầu của Thủ tướng Chính phủ, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh, người đứng đầu cơ quan có thẩm quyền kiểm tra.
 
-**Điều 127. Phương thức kiểm tra**
+### Điều 127. Phương thức kiểm tra {#dieu-127}
 
 1. Một cuộc kiểm tra có thể được tiến hành theo một hoặc kết hợp các phương thức kiểm tra quy định tại khoản 2 và khoản 3 Điều này.
 
@@ -125,7 +146,7 @@ b) Kiểm tra đột xuất được thực hiện đối với từng trường
 
 3. Báo cáo bằng văn bản là phương thức đoàn kiểm tra yêu cầu đơn vị được kiểm tra báo cáo bằng văn bản về nội dung cần kiểm tra.
 
-**Điều 128. Thời gian và kinh phí kiểm tra hoạt động đấu thầu**
+### Điều 128. Thời gian và kinh phí kiểm tra hoạt động đấu thầu {#dieu-128}
 
 1. Thời gian kiểm tra hoạt động đấu thầu:
 
@@ -139,7 +160,7 @@ a) Kinh phí thực hiện kiểm tra được bố trí trong dự toán chi th
 
 b) Doanh nghiệp nhà nước, người có thẩm quyền tự bố trí kinh phí thực hiện kiểm tra.
 
-**Điều 129. Quy trình kiểm tra theo phương thức kiểm tra trực tiếp**
+### Điều 129. Quy trình kiểm tra theo phương thức kiểm tra trực tiếp {#dieu-129}
 
 1. Chuẩn bị kiểm tra:
 
@@ -181,7 +202,7 @@ a) Người đứng đầu đơn vị được kiểm tra tổ chức thực hi�
 
 b) Việc theo dõi thực hiện kết luận kiểm tra được thực hiện thông qua báo cáo theo quy định tại điểm a khoản này. Tổ chức, cá nhân thuộc đơn vị được kiểm tra và tổ chức, cá nhân liên quan có trách nhiệm thực hiện kết luận kiểm tra nhưng không thực hiện hoặc thực hiện không đầy đủ, kịp thời thì tùy theo tính chất, mức độ vi phạm bị xử lý theo quy định của pháp luật.
 
-**Điều 130. Quy trình kiểm tra theo phương thức báo cáo bằng văn bản**
+### Điều 130. Quy trình kiểm tra theo phương thức báo cáo bằng văn bản {#dieu-130}
 
 1. Chuẩn bị kiểm tra:
 
@@ -207,9 +228,9 @@ b) Đơn vị chủ trì kiểm tra tổ chức xây dựng dự thảo báo cá
 
 3. Kết luận kiểm tra và theo dõi việc thực hiện kết luận kiểm tra được thực hiện theo quy định tại khoản 3 và khoản 4 Điều 129 của Nghị định này.
 
-**Mục 2. GIÁM SÁT HOẠT ĐỘNG ĐẤU THẦU**
+## Mục 2. GIÁM SÁT HOẠT ĐỘNG ĐẤU THẦU {#muc-2}
 
-**Điều 131. Giám sát hoạt động đấu thầu của người có thẩm quyền**
+### Điều 131. Giám sát hoạt động đấu thầu của người có thẩm quyền {#dieu-131}
 
 1. Mục đích giám sát hoạt động đấu thầu
 
@@ -279,7 +300,7 @@ d) Bảo mật thông tin theo quy định của pháp luật;
 
 e) Thực hiện các trách nhiệm khác theo quy định của pháp luật về đấu thầu và pháp luật khác có liên quan.
 
-**Điều 132. Giám sát thường xuyên hoạt động đấu thầu của cơ quan quản lý nhà nước về đấu thầu thuộc bộ, ngành, địa phương**
+### Điều 132. Giám sát thường xuyên hoạt động đấu thầu của cơ quan quản lý nhà nước về đấu thầu thuộc bộ, ngành, địa phương {#dieu-132}
 
 1. Bộ Tài chính
 
@@ -317,9 +338,9 @@ b) Bộ Tài chính, cơ quan quản lý nhà nước về đấu thầu thuộc
 
 c) Trường hợp cần thiết, Bộ Tài chính, cơ quan quản lý nhà nước về đấu thầu thuộc bộ, ngành, địa phương thành lập Đoàn giám sát để thực hiện giám sát hoạt động lựa chọn nhà thầu theo quy định tại điểm d khoản 7 Điều 3 của Luật Đấu thầu của doanh nghiệp nhà nước không sử dụng vốn ngân sách nhà nước, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư, đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên không sử dụng ngân sách nhà nước.
 
-**Mục 3. XỬ LÝ VI PHẠM**
+## Mục 3. XỬ LÝ VI PHẠM {#muc-3}
 
-**Điều 133. Cấm tham gia hoạt động đấu thầu**
+### Điều 133. Cấm tham gia hoạt động đấu thầu {#dieu-133}
 
 1. Thời gian cấm tham gia hoạt động đấu thầu đối với tổ chức, cá nhân có hành vi vi phạm, bao gồm cả cá nhân thuộc chủ đầu tư, tổ chuyên gia, tổ thẩm định:
 

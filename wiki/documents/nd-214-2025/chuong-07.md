@@ -13,13 +13,31 @@ tags: [nghị-định, nd-214-2025, chương-07]
 
 # Chương 07. LỰA CHỌN NHÀ THẦU QUA MẠNG
 
+## Mục lục Điều khoản
+
+- **[Mục 1. ĐẤU THẦU QUA MẠNG](#muc-1)**
+  - [Điều 97. Kết nối Hệ thống mạng đấu thầu quốc gia với các hệ thống khác](#dieu-97)
+  - [Điều 98. Quy trình lựa chọn nhà thầu qua mạng](#dieu-98)
+- **[Mục 2. CHÀO GIÁ TRỰC TUYẾN](#muc-2)**
+  - [Điều 99. Điều kiện áp dụng chào giá trực tuyến](#dieu-99)
+  - [Điều 100. Nguyên tắc chào giá trực tuyến](#dieu-100)
+  - [Điều 101. Quy trình chào giá trực tuyến thông thường](#dieu-101)
+  - [Điều 102. Quy trình chào giá trực tuyến rút gọn](#dieu-102)
+- **[Mục 3. MUA SẮM TRỰC TUYẾN](#muc-3)**
+  - [Điều 103. Hình thức mua sắm trực tuyến](#dieu-103)
+  - [Điều 104. Quy trình mua sắm trực tuyến](#dieu-104)
+  - [Điều 105. Thông tin hàng hóa, dịch vụ được mua sắm trực tuyến](#dieu-105)
+
+---
+
+
 **Chương VII**
 
 **LỰA CHỌN NHÀ THẦU QUA MẠNG**
 
-**Mục 1. ĐẤU THẦU QUA MẠNG**
+## Mục 1. ĐẤU THẦU QUA MẠNG {#muc-1}
 
-**Điều 97. Kết nối Hệ thống mạng đấu thầu quốc gia với các hệ thống khác**
+### Điều 97. Kết nối Hệ thống mạng đấu thầu quốc gia với các hệ thống khác {#dieu-97}
 
 1. Kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký hộ kinh doanh:
 
@@ -45,7 +63,7 @@ b) Bộ Tài chính tổ chức thực hiện kết nối Hệ thống thông ti
 
 4. Hệ thống mạng đấu thầu quốc gia được kết nối với Hệ thống thông tin của Bảo hiểm xã hội Việt Nam, Cổng thông tin và các Hệ thống khác để đơn giản hoá quy trình đấu thầu, quản lý hợp đồng, thanh toán hợp đồng.
 
-**Điều 98. Quy trình lựa chọn nhà thầu qua mạng**
+### Điều 98. Quy trình lựa chọn nhà thầu qua mạng {#dieu-98}
 
 1. Việc lập, thẩm định, phê duyệt hồ sơ mời sơ tuyển, hồ sơ mời quan tâm, hồ sơ mời thầu thực hiện theo quy định tại các Điều 25, 26, 27, 37, 38, 39, 62, 63 và 64 của Nghị định này.
 
@@ -91,9 +109,9 @@ d) Gói thầu vượt quá khả năng đáp ứng về hạ tầng kỹ thuậ
 
 đ) Các gói thầu khác theo quy định của pháp luật.
 
-**Mục 2. CHÀO GIÁ TRỰC TUYẾN**
+## Mục 2. CHÀO GIÁ TRỰC TUYẾN {#muc-2}
 
-**Điều 99. Điều kiện áp dụng chào giá trực tuyến**
+### Điều 99. Điều kiện áp dụng chào giá trực tuyến {#dieu-99}
 
 1. Chào giá trực tuyến bao gồm chào giá trực tuyến theo quy trình thông thường và chào giá trực tuyến theo quy trình rút gọn.
 
@@ -117,7 +135,7 @@ d) Gói thầu mua sắm hàng hóa chia phần (trừ thuốc) để bán lẻ 
 
 Đối với thuốc chỉ có 01 nhà phân phối hoặc thiết bị được phân phối độc quyền tại Việt Nam chỉ có 01 nhà thầu có khả năng cung cấp thì không áp dụng chào giá trực tuyến rút gọn.
 
-**Điều 100. Nguyên tắc chào giá trực tuyến**
+### Điều 100. Nguyên tắc chào giá trực tuyến {#dieu-100}
 
 1. Nhà thầu có thể liên tục thay đổi mức giá, các yếu tố khác ngoài giá (nếu có) trong thời gian chào giá trực tuyến. Mức giá, các yếu tố khác ngoài giá (nếu có) do các nhà thầu chào được công khai trên Hệ thống mạng đấu thầu quốc gia được công khai trong quá trình chào giá, trừ tên nhà thầu. Hệ thống mạng đấu thầu quốc gia tự động công khai mức giá, các yếu tố khác ngoài giá (nếu có) trong thời gian chào giá trực tuyến; thời gian còn lại của quá trình chào giá trực tuyến.
 
@@ -129,7 +147,7 @@ d) Gói thầu mua sắm hàng hóa chia phần (trừ thuốc) để bán lẻ 
 
 5. Đối với chào giá trực tuyến theo quy trình rút gọn, giá chào không được cao hơn giá gói thầu. Đối với chào giá trực tuyến theo quy trình thông thường, giá chào không được cao hơn giá thấp nhất trong biên bản mở thầu của các nhà thầu tham dự thầu. Trường hợp giá dự thầu sau giảm giá (nếu có) của tất cả nhà thầu đáp ứng yêu cầu về kỹ thuật vượt giá gói thầu và không có nhà thầu nào tham gia chào giá trực tuyến đối với chào giá trực tuyến theo quy trình thông thường thì chủ đầu tư xử lý tình huống theo quy định tại điểm b hoặc điểm c hoặc điểm d khoản 8 Điều 140 của Nghị định này.
 
-**Điều 101. Quy trình chào giá trực tuyến thông thường**
+### Điều 101. Quy trình chào giá trực tuyến thông thường {#dieu-101}
 
 1. Trên cơ sở kế hoạch lựa chọn nhà thầu được phê duyệt, việc tổ chức chào giá trực tuyến theo quy trình thông thường được thực hiện tại bước đánh giá về tài chính, làm căn cứ để so sánh hồ sơ dự thầu và xếp hạng nhà thầu.
 
@@ -171,7 +189,7 @@ Việc thẩm định, phê duyệt và công khai kết quả lựa chọn nhà
 
 Hợp đồng ký kết giữa các bên phải phù hợp với quyết định phê duyệt kết quả lựa chọn nhà thầu, hồ sơ mời thầu, hồ sơ dự thầu và các tài liệu liên quan khác. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này.
 
-**Điều 102. Quy trình chào giá trực tuyến rút gọn**
+### Điều 102. Quy trình chào giá trực tuyến rút gọn {#dieu-102}
 
 1. Chuẩn bị thông báo mời thầu trên cơ sở kế hoạch lựa chọn nhà thầu được phê duyệt:
 
@@ -205,15 +223,15 @@ Trên cơ sở chấp thuận được trao hợp đồng của nhà thầu, vi�
 
 Hợp đồng ký kết giữa các bên phải phù hợp với quyết định phê duyệt kết quả lựa chọn nhà thầu, hồ sơ mời thầu, hồ sơ dự thầu và các tài liệu liên quan khác. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này.
 
-**Mục 3. MUA SẮM TRỰC TUYẾN**
+## Mục 3. MUA SẮM TRỰC TUYẾN {#muc-3}
 
-**Điều 103. Hình thức mua sắm trực tuyến**
+### Điều 103. Hình thức mua sắm trực tuyến {#dieu-103}
 
 1. Mua sắm trực tuyến phải được phê duyệt trong kế hoạch lựa chọn nhà thầu và được áp dụng đối với hàng hóa, dịch vụ của gói thầu thuộc dự toán mua sắm có giá gói thầu không quá 500 triệu đồng; gói thầu mua sắm hàng hóa, dịch vụ thuộc dự án có giá gói thầu không quá 01 tỷ đồng.
 
 2. Thời gian áp dụng mua sắm trực tuyến đối với các hạng mục trong danh mục hàng hóa, dịch vụ mua sắm tập trung là thời gian thực hiện hợp đồng trong trường hợp không ký thỏa thuận khung nhưng không quá 24 tháng kể từ ngày hợp đồng có hiệu lực hoặc thời gian có hiệu lực của thỏa thuận khung; trường hợp hợp đồng, thỏa thuận khung chưa được công khai theo quy định tại Điều 22 của Nghị định này, thời gian áp dụng mua sắm trực tuyến là 24 tháng kể từ ngày kết quả lựa chọn nhà thầu được đăng tải trên Hệ thống mạng đấu thầu quốc gia.
 
-**Điều 104. Quy trình mua sắm trực tuyến**
+### Điều 104. Quy trình mua sắm trực tuyến {#dieu-104}
 
 1. Hệ thống mạng đấu thầu quốc gia tự động trích xuất thông tin về kết quả lựa chọn nhà thầu đối với mua sắm tập trung vào danh mục hàng hóa, dịch vụ áp dụng mua sắm trực tuyến.
 
@@ -227,6 +245,6 @@ Hợp đồng ký kết giữa các bên phải phù hợp với quyết định
 
 6. Việc hoàn thiện, ký kết và quản lý thực hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này. Nhà thầu quản lý các đơn hàng đã xác nhận và chịu trách nhiệm cung cấp hàng hóa, dịch vụ theo yêu cầu, đảm bảo chất lượng và tiến độ.
 
-**Điều 105. Thông tin hàng hóa, dịch vụ được mua sắm trực tuyến**
+### Điều 105. Thông tin hàng hóa, dịch vụ được mua sắm trực tuyến {#dieu-105}
 
 Trường hợp điều chỉnh giảm giá hàng hóa, dịch vụ so với quy định trong thỏa thuận khung, hợp đồng đã ký trước đó, nhà thầu thông báo cho đơn vị mua sắm tập trung và Hệ thống mạng đấu thầu quốc gia tối thiểu 05 ngày trước thời điểm điều chỉnh giảm giá hàng hóa, dịch vụ.

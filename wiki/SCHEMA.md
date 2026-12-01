@@ -13,7 +13,7 @@ Kho tri thức hệ thống hóa toàn diện hệ thống pháp luật về đ�
   - [[documents/nd-349-2026|Nghị định 349/2026/NĐ-CP]] (Sửa đổi, bổ sung NĐ 214/2025/NĐ-CP, nâng hạn mức chỉ định thầu).
   - [[documents/nd-24-2024|Nghị định 24/2024/NĐ-CP]] (*Status: superseded* - lưu vết lịch sử phục vụ đối chiếu các tình huống cũ).
 - **Thông tư hướng dẫn:**
-  - [[documents/tt-79-2025|Thông tư 79/2025/TT-BTC]] (Quy định chi tiết về cung cấp, đăng tải thông tin, 4 chương điều khoản và 22 trang biểu mẫu KHLCNT & E-HSMT cốt lõi Mẫu 01A–02B, 3A, 4A, 5A, 6A trên Hệ thống mạng đấu thầu quốc gia; đã hợp nhất sửa đổi từ TT 134/2026).
+  - [[documents/tt-79-2025|Thông tư 79/2025/TT-BTC]] (Quy định chi tiết về cung cấp, đăng tải thông tin, 4 chương điều khoản và 26 trang biểu mẫu cốt lõi gồm Mẫu 01A–02B, 3A, 4A, 5A, 6A, 12C, 12D, 14A, 14B trên Hệ thống mạng đấu thầu quốc gia; đã hợp nhất sửa đổi từ TT 134/2026).
   - [[documents/tt-134-2026|Thông tư 134/2026/TT-BTC]] (Quy định mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát - thay thế Thông tư 80/2025/TT-BTC và sửa đổi TT 79/2025/TT-BTC).
   - [[documents/tt-80-2025|Thông tư 80/2025/TT-BTC]] (*Status: superseded* - đã hết hiệu lực từ ngày 09/09/2026).
 - **Thực tiễn áp dụng:**

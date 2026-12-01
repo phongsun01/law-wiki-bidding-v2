@@ -14,7 +14,16 @@ tags: [thông-tư, tt-79-2025, chương-4, tổ-chức-thực-hiện, điều-kh
 
 # Chương IV. Tổ chức thực hiện
 
-**Điều 33. Sửa đổi, bổ sung một số điều của Thông tư số 05/2024/TT-BKHĐT ngày 19 tháng 4 năm 2024 của Bộ trưởng Bộ Kế hoạch và Đầu tư quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia**
+## Mục lục Điều khoản
+
+- [Điều 33. Sửa đổi, bổ sung một số điều của Thông tư số 05/2024/TT-BKHĐT ngày 19 tháng 4 năm 2024 của Bộ trưởng Bộ Kế hoạch và Đầu tư quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia](#dieu-33)
+- [Điều 34. Điều khoản chuyển tiếp](#dieu-34)
+- [Điều 35. Hiệu lực thi hành](#dieu-35)
+
+---
+
+
+### Điều 33. Sửa đổi, bổ sung một số điều của Thông tư số 05/2024/TT-BKHĐT ngày 19 tháng 4 năm 2024 của Bộ trưởng Bộ Kế hoạch và Đầu tư quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia {#dieu-33}
 
 1. Sửa đổi, bổ sung Điều 4 như sau:
 
@@ -48,7 +57,7 @@ c) Trung tâm Đấu thầu qua mạng quốc gia có trách nhiệm lập quy�
 
 "c1) Phê duyệt, điều chỉnh kế hoạch thu và kế hoạch chi hằng năm của Trung tâm Đấu thầu qua mạng quốc gia (trong trường hợp Trung tâm Đấu thầu qua mạng quốc gia chưa thành lập Hội đồng quản lý) theo quy định tại điểm a khoản 3 Điều 7 của Thông tư này.".
 
-**Điều 34. Điều khoản chuyển tiếp**
+### Điều 34. Điều khoản chuyển tiếp {#dieu-34}
 
 1. Các gói thầu đã phát hành hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, E-HSMQT, E-HSMST, E-HSMT trước ngày 01 tháng 7 năm 2025 nhưng đến ngày Thông tư này có hiệu lực chưa đóng thầu thì chủ đầu tư xem xét, quyết định lựa chọn theo một trong hai cách như sau:
 
@@ -62,7 +71,7 @@ b) Hủy thông báo mời quan tâm, thông báo mời sơ tuyển, thông báo
 
 4. Trường hợp thay đổi hình thức lựa chọn nhà thầu từ không qua mạng thành qua mạng thì chủ đầu tư không phải phê duyệt điều chỉnh kế hoạch lựa chọn nhà thầu mà tiến hành chỉnh sửa hình thức lựa chọn nhà thầu trên Hệ thống từ không qua mạng thành qua mạng. Quy trình chỉnh sửa thực hiện theo *Hướng dẫn sử dụng*.
 
-**Điều 35. Hiệu lực thi hành**
+### Điều 35. Hiệu lực thi hành {#dieu-35}
 
 1. Thông tư này có hiệu lực thi hành kể từ ngày 04 tháng 8 năm 2025, trừ trường hợp đối với chào giá trực tuyến gói thầu xây lắp theo quy trình rút gọn được thực hiện trên Hệ thống kể từ ngày 01 tháng 9 năm 2025.
 
