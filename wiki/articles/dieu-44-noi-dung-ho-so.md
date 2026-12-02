@@ -58,6 +58,7 @@ Chính phủ quy định chi tiết Điều này.
 - [[documents/tt-79-2025/mau-ho-so/mau-4a-hang-hoa|Mẫu số 4A (TT 79)]] - E-HSMT Mua sắm hàng hóa 1 giai đoạn 1 túi hồ sơ
 - [[documents/tt-79-2025/mau-ho-so/mau-5a-phi-tu-van|Mẫu số 5A (TT 79)]] - E-HSMT Dịch vụ phi tư vấn 1 giai đoạn 1 túi hồ sơ
 - [[documents/tt-79-2025/mau-ho-so/mau-6a-tu-van|Mẫu số 6A (TT 79)]] - E-HSMT Dịch vụ tư vấn 1 giai đoạn 2 túi hồ sơ
+- [[documents/tt-134-2026/mau-ho-so/mau-03a-bao-cao-tham-dinh-hsmt|Mẫu số 3A (TT 134/2026)]] - Mẫu Báo cáo thẩm định Hồ sơ mời thầu / Hồ sơ yêu cầu
 
 ---
 

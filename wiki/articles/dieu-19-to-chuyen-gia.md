@@ -103,3 +103,5 @@ Chính phủ quy định chi tiết về năng lực, kinh nghiệm của thành
 
 - [[nd-214-2025]] - Tổng quan nghị định hướng dẫn Luật Đấu thầu
 - [[chuong-02]] - Đấu thầu trước, điều kiện và quy trình liên quan
+- [[documents/tt-134-2026/mau-ho-so/mau-03a-bao-cao-tham-dinh-hsmt|Mẫu số 3A (TT 134/2026)]] - Mẫu Báo cáo thẩm định Hồ sơ mời thầu / Hồ sơ yêu cầu
+- [[documents/tt-134-2026/mau-ho-so/mau-03c-bao-cao-tham-dinh-kqlcnt|Mẫu số 3C (TT 134/2026)]] - Mẫu Báo cáo thẩm định Kết quả lựa chọn nhà thầu

@@ -59,6 +59,13 @@ Thực hiện trách nhiệm khác theo quy định của Luật này và quy đ
 
 ---
 
+## Văn bản hướng dẫn
+
+- [[documents/tt-134-2026/mau-ho-so/mau-03a-bao-cao-tham-dinh-hsmt|Mẫu số 3A (TT 134/2026)]] - Mẫu Báo cáo thẩm định Hồ sơ mời thầu / Hồ sơ yêu cầu
+- [[documents/tt-134-2026/mau-ho-so/mau-03c-bao-cao-tham-dinh-kqlcnt|Mẫu số 3C (TT 134/2026)]] - Mẫu Báo cáo thẩm định Kết quả lựa chọn nhà thầu
+
+---
+
 ## Tình huống thực tiễn (Q&A Chính sách)
 
 > Tổng cộng có **5 tình huống thực tế** được giải đáp liên quan đến Điều 81.

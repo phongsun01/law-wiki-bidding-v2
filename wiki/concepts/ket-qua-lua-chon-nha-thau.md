@@ -118,6 +118,10 @@ Kết quả lựa chọn nhà thầu là đầu ra quan trọng của quá trìn
 - [[dieu-7-thong-tin]] - Thông tin về đấu thầu
 - [[dieu-89-giai-quyet-kien-nghi]] - Giải quyết kiến nghị
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-134-2026/mau-ho-so/mau-03c-bao-cao-tham-dinh-kqlcnt|Mẫu số 3C (TT 134/2026)]] - Mẫu Báo cáo thẩm định Kết quả lựa chọn nhà thầu
+
 ## Tham khảo
 
 - [[lua-chon-nha-thau]] - Lựa chọn nhà thầu

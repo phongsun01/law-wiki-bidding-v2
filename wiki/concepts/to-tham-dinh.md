@@ -157,6 +157,11 @@ liên quan đến nội dung gói thầu, dự án đầu tư kinh doanh.
 - Kết quả lựa chọn: 5-7 ngày làm việc
 - Tùy quy mô, độ phức tạp
 
+## Biểu mẫu áp dụng
+
+- [[documents/tt-134-2026/mau-ho-so/mau-03a-bao-cao-tham-dinh-hsmt|Mẫu số 3A (TT 134/2026)]] - Mẫu Báo cáo thẩm định Hồ sơ mời thầu / Hồ sơ yêu cầu
+- [[documents/tt-134-2026/mau-ho-so/mau-03c-bao-cao-tham-dinh-kqlcnt|Mẫu số 3C (TT 134/2026)]] - Mẫu Báo cáo thẩm định Kết quả lựa chọn nhà thầu
+
 ## Tham khảo
 
 - [[dieu-19-to-chuyen-gia]] - Quy định gốc

@@ -17,7 +17,7 @@ Kỹ năng này hướng dẫn Muse / AI Agent truy cập, định vị và gi�
   - `wiki/documents/nd-349-2026.md`: Nghị định 349/2026/NĐ-CP (sửa đổi NĐ 214, điều chỉnh nâng hạn mức chỉ định thầu lên 1 tỷ, 3 tỷ, 5 tỷ).
   - `wiki/documents/nd-24-2024.md`: Nghị định 24/2024/NĐ-CP (*Status: superseded* - lưu vết lịch sử).
   - `wiki/documents/tt-79-2025/`: Thông tư 79/2025/TT-BTC (4 chương điều khoản + thư mục `mau-ho-so/` chứa 26 trang biểu mẫu cốt lõi: KHLCNT Mẫu 01A–02B, 4 bộ E-HSMT `mau-3a-xay-lap`, `mau-4a-hang-hoa`, `mau-5a-phi-tu-van`, `mau-6a-tu-van`, Chào giá trực tuyến rút gọn `12C`, `12D` và Báo cáo đánh giá `14A`, `14B` đã hợp nhất sửa đổi từ TT 134/2026).
-  - `wiki/documents/tt-134-2026.md` (thay thế `tt-80-2025.md`): Mẫu HSYC chỉ định thầu, báo cáo đánh giá không qua mạng, thẩm định, kiểm tra, giám sát và sửa đổi TT 79.
+  - `wiki/documents/tt-134-2026.md` (thay thế `tt-80-2025.md`): Mẫu HSYC chỉ định thầu, báo cáo đánh giá không qua mạng, thẩm định, kiểm tra, giám sát và sửa đổi TT 79; kèm thư mục `wiki/documents/tt-134-2026/mau-ho-so/` chứa **Mẫu 3A** (Thẩm định HSMT/HSYC) và **Mẫu 3C** (Thẩm định KQLCNT) dùng chung qua mạng & không qua mạng.
 - **Khái niệm & Nguyên tắc:**
   - `wiki/concepts/`: 38 khái niệm và chủ thể đấu thầu (Chủ đầu tư, Bên mời thầu, Nhà đầu tư, Bảo đảm cạnh tranh, Chỉ định thầu, v.v.).
 - **Tình huống thực tế & Chuyên đề sâu:**

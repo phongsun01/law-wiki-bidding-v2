@@ -1,3 +1,17 @@
+## 2026-12-02 - Ingest Mẫu Báo cáo thẩm định 3A & 3C của Thông tư 134/2026/TT-BTC (COMPLETE)
+
+**Date:** 2026-12-02  
+**Source:** `raw/tt134-03A-bctd-hsmt.md`, `raw/tt134-03C-bctd-ket-qua.md`  
+**Script:** `scripts/ingest_tt134_templates.py`  
+**Output:**
+- Tạo 2 trang biểu mẫu chuẩn hóa có Mục lục & Anchor trong `wiki/documents/tt-134-2026/mau-ho-so/`:
+  - `mau-03a-bao-cao-tham-dinh-hsmt.md` (Mẫu số 3A: Báo cáo thẩm định HSMT/HSYC — 17,4 KB)
+  - `mau-03c-bao-cao-tham-dinh-kqlcnt.md` (Mẫu số 3C: Báo cáo thẩm định KQLCNT — 26,0 KB)
+- Nâng tổng kho tri thức `wiki/` lên **1.791 tệp**.
+- Đấu nối liên kết vào `tt-134-2026.md`, Điều 19, 44, 81, Concepts (`to-tham-dinh`, `ket-qua-lua-chon-nha-thau`), Synthesis `thuc-tien-to-chuyen-gia-va-tham-dinh.md`, `INDEX.md`, `SCHEMA.md`, `README.md` và `SKILL.md`.
+
+---
+
 ## 2026-12-01 - Bổ sung 4 Mẫu TT 79: 12C, 12D (Chào giá trực tuyến rút gọn) & 14A, 14B (Báo cáo đánh giá E-HSDT) (COMPLETE)
 
 **Date:** 2026-12-01  

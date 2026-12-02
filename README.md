@@ -12,7 +12,7 @@ Wiki này bao gồm:
   - **Nghị định 349/2026/NĐ-CP** (toàn văn 28 điều sửa đổi, bổ sung NĐ 214/2025 và NĐ 32/2019; nâng hạn mức chỉ định thầu lên 1 tỷ, 3 tỷ, 5 tỷ đồng).
   - **Nghị định 24/2024/NĐ-CP** (*Status: superseded* - lưu vết lịch sử phục vụ đối chiếu các tình huống cũ).
   - **Thông tư 79/2025/TT-BTC** (1 hub document + 4 chương, 35 điều quy định về Hệ thống mạng đấu thầu quốc gia + **26 trang biểu mẫu chi tiết** gồm Mẫu 01A–02B KHLCNT, 4 bộ E-HSMT cốt lõi 3A/4A/5A/6A, Chào giá trực tuyến rút gọn 12C/12D và Báo cáo đánh giá 14A/14B đã hợp nhất sửa đổi từ TT 134/2026).
-  - **Thông tư 134/2026/TT-BTC** (1 document, 7 điều quy định chi tiết mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát hoạt động đấu thầu; sửa đổi TT 79 và thay thế TT 80).
+  - **Thông tư 134/2026/TT-BTC** (1 document, 7 điều quy định chi tiết mẫu hồ sơ yêu cầu chỉ định thầu, báo cáo đánh giá, thẩm định, kiểm tra, giám sát hoạt động đấu thầu; sửa đổi TT 79 và thay thế TT 80 + **2 mẫu báo cáo thẩm định dùng chung 3A, 3C**).
   - **Thông tư 80/2025/TT-BTC** (*Status: superseded* - hết hiệu lực từ ngày 09/09/2026, lưu vết lịch sử).
 - **Khái niệm & Nguyên tắc Pháp lý cốt lõi (Concepts):**
   - **38 concepts** (31 khái niệm pháp lý gốc + 4 khái niệm từ Điều 2 NĐ 214 + 3 chủ thể/nguyên tắc trọng điểm: Bên mời thầu, Nhà đầu tư, Bảo đảm cạnh tranh).
@@ -67,6 +67,10 @@ python scripts/lint.py
 ```
 
 ## Lịch sử Phiên bản
+
+- **v2.4.2** (2026-12-02): Ingest Mẫu Báo cáo thẩm định 3A & 3C của Thông tư 134/2026/TT-BTC
+  - Bổ sung `mau-03a-bao-cao-tham-dinh-hsmt.md` và `mau-03c-bao-cao-tham-dinh-kqlcnt.md` tại `wiki/documents/tt-134-2026/mau-ho-so/` (dùng chung cho đấu thầu qua mạng và không qua mạng).
+  - Đấu nối liên kết vào Điều 19, 44, 81, Concepts (`to-tham-dinh`, `ket-qua-lua-chon-nha-thau`), Synthesis, `INDEX.md`, `SCHEMA.md` và `SKILL.md` (tổng 1.791 tệp).
 
 - **v2.4.1** (2026-12-01): Chuẩn hóa toàn bộ Heading/Anchor văn bản dưới luật & bổ sung Mẫu 12C, 12D, 14A, 14B (TT 79)
   - Chuẩn hóa **216 Điều và 19 Mục** trên 20 tệp Nghị định/Thông tư (NĐ 214, NĐ 349, TT 79, TT 134) với anchor `{#dieu-X}`, `{#muc-Y}` và Mục lục Điều khoản đầu chương (`scripts/normalize_document_anchors.py`).
